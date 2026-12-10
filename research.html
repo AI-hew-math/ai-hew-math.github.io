@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7F5EE">
+<title>Research · Eunwoo Heo</title>
+<meta name="description" content="Eunwoo Heo’s research on mathematically grounded AI, mathematical foundations, and independent discovery.">
+<link rel="preload" href="fonts/plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="theme.js"></script>
+<link rel="stylesheet" href="site.css">
+<link rel="alternate" hreflang="ko" href="ko/research.html">
+<script src="language.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="site-identity">
+      <a class="name" href="index.html">Eunwoo Heo <span lang="ko">허은우</span></a>
+      <div class="header-preferences">
+        <nav class="language-switch" aria-label="Language">
+          <a href="ko/research.html" lang="ko" hreflang="ko" rel="alternate">한국어</a>
+          <span lang="en" aria-current="true">English</span>
+        </nav>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="cv-link" href="Eunwoo-Heo-CV.pdf" aria-label="CV (PDF)">CV <span aria-hidden="true">(PDF)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap research" tabindex="-1">
+  <div id="capabilities-title" class="page-heading">
+    <h1 id="research">Mathematically grounded AI</h1>
+    <p id="approach">I use mathematics to understand fundamental limitations in how intelligent systems represent, reason, and learn—and to build beyond them.</p>
+    <nav class="research-map" aria-label="Research map">
+      <ul>
+        <li>
+          <a href="#building-ai"><span class="research-section-number" aria-hidden="true">01 ·</span> Building More Capable AI through Mathematics</a>
+          <ul class="research-map-themes">
+            <li>
+              <span class="research-map-theme">Representing and reasoning about structure</span>
+              <ul>
+                <li>
+                  <strong>Persistence Positional Encoding (PPE)</strong> <em class="research-map-status">· Under review · arXiv</em>
+                  <p>Enabling standard Transformers to use topological structure directly through a faithful token-level interface.</p>
+                </li>
+                <li>
+                  <strong>PHLP</strong> <em class="research-map-status">· Neurocomputing</em>
+                  <p>Using explicit topological computation for competitive, inspectable, and repairable structural reasoning on graphs.</p>
+                </li>
+                <li>
+                  <strong>Structured Relation Learning</strong> <em class="research-map-status">· Under review</em>
+                  <p>Learning to represent and reason about inclusion, exclusion, overlap, containment, and other structured relations beyond similarity.</p>
+                </li>
+                <li>
+                  <strong>Temporal Reasoning in Video-Language Models</strong> <em class="research-map-status">· Under review</em>
+                  <p>Learning to understand event order and the direction of state change when temporal structure determines meaning.</p>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <span class="research-map-theme">Understanding and managing learning systems</span>
+              <ul>
+                <li>
+                  <strong>MVProbe</strong> <em class="research-map-status">· ICML 2026</em>
+                  <p>Reading learned properties directly from model weights toward machine-readable model capabilities.</p>
+                </li>
+                <li>
+                  <strong>Adaptive Optimization in Federated Learning</strong> <em class="research-map-status">· Under review</em>
+                  <p>Building learning systems that adaptively decide how optimizer state should be maintained and shared.</p>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#mathematics"><span class="research-section-number" aria-hidden="true">02 ·</span> Mathematical Foundations</a>
+          <ul>
+            <li>
+              <strong>Path-Representable Distances</strong> <em class="research-map-status">· Under review · arXiv</em>
+              <p>Characterizing what topological information is provably preserved when the underlying graph geometry changes.</p>
+            </li>
+            <li>
+              <strong>Featured Time Series</strong> <em class="research-map-status">· AIMS Mathematics</em>
+              <p>Injecting domain knowledge into topological representations while mathematically controlling its effect.</p>
+            </li>
+            <li>
+              <strong>Music Networks</strong> <em class="research-map-status">· Journal of Mathematics and Music</em>
+              <p>Connecting ordered graph geometries to systematic changes in the topology revealed in real music data.</p>
+            </li>
+            <li>
+              <strong>Schwartz Duality and Spectral Methods</strong> <em class="research-map-status">· East Asian Journal on Applied Mathematics</em>
+              <p>Identifying where an existing numerical formulation fails and extending high-order spectral methods to nonlinear and two-dimensional problems.</p>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#independent-discovery"><span class="research-section-number" aria-hidden="true">03 ·</span> Independent Mathematical Discovery</a>
+          <ul>
+            <li>
+              <strong>Random Čech Persistence</strong> <em class="research-map-status">· Under review · arXiv</em>
+              <p>Introducing a new invariant and local geometric reduction to disprove open conjectures on universality in random persistence.</p>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <section id="building-ai" class="program" aria-labelledby="building-ai-title">
+    <h2 id="building-ai-title"><span class="research-section-number" aria-hidden="true">01</span>Building More Capable AI through Mathematics</h2>
+
+    <section id="math-objects" class="research-theme" aria-labelledby="math-objects-title">
+      <h3 id="math-objects-title">Representing and reasoning about structure</h3>
+
+      <article id="p-ppe" class="research-project research-copy" data-paper="ppe" aria-labelledby="ppe-title">
+        <h4 id="ppe-title">Persistence Positional Encoding (PPE) <span class="project-status">— under review</span></h4>
+        <div id="evidence" class="research-project-body">
+          <p id="diagram-modality"><em>Can a standard Transformer reason directly from the points in a persistence diagram?</em></p>
+          <p>PPE gives a standard Transformer one token per diagram point, encoding its coordinates and homology dimension. In matched graph experiments, the point encoding mattered more for accuracy than the downstream changes we tested.</p>
+          <p><strong>Why it matters <span aria-hidden="true">→</span></strong> This is a step toward general-purpose AI backbones that can use topology and other mathematical structures as native inputs for reasoning.</p>
+          <p class="research-links"><a href="https://arxiv.org/abs/2610.17848">arXiv</a></p>
+        </div>
+      </article>
+
+      <article id="p-phlp" class="research-project research-copy" data-paper="phlp" aria-labelledby="phlp-title">
+        <h4 id="phlp-title">PHLP <span class="project-status">— Neurocomputing</span></h4>
+        <div class="research-project-body">
+          <p><em>Which graph distinctions survive topological feature extraction for link prediction?</em></p>
+          <p>Explicit persistent-homology features supported competitive link prediction on graph benchmarks. We traced identical features from two different neighborhoods to their distance-based labels and recovered the distinction by adding node degree.</p>
+          <p><strong>Why it matters <span aria-hidden="true">→</span></strong> Pairing mathematical algorithms with learning gives structural reasoning a component we can inspect, diagnose, and repair when it loses a distinction.</p>
+          <p class="research-links"><a href="https://doi.org/10.1016/j.neucom.2025.132147">Paper</a>&nbsp;·&nbsp;<a href="https://arxiv.org/abs/2404.15225">arXiv</a>&nbsp;·&nbsp;<a href="https://github.com/AI-hew-math/MA-PHLP">Code</a></p>
+        </div>
+      </article>
+
+      <div id="ongoing">
+        <article id="p-box" class="research-project research-copy" data-paper="box" aria-labelledby="relations-title">
+          <h4 id="relations-title"><span id="relations">Structured relation learning</span> <span class="project-status">— under review</span></h4>
+          <div class="research-project-body">
+            <p id="diagram-relations"><em>Can a model reason with unfamiliar combinations of inclusion and exclusion constraints?</em></p>
+            <p>This work improves how models handle queries that combine required and excluded properties, including unfamiliar combinations.</p>
+            <p><strong>Why it matters <span aria-hidden="true">→</span></strong> Reasoning beyond similarity requires representing inclusion and exclusion, distinguishing overlap from containment, and combining those relations to draw conclusions.</p>
+          </div>
+        </article>
+
+        <article id="p-score" class="research-project research-copy" data-paper="score" aria-labelledby="temporal-title">
+          <h4 id="temporal-title">Temporal reasoning in video-language models <span class="project-status">— under review</span></h4>
+          <div class="research-project-body">
+            <p><em>Can a model distinguish opposite actions shown with the same frames in different orders?</em></p>
+            <p>This work improves video–text matching when the order of events determines which description is correct.</p>
+            <p><strong>Why it matters <span aria-hidden="true">→</span></strong> Understanding an event requires tracking the direction and order of state changes, even when the objects and frames are the same.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="learning-systems" class="research-theme" aria-labelledby="learning-systems-title">
+      <h3 id="learning-systems-title">Understanding and managing learning systems</h3>
+
+      <article id="p-mvprobe" class="research-project research-copy" data-paper="mvprobe" aria-labelledby="mvprobe-title">
+        <h4 id="mvprobe-title">MVProbe <span class="project-status">— ICML&nbsp;2026</span></h4>
+        <div id="diagram-machines" class="research-project-body">
+          <p><em>Which properties of a trained model can we read directly from its weights?</em></p>
+          <p>We proved that too few fixed linear probes can confuse distinct weight matrices. MVProbe combines row, column, and Gram-matrix views to infer fine-tuning categories from a single layer.</p>
+          <p><strong>Why it matters <span aria-hidden="true">→</span></strong> Reading learned properties from weights could let agents screen model checkpoints, LoRAs, and adapters at scale, then run targeted checks before selecting or combining candidates.</p>
+          <p class="research-links"><a href="https://proceedings.mlr.press/v306/heo26a.html">Paper</a>&nbsp;·&nbsp;<a href="https://github.com/AI-hew-math/MVProbe">Code</a>&nbsp;·&nbsp;<a href="https://ai-hew-math.github.io/MVProbe/">Project</a></p>
+        </div>
+      </article>
+
+      <article id="p-optimizer" class="research-project research-copy" data-paper="optimizer" aria-labelledby="optimizer-title">
+        <h4 id="optimizer-title">Adaptive optimization in federated learning <span class="project-status">— under review</span></h4>
+        <div class="research-project-body">
+          <p><em>When does sharing optimizer state help federated learners?</em></p>
+          <p>In federated experiments, selective sharing achieved comparable accuracy with fewer optimizer-state exchanges.</p>
+          <p><strong>Why it matters <span aria-hidden="true">→</span></strong> This points toward systems that adapt how they learn by deciding which parts of their learning state to keep, share, or update.</p>
+        </div>
+      </article>
+    </section>
+  </section>
+
+  <section id="mathematics" class="program" aria-labelledby="mathematics-title">
+    <h2 id="mathematics-title"><span class="research-section-number" aria-hidden="true">02</span>Mathematical Foundations</h2>
+    <p class="research-copy">I use mathematics to determine what a representation preserves, where its guarantees fail, and how to reformulate a method when it reaches those limits.</p>
+
+    <article id="p-path" class="research-project research-copy" data-paper="path" aria-labelledby="path-title">
+      <h3 id="path-title">Path-Representable Distances <span class="project-status">— under review</span></h3>
+      <div class="research-project-body">
+        <p><em>Which topological features survive a change of graph distance?</em></p>
+        <p>For two ordered path-representable distances on the same graph under a cost condition, each degree-one bar for the smaller distance matches a distinct bar for the larger one. Higher-dimensional counterexamples show where the guarantee fails.</p>
+        <p><strong>Why it matters <span aria-hidden="true">→</span></strong> The theorem gives a principled way to assess what a change of geometry preserves.</p>
+        <p class="research-links"><a href="https://arxiv.org/abs/2501.03553">arXiv</a>&nbsp;·&nbsp;<a href="https://github.com/ByeongChan-Choi/tpd-path-representable-distances">Code</a></p>
+      </div>
+    </article>
+
+    <article id="p-featured" class="research-project research-copy" data-paper="featured" aria-labelledby="featured-title">
+      <h3 id="featured-title">Featured Time Series <span class="project-status">— AIMS Mathematics</span></h3>
+      <div class="research-project-body">
+        <p><em>How can domain knowledge shape the topology extracted from a time series?</em></p>
+        <p>Weighted domain features can reveal a loop associated with a sharp temperature change that transition counts miss. A stability bound controls how much persistence diagrams change when the feature weights change.</p>
+        <p><strong>Why it matters <span aria-hidden="true">→</span></strong> Domain knowledge can guide which structures a representation reveals while keeping the effects of reweighting mathematically controlled.</p>
+        <p class="research-links"><a href="https://doi.org/10.3934/math.20241315">Paper</a>&nbsp;·&nbsp;<a href="https://arxiv.org/abs/2405.04796">arXiv</a></p>
+      </div>
+    </article>
+
+    <article id="p-music" class="research-project research-copy" data-paper="music" aria-labelledby="music-title">
+      <h3 id="music-title">Music Networks <span class="project-status">— Journal of Mathematics and Music</span></h3>
+      <div class="research-project-body">
+        <p><em>How does the choice of graph distance change the loops we see in music?</em></p>
+        <p>We establish inclusion relations among degree-one barcodes for three ordered distances and trace how loops and their lifetimes change in real music data.</p>
+        <p><strong>Why it matters <span aria-hidden="true">→</span></strong> The ordering of graph distances explains how geometry changes which structures topology reveals in real data.</p>
+        <p class="research-links"><a href="https://doi.org/10.1080/17459737.2025.2568844">Paper</a>&nbsp;·&nbsp;<a href="https://github.com/AI-hew-math/PH3dist">Code</a>&nbsp;·&nbsp;<a href="https://ai-hew-math.github.io/PH3dist/">Project</a></p>
+      </div>
+    </article>
+
+    <article id="p-schwartz" class="research-project research-copy" data-paper="schwartz" aria-labelledby="schwartz-title">
+      <h3 id="schwartz-title">Schwartz Duality and Spectral Methods <span class="project-status">— East Asian Journal on Applied Mathematics</span></h3>
+      <div class="research-project-body">
+        <p><em>How can spectral methods handle singular sources in nonlinear equations?</em></p>
+        <p>The Gibbs oscillations that direct projection suppressed in linear problems returned in nonlinear ones. We reformulated the source with a consistent discrete Heaviside derivative and tested the high-order spectral method on nonlinear and two-dimensional examples.</p>
+        <p><strong>Why it matters <span aria-hidden="true">→</span></strong> Diagnosing a failure in the discrete formulation guides how to extend a numerical method to new classes of equations.</p>
+        <p class="research-links"><a href="https://doi.org/10.4208/eajam.2025-089.130625">Paper</a>&nbsp;·&nbsp;<a href="https://arxiv.org/abs/2502.12432">arXiv</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="independent-discovery" class="program" aria-labelledby="discovery-title">
+    <h2 id="discovery-title"><span class="research-section-number" aria-hidden="true">03</span>Independent Mathematical Discovery</h2>
+    <article id="p-cech" class="research-project research-copy" data-paper="cech" aria-labelledby="cech-title">
+      <h3 id="cech-title">Random Čech Persistence <span class="project-status">— under review</span></h3>
+      <div id="diagram-discovery" class="research-project-body">
+        <p><em>Do random Čech complexes share a universal limiting law for persistence ratios?</em></p>
+        <p>In this single-author work, I disprove Conjectures&nbsp;2 and&nbsp;3 of Bobrowski and Skraba using a centering-invariant quantity computed through local geometry and asymptotics. It distinguishes the square and cube limiting laws and rules out the proposed left-skewed Gumbel law in both cases.</p>
+        <p><strong>Why it matters <span aria-hidden="true">→</span></strong> A new invariant made a global question tractable through local geometry, illustrating how finding the right quantity can settle open conjectures.</p>
+        <p class="research-links"><a href="https://arxiv.org/abs/2610.08257">arXiv</a>&nbsp;·&nbsp;<a href="https://www.nature.com/articles/s41598-023-37842-2#FPar2">Original conjectures</a>&nbsp;·&nbsp;<a href="talks.html#talk-kias-2026">KIAS talk</a></p>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Eunwoo Heo</strong><span>Graduate School of AI, UNIST</span></p>
+    <ul class="profiles">
+      <li><a href="about.html#contact">Contact</a></li>
+      <li><a href="https://scholar.google.com/citations?user=ToCmMl8AAAAJ">Google Scholar</a></li>
+      <li><a href="https://github.com/AI-hew-math">GitHub</a></li>
+      <li><a href="https://orcid.org/0009-0004-3886-1276">ORCID</a></li>
+      <li><a href="Eunwoo-Heo-CV.pdf">CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
