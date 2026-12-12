@@ -1,27 +1,62 @@
 [
   {
-    "id": "pnu-kyushu-2027",
-    "date": "2027-01-13",
+    "id": "kias-topology-data-2026",
+    "date": "2026-12-05",
     "text": {
-      "en": "Scheduled research talk at the <a href=\"https://sites.google.com/view/pnu-kyushu2027\">PNU–Kyushu Joint Research Workshop on Mathematics and Applications</a>, Jan 13–15, Nishijin Plaza, Fukuoka.",
-      "ko": "1월 13~15일 일본 후쿠오카 니시진 플라자에서 열리는 <a href=\"https://sites.google.com/view/pnu-kyushu2027\">부산대–규슈대 수학 및 응용 공동연구 워크숍</a>에서 발표할 예정입니다.",
-      "zh": "将于1月13日至15日在福冈西新广场举行的<a href=\"https://sites.google.com/view/pnu-kyushu2027\">釜山大学–九州大学数学与应用联合研究研讨会</a>上作研究报告。",
-      "ja": "1月13日〜15日に福岡の西新プラザで開催される<a href=\"https://sites.google.com/view/pnu-kyushu2027\">釜山大学校・九州大学 数学と応用の合同研究ワークショップ</a>で研究発表を予定しています。",
-      "es": "Ponencia prevista en el <a href=\"https://sites.google.com/view/pnu-kyushu2027\">Taller Conjunto PNU–Kyushu de Matemáticas y Aplicaciones</a>, del 13 al 15 de enero en Nishijin Plaza, Fukuoka.",
-      "fr": "Exposé de recherche prévu au <a href=\"https://sites.google.com/view/pnu-kyushu2027\">Atelier conjoint PNU–Kyushu sur les mathématiques et leurs applications</a>, du 13 au 15 janvier à Nishijin Plaza, Fukuoka."
+      "en": {
+        "headline": "Used local geometry to explain why strong universality fails.",
+        "detail": "In an <a href=\"talks.html#talk-kias-2026\">invited KIAS talk</a>, I presented my disproof of two conjectures on universality in random Čech persistence."
+      },
+      "ko": {
+        "headline": "국소 기하를 바탕으로 강한 보편성이 성립하지 않는 이유를 설명했습니다.",
+        "detail": "<a href=\"talks.html#talk-kias-2026\">고등과학원 초청 발표</a>에서 무작위 Čech 지속성의 보편성에 관한 두 추측을 반증한 제 결과를 소개했습니다."
+      },
+      "zh": {
+        "headline": "用局部几何解释了强普适性失效的原因。",
+        "detail": "在<a href=\"talks.html#talk-kias-2026\">韩国高等科学研究院的邀请报告</a>中，我介绍了自己对随机 Čech 持久性普适性两项猜想的反证。"
+      },
+      "ja": {
+        "headline": "局所幾何を用いて強い普遍性が成り立たない理由を解説しました。",
+        "detail": "<a href=\"talks.html#talk-kias-2026\">韓国高等科学研究院（KIAS）の招待講演</a>で、ランダム Čech パーシステンスの普遍性に関する二つの予想への反証を発表しました。"
+      },
+      "es": {
+        "headline": "Expliqué mediante geometría local por qué falla la universalidad fuerte.",
+        "detail": "En una <a href=\"talks.html#talk-kias-2026\">charla invitada en KIAS</a>, presenté mi refutación de dos conjeturas sobre la universalidad en la persistencia aleatoria de Čech."
+      },
+      "fr": {
+        "headline": "J’ai utilisé la géométrie locale pour expliquer l’échec de l’universalité forte.",
+        "detail": "Lors d’un <a href=\"talks.html#talk-kias-2026\">exposé invité au KIAS</a>, j’ai présenté ma réfutation de deux conjectures sur l’universalité en persistance aléatoire de Čech."
+      }
     }
   },
   {
-    "id": "kias-topology-data-2026",
-    "date": "2026-12-05",
-    "selected": true,
+    "id": "kms-annual-2026",
+    "date": "2026-10-29",
     "text": {
-      "en": "Gave an <a href=\"talks.html#talk-kias-2026\">invited talk</a> on random Čech persistence at the KIAS workshop on Topology and Data.",
-      "ko": "고등과학원 위상수학과 데이터 워크숍에서 무작위 Čech 지속성 연구를 <a href=\"talks.html#talk-kias-2026\">초청 발표</a>했습니다.",
-      "zh": "在韩国高等科学院（KIAS）的拓扑与数据研讨会上，就随机 Čech 持久性作了<a href=\"talks.html#talk-kias-2026\">邀请报告</a>。",
-      "ja": "KIASのトポロジーとデータに関するワークショップで、ランダム Čech 複体のパーシステンスについて<a href=\"talks.html#talk-kias-2026\">招待講演</a>を行いました。",
-      "es": "Impartí una <a href=\"talks.html#talk-kias-2026\">ponencia invitada</a> sobre la persistencia aleatoria de Čech en el taller de Topología y Datos de KIAS.",
-      "fr": "J’ai donné un <a href=\"talks.html#talk-kias-2026\">exposé invité</a> sur la persistance aléatoire de Čech à l’atelier de KIAS sur la topologie et les données."
+      "en": {
+        "headline": "Explained how point encodings affect graph classification.",
+        "detail": "At the <a href=\"https://www.kms.or.kr/conference/meet/program/session.html?period=94&amp;session_detail=1093\">KMS Annual Meeting</a>, I presented our PPE research and chaired a session on topology and geometry in data analysis."
+      },
+      "ko": {
+        "headline": "점의 표현 방식이 그래프 분류에 미치는 영향을 설명했습니다.",
+        "detail": "<a href=\"https://www.kms.or.kr/conference/meet/program/session.html?period=94&amp;session_detail=1093\">대한수학회 정기학술대회</a>에서 저희 PPE 연구를 발표하고 데이터 분석의 위상수학·기하학 특별 세션 좌장을 맡았습니다."
+      },
+      "zh": {
+        "headline": "解释了点的编码方式如何影响图分类。",
+        "detail": "我在<a href=\"https://www.kms.or.kr/conference/meet/program/session.html?period=94&amp;session_detail=1093\">韩国数学会年会</a>上报告了我们的 PPE 研究，并主持了数据分析中的拓扑与几何专题分会。"
+      },
+      "ja": {
+        "headline": "点の符号化がグラフ分類に与える影響を解説しました。",
+        "detail": "<a href=\"https://www.kms.or.kr/conference/meet/program/session.html?period=94&amp;session_detail=1093\">韓国数学会年次大会</a>で私たちの PPE 研究を発表し、データ解析における位相と幾何の特別セッションで座長を務めました。"
+      },
+      "es": {
+        "headline": "Expliqué cómo la codificación de los puntos afecta a la clasificación de grafos.",
+        "detail": "En la <a href=\"https://www.kms.or.kr/conference/meet/program/session.html?period=94&amp;session_detail=1093\">reunión anual de la KMS</a> presenté nuestra investigación sobre PPE y moderé una sesión sobre topología y geometría en el análisis de datos."
+      },
+      "fr": {
+        "headline": "J’ai expliqué comment l’encodage des points influence la classification des graphes.",
+        "detail": "À la <a href=\"https://www.kms.or.kr/conference/meet/program/session.html?period=94&amp;session_detail=1093\">réunion annuelle de la KMS</a>, j’ai présenté nos travaux sur PPE et présidé une session sur la topologie et la géométrie en analyse de données."
+      }
     }
   },
   {
@@ -29,12 +64,30 @@
     "date": "2026-10-13",
     "selected": true,
     "text": {
-      "en": "Released <a href=\"research.html#p-ppe\">Persistence Positional Encoding (PPE)</a>, which gives standard Transformers a token-level interface to persistence diagrams.",
-      "ko": "지속성 다이어그램을 표준 트랜스포머의 토큰으로 입력하는 <a href=\"research.html#p-ppe\">지속성 위치 인코딩(PPE)</a> 프리프린트를 공개했습니다.",
-      "zh": "发布了<a href=\"research.html#p-ppe\">持久性位置编码（PPE）</a>预印本，为标准 Transformer 提供持久图的词元级接口。",
-      "ja": "標準的な Transformer にパーシステンス図をトークンとして渡す<a href=\"research.html#p-ppe\">パーシステンス位置エンコーディング（PPE）</a>を公開しました。",
-      "es": "Publiqué la prepublicación <a href=\"research.html#p-ppe\">Codificación posicional de persistencia (PPE)</a>, que da a los Transformers estándar una interfaz de tokens para diagramas de persistencia.",
-      "fr": "J’ai publié la prépublication <a href=\"research.html#p-ppe\">Encodage positionnel de la persistance (PPE)</a>, qui donne aux Transformers standard une interface par tokens pour les diagrammes de persistance."
+      "en": {
+        "headline": "Turned persistence-diagram points into tokens for standard Transformers.",
+        "detail": "Our <a href=\"research.html#p-ppe\">PPE preprint</a> found that point encoding mattered more for graph classification accuracy than the downstream changes we tested."
+      },
+      "ko": {
+        "headline": "지속성 다이어그램의 각 점을 표준 트랜스포머의 토큰으로 표현했습니다.",
+        "detail": "<a href=\"research.html#p-ppe\">PPE 프리프린트</a>에서 그래프 분류 정확도에 점의 표현 방식이 비교한 후단 모듈 변경보다 더 큰 영향을 주는 것을 확인했습니다."
+      },
+      "zh": {
+        "headline": "将持久图中的点转换为标准 Transformer 的词元。",
+        "detail": "我们的 <a href=\"research.html#p-ppe\">PPE 预印本</a>发现，对图分类准确率而言，点的编码比所测试的下游改动影响更大。"
+      },
+      "ja": {
+        "headline": "パーシステンス図の点を標準の Transformer のトークンにしました。",
+        "detail": "私たちの <a href=\"research.html#p-ppe\">PPE プレプリント</a>では、グラフ分類の精度に対する点の符号化の影響が、比較した後段処理の変更より大きいことを確認しました。"
+      },
+      "es": {
+        "headline": "Convertimos los puntos de diagramas de persistencia en tokens para Transformers estándar.",
+        "detail": "En nuestra <a href=\"research.html#p-ppe\">prepublicación sobre PPE</a>, mostramos que la codificación de los puntos influyó más en la precisión de la clasificación de grafos que los cambios posteriores que evaluamos."
+      },
+      "fr": {
+        "headline": "Nous avons transformé les points des diagrammes de persistance en tokens pour les Transformers standard.",
+        "detail": "Notre <a href=\"research.html#p-ppe\">prépublication sur PPE</a> montre que l’encodage des points a davantage influé sur la précision de la classification des graphes que les changements en aval que nous avons testés."
+      }
     }
   },
   {
@@ -42,37 +95,60 @@
     "date": "2026-10-06",
     "selected": true,
     "text": {
-      "en": "Disproved Conjectures 2 and 3 of Bobrowski and Skraba in a preprint on <a href=\"research.html#p-cech\">random Čech persistence</a>.",
-      "ko": "<a href=\"research.html#p-cech\">무작위 Čech 지속성</a> 프리프린트에서 Bobrowski와 Skraba의 추측 2와 3을 반증했습니다.",
-      "zh": "在<a href=\"research.html#p-cech\">随机 Čech 持久性</a>预印本中反驳了 Bobrowski 和 Skraba 的猜想 2 与 3。",
-      "ja": "<a href=\"research.html#p-cech\">ランダム Čech 複体のパーシステンス</a>のプレプリントで、Bobrowski と Skraba の予想2と3を反証しました。",
-      "es": "Refuté las conjeturas 2 y 3 de Bobrowski y Skraba en una prepublicación sobre <a href=\"research.html#p-cech\">persistencia aleatoria de Čech</a>.",
-      "fr": "J’ai réfuté les conjectures 2 et 3 de Bobrowski et Skraba dans une prépublication sur la <a href=\"research.html#p-cech\">persistance aléatoire de Čech</a>."
-    }
-  },
-  {
-    "id": "kms-annual-2026",
-    "date": "2026-10",
-    "selected": true,
-    "text": {
-      "en": "Spoke on Persistence Positional Encoding and chaired a special session at the KMS Annual Meeting, GIST.",
-      "ko": "GIST에서 열린 대한수학회 정기학술대회에서 지속성 위치 인코딩을 발표하고 특별 세션의 좌장을 맡았습니다.",
-      "zh": "在光州科学技术院（GIST）举办的韩国数学会年会上，报告了持久性位置编码研究，并主持了一个专题分会。",
-      "ja": "GISTで開催された韓国数学会年次大会でパーシステンス位置エンコーディングを発表し、特別セッションの座長を務めました。",
-      "es": "Presenté la codificación posicional de persistencia y moderé una sesión especial en la reunión anual de la KMS, en GIST.",
-      "fr": "J’ai présenté l’encodage positionnel de la persistance et présidé une session spéciale lors de la réunion annuelle de la KMS à GIST."
+      "en": {
+        "headline": "Disproved Conjectures 2 and 3 on universality in <a href=\"research.html#p-cech\">random Čech persistence</a>.",
+        "detail": "I distinguished the square and cube limits with a centering-invariant quantity and presented the proof in an <a href=\"talks.html#talk-kias-2026\">invited KIAS talk</a>."
+      },
+      "ko": {
+        "headline": "<a href=\"research.html#p-cech\">무작위 Čech 지속성</a>의 보편성에 관한 추측 2와 3을 반증했습니다.",
+        "detail": "중심화에 불변인 양을 사용해 정사각형과 정육면체에서의 극한 분포를 구별했고, 그 결과를 <a href=\"talks.html#talk-kias-2026\">고등과학원 초청 발표</a>에서 소개했습니다."
+      },
+      "zh": {
+        "headline": "反驳了关于<a href=\"research.html#p-cech\">随机 Čech 持久性</a>普适性的猜想 2 和 3。",
+        "detail": "我用一个对中心化不变的量区分了正方形与立方体上的极限，并应邀在<a href=\"talks.html#talk-kias-2026\">韩国高等科学研究院</a>报告了结果。"
+      },
+      "ja": {
+        "headline": "<a href=\"research.html#p-cech\">ランダム Čech パーシステンス</a>の普遍性に関する予想 2 と 3 を反証しました。",
+        "detail": "中心化に対して不変な量で正方形と立方体の極限を区別し、<a href=\"talks.html#talk-kias-2026\">KIAS の招待講演</a>で結果を発表しました。"
+      },
+      "es": {
+        "headline": "Refuté las conjeturas 2 y 3 sobre la universalidad en la <a href=\"research.html#p-cech\">persistencia aleatoria de Čech</a>.",
+        "detail": "Distinguí los límites del cuadrado y del cubo mediante una cantidad invariante bajo centrado y presenté el resultado <a href=\"talks.html#talk-kias-2026\">por invitación en KIAS</a>."
+      },
+      "fr": {
+        "headline": "J’ai réfuté les conjectures 2 et 3 sur l’universalité en <a href=\"research.html#p-cech\">persistance aléatoire de Čech</a>.",
+        "detail": "Une quantité invariante par centrage m’a permis de distinguer les limites du carré et du cube, un résultat que j’ai présenté <a href=\"talks.html#talk-kias-2026\">sur invitation au KIAS</a>."
+      }
     }
   },
   {
     "id": "pohang-ai-academy-2026",
     "date": "2026-08-10",
     "text": {
-      "en": "<span class=\"talk\">4th Pohang AI and Gugak Academy</span><span class=\"event\">Instructor in a youth program on AI and Korean traditional music, organized by the City of Pohang and POSTECH MINDS in collaboration with the National Gugak Center. <a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">Program</a></span>",
-      "ko": "<span class=\"talk\">제4회 포항 AI 국악 아카데미</span><span class=\"event\">청소년 대상 AI·국악 프로그램 강사. 포항시와 POSTECH MINDS가 주관하고 국립국악원이 협력했습니다. <a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">프로그램</a></span>",
-      "zh": "<span class=\"talk\">第四届浦项人工智能与国乐学院</span><span class=\"event\">担任青少年人工智能与韩国传统音乐项目讲师。该项目由浦项市和 POSTECH MINDS 主办，并与韩国国立国乐院合作。<a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">日程</a></span>",
-      "ja": "<span class=\"talk\">第4回浦項AI・国楽アカデミー</span><span class=\"event\">浦項市と POSTECH MINDS が韓国国立国楽院と協力して実施した、青少年向けAI・韓国伝統音楽プログラムの講師。<a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">プログラム</a></span>",
-      "es": "<span class=\"talk\">Cuarta Academia de IA y Gugak de Pohang</span><span class=\"event\">Instructor en un programa para jóvenes sobre IA y música tradicional coreana organizado por la ciudad de Pohang y POSTECH MINDS con el Centro Nacional de Gugak. <a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">Programa</a></span>",
-      "fr": "<span class=\"talk\">Quatrième académie d’IA et de gugak de Pohang</span><span class=\"event\">Enseignant dans un programme pour jeunes sur l’IA et la musique traditionnelle coréenne, organisé par la ville de Pohang et POSTECH MINDS avec le Centre national de Gugak. <a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">Programme</a></span>"
+      "en": {
+        "headline": "Taught AI through Korean traditional music at the <a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">Pohang AI and Gugak Academy</a>.",
+        "detail": "I was an instructor in the fourth edition of the youth program run by the City of Pohang and POSTECH MINDS."
+      },
+      "ko": {
+        "headline": "<a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">포항 AI 국악 아카데미</a>에서 국악을 활용한 AI 수업을 진행했습니다.",
+        "detail": "포항시와 POSTECH MINDS가 주관한 제4회 청소년 프로그램에 강사로 참여했습니다."
+      },
+      "zh": {
+        "headline": "在<a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">浦项人工智能与国乐学院</a>以韩国传统音乐为素材教授人工智能。",
+        "detail": "我担任了浦项市与 POSTECH MINDS 主办的第四届青少年项目的讲师。"
+      },
+      "ja": {
+        "headline": "<a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">浦項 AI・国楽アカデミー</a>で韓国の伝統音楽を題材に AI を教えました。",
+        "detail": "浦項市と POSTECH MINDS が主催する第 4 回の青少年向けプログラムで講師を担当しました。"
+      },
+      "es": {
+        "headline": "Enseñé IA a partir de la música tradicional coreana en la <a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">Academia de IA y Gugak de Pohang</a>.",
+        "detail": "Fui instructor en la cuarta edición de este programa juvenil organizado por la ciudad de Pohang y POSTECH MINDS."
+      },
+      "fr": {
+        "headline": "J’ai enseigné l’IA à partir de la musique traditionnelle coréenne à l’<a href=\"https://sites.google.com/view/ai-gugak-2026/%ED%99%88\">Académie IA et Gugak de Pohang</a>.",
+        "detail": "J’étais intervenant à la quatrième édition de ce programme pour les jeunes, organisé par la ville de Pohang et POSTECH MINDS."
+      }
     }
   },
   {
@@ -80,60 +156,90 @@
     "date": "2026-07-09",
     "selected": true,
     "text": {
-      "en": "Presented <a href=\"publications.html#pub-mvprobe\">MVProbe</a>, a study of learned properties in model weights, at ICML 2026 in Seoul. The paper appeared in the ICML proceedings.",
-      "ko": "모델 가중치에 담긴 학습 특성을 읽는 <a href=\"publications.html#pub-mvprobe\">MVProbe</a>를 서울 ICML 2026에서 발표했습니다. 논문은 ICML 프로시딩에 게재되었습니다.",
-      "zh": "在首尔 ICML 2026 上展示了<a href=\"publications.html#pub-mvprobe\">MVProbe</a>，研究如何从模型权重读取学到的属性。论文发表于 ICML 会议论文集。",
-      "ja": "モデルの重みから学習済みの特性を読み取る<a href=\"publications.html#pub-mvprobe\">MVProbe</a>を、ソウルの ICML 2026 で発表しました。論文は会議録に掲載されました。",
-      "es": "Presenté <a href=\"publications.html#pub-mvprobe\">MVProbe</a>, un estudio sobre las propiedades aprendidas en los pesos del modelo, en ICML 2026 en Seúl. El artículo se publicó en las actas de ICML.",
-      "fr": "J’ai présenté <a href=\"publications.html#pub-mvprobe\">MVProbe</a>, une étude des propriétés apprises dans les poids des modèles, à ICML 2026 à Séoul. L’article est paru dans les actes de la conférence."
+      "en": {
+        "headline": "Showed how linear probes can confuse distinct model weights.",
+        "detail": "In our <a href=\"https://proceedings.mlr.press/v306/heo26a.html\">ICML 2026 paper</a>, MVProbe uses complementary views to infer fine-tuning categories from the weights of a single layer."
+      },
+      "ko": {
+        "headline": "선형 프로브가 서로 다른 모델 가중치를 구별하지 못하는 경우를 보였습니다.",
+        "detail": "<a href=\"https://proceedings.mlr.press/v306/heo26a.html\">ICML 2026 논문</a>에서 MVProbe는 한 층의 가중치를 여러 방식으로 읽어 미세조정 범주를 추론합니다."
+      },
+      "zh": {
+        "headline": "揭示了线性探针可能无法区分不同的模型权重。",
+        "detail": "在我们的 <a href=\"https://proceedings.mlr.press/v306/heo26a.html\">ICML 2026 论文</a>中，MVProbe 结合互补的权重视图，仅凭一层的权重推断微调类别。"
+      },
+      "ja": {
+        "headline": "線形プローブでは異なるモデルの重みを区別できない場合があることを示しました。",
+        "detail": "私たちの <a href=\"https://proceedings.mlr.press/v306/heo26a.html\">ICML 2026 論文</a>では、MVProbe が相補的な見方を組み合わせ、一つの層の重みからファインチューニングの種類を推定します。"
+      },
+      "es": {
+        "headline": "Demostramos que las sondas lineales pueden confundir pesos distintos de un modelo.",
+        "detail": "En nuestro <a href=\"https://proceedings.mlr.press/v306/heo26a.html\">artículo de ICML 2026</a>, MVProbe combina vistas complementarias para inferir categorías de ajuste fino a partir de los pesos de una sola capa."
+      },
+      "fr": {
+        "headline": "Nous avons montré que des sondes linéaires peuvent confondre des poids de modèles distincts.",
+        "detail": "Dans notre <a href=\"https://proceedings.mlr.press/v306/heo26a.html\">article à ICML 2026</a>, MVProbe combine des vues complémentaires pour inférer des catégories de spécialisation à partir des poids d’une seule couche."
+      }
     }
   },
   {
     "id": "ieie-video-poster",
     "date": "2026-06-25",
     "text": {
-      "en": "Co-authored <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">a poster on topology-aware video object segmentation</a> at the IEIE Summer Conference (P10-55).",
-      "ko": "대한전자공학회 하계학술대회 <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">위상 정보를 활용한 비디오 객체 분할 포스터</a>의 공동저자로 참여했습니다(P10-55).",
-      "zh": "共同署名的<a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">拓扑感知视频目标分割海报</a>在 IEIE 夏季会议展示（P10-55）。",
-      "ja": "IEIE 夏季会議（P10-55）の<a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">位相情報を用いた動画物体セグメンテーションのポスター</a>に共同著者として参加しました。",
-      "es": "Fui coautor de <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">un póster sobre segmentación de objetos en vídeo con información topológica</a> en el congreso de verano de IEIE (P10-55).",
-      "fr": "J’ai cosigné <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">un poster sur la segmentation d’objets vidéo guidée par la topologie</a> au congrès d’été de l’IEIE (P10-55)."
-    }
-  },
-  {
-    "id": "music-math-language-2026",
-    "date": "2026-06-18",
-    "text": {
-      "en": "<span class=\"talk\">Persistent Homology of Music Network with Three Different Distances</span><span class=\"event\">Poster, Music, Mathematics &amp; Language 2026 (KIAS–MINDS–ChosunCDS workshop), Seoul. <a href=\"https://sites.google.com/view/music-math-language-2026/posters\">Program</a> · <a href=\"https://github.com/AI-hew-math/PH3dist/blob/master/poster/poster.pdf\">Poster</a></span>",
-      "ko": "<span class=\"talk\">세 가지 거리에서 본 음악 네트워크의 지속적 호몰로지</span><span class=\"event\">Music, Mathematics &amp; Language 2026(KIAS–MINDS–ChosunCDS 공동 워크숍) 포스터 발표, 서울. <a href=\"https://sites.google.com/view/music-math-language-2026/posters\">프로그램</a> · <a href=\"https://github.com/AI-hew-math/PH3dist/blob/master/poster/poster.pdf\">포스터</a></span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Persistent Homology of Music Network with Three Different Distances</span><span class=\"event\">海报，“音乐、数学与语言 2026”（KIAS–MINDS–ChosunCDS 研讨会），首尔。<a href=\"https://sites.google.com/view/music-math-language-2026/posters\">日程</a> · <a href=\"https://github.com/AI-hew-math/PH3dist/blob/master/poster/poster.pdf\">海报</a></span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Persistent Homology of Music Network with Three Different Distances</span><span class=\"event\">ポスター発表、Music, Mathematics &amp; Language 2026（KIAS–MINDS–ChosunCDS ワークショップ）、ソウル。<a href=\"https://sites.google.com/view/music-math-language-2026/posters\">プログラム</a> · <a href=\"https://github.com/AI-hew-math/PH3dist/blob/master/poster/poster.pdf\">ポスター</a></span>",
-      "es": "<span class=\"talk\" lang=\"en\">Persistent Homology of Music Network with Three Different Distances</span><span class=\"event\">Póster en Música, Matemáticas y Lenguaje 2026 (taller KIAS–MINDS–ChosunCDS), Seúl. <a href=\"https://sites.google.com/view/music-math-language-2026/posters\">Programa</a> · <a href=\"https://github.com/AI-hew-math/PH3dist/blob/master/poster/poster.pdf\">Póster</a></span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Persistent Homology of Music Network with Three Different Distances</span><span class=\"event\">Poster à Musique, mathématiques et langage 2026 (atelier KIAS–MINDS–ChosunCDS), Séoul. <a href=\"https://sites.google.com/view/music-math-language-2026/posters\">Programme</a> · <a href=\"https://github.com/AI-hew-math/PH3dist/blob/master/poster/poster.pdf\">Poster</a></span>"
+      "en": {
+        "headline": "Co-authored research on topology-guided video segmentation.",
+        "detail": "Our <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">IEIE poster</a> investigated how to reduce discontinuities between successive object masks."
+      },
+      "ko": {
+        "headline": "위상 정보를 활용한 비디오 객체 분할 연구에 공동저자로 참여했습니다.",
+        "detail": "<a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">대한전자공학회 포스터</a>에서 연속 프레임의 객체 마스크 사이에 생기는 불연속을 줄이는 방법을 연구했습니다."
+      },
+      "zh": {
+        "headline": "作为共同作者参与了拓扑引导的视频分割研究。",
+        "detail": "我们的 <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">IEIE 海报</a>探讨了如何减少相邻帧物体掩码之间的不连续。"
+      },
+      "ja": {
+        "headline": "位相を利用した動画の物体セグメンテーション研究に共著者として参加しました。",
+        "detail": "私たちの <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">IEIE のポスター</a>では、連続するフレーム間で物体マスクの不連続を抑える方法を検討しました。"
+      },
+      "es": {
+        "headline": "Fui coautor de un trabajo sobre segmentación de objetos en vídeo guiada por topología.",
+        "detail": "En nuestro <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">póster de la IEIE</a>, estudiamos cómo reducir las discontinuidades entre máscaras de fotogramas sucesivos."
+      },
+      "fr": {
+        "headline": "J’ai coécrit un travail sur la segmentation d’objets en vidéo guidée par la topologie.",
+        "detail": "Dans notre <a href=\"https://conf.theieie.org/2026s/download/session_program_20260602.pdf#page=51\">poster à l’IEIE</a>, nous avons étudié comment réduire les discontinuités entre les masques d’images successives."
+      }
     }
   },
   {
     "id": "novatus-ai-lecture",
     "date": "2026-05-29",
     "text": {
-      "en": "<span class=\"talk\">Introduction to AI II</span><span class=\"event\">Invited lecturer, UNIST AI Novatus Academia. Full-day theory and hands-on sessions for HD Hyundai Heavy Industries engineers at UNIST Pioneers Campus.</span>",
-      "ko": "<span class=\"talk\">인공지능 개론 II</span><span class=\"event\">UNIST AI 노바투스 아카데미 초청 강사. UNIST 파이오니어스 캠퍼스에서 HD현대중공업 엔지니어를 대상으로 종일 이론·실습 교육을 진행했습니다.</span>",
-      "zh": "<span class=\"talk\">人工智能导论 II</span><span class=\"event\">UNIST AI Novatus Academia 特邀讲师，在 UNIST Pioneers Campus 为 HD 现代重工业工程师开展全天理论与实践教学。</span>",
-      "ja": "<span class=\"talk\">AI入門 II</span><span class=\"event\">UNIST AI Novatus Academia の招待講師として、UNIST Pioneers Campus で HD Hyundai Heavy Industries の技術者に終日の理論講義と実習を実施。</span>",
-      "es": "<span class=\"talk\">Introducción a la IA II</span><span class=\"event\">Docente invitado en UNIST AI Novatus Academia. Jornada de teoría y práctica para ingenieros de HD Hyundai Heavy Industries en UNIST Pioneers Campus.</span>",
-      "fr": "<span class=\"talk\">Introduction à l’IA II</span><span class=\"event\">Intervenant invité à UNIST AI Novatus Academia. Journée de cours théoriques et pratiques pour les ingénieurs de HD Hyundai Heavy Industries à UNIST Pioneers Campus.</span>"
-    }
-  },
-  {
-    "id": "mvprobe-preprint",
-    "date": "2026-05-22",
-    "text": {
-      "en": "Posted the <a href=\"https://arxiv.org/abs/2605.23410\">MVProbe preprint</a> after acceptance at ICML 2026.",
-      "ko": "ICML 2026 채택 소식과 함께 <a href=\"https://arxiv.org/abs/2605.23410\">MVProbe 프리프린트</a>를 공개했습니다.",
-      "zh": "发布了<a href=\"https://arxiv.org/abs/2605.23410\">MVProbe 预印本</a>，并公布了论文获 ICML 2026 接收的消息。",
-      "ja": "ICML 2026 への採択を報告し、<a href=\"https://arxiv.org/abs/2605.23410\">MVProbe のプレプリント</a>を公開しました。",
-      "es": "Publiqué la <a href=\"https://arxiv.org/abs/2605.23410\">prepublicación de MVProbe</a> tras su aceptación en ICML 2026.",
-      "fr": "J’ai mis en ligne la <a href=\"https://arxiv.org/abs/2605.23410\">prépublication de MVProbe</a> après son acceptation à ICML 2026."
+      "en": {
+        "headline": "Taught a full-day AI course for HD Hyundai Heavy Industries engineers.",
+        "detail": "I taught AI theory and hands-on sessions as an invited instructor at <a href=\"about.html#teaching\">UNIST AI Novatus Academia</a>."
+      },
+      "ko": {
+        "headline": "HD현대중공업 엔지니어를 대상으로 종일 AI 교육을 진행했습니다.",
+        "detail": "<a href=\"about.html#teaching\">UNIST AI 노바투스 아카데미</a> 초청 강사로 이론과 실습을 지도했습니다."
+      },
+      "zh": {
+        "headline": "为 HD 现代重工工程师开设了一整天的人工智能课程。",
+        "detail": "我作为 <a href=\"about.html#teaching\">UNIST AI Novatus Academia</a> 的受邀讲师教授了理论和实践。"
+      },
+      "ja": {
+        "headline": "HD 現代重工業の技術者向けに終日の AI 講座を担当しました。",
+        "detail": "<a href=\"about.html#teaching\">UNIST AI Novatus Academia</a> の招待講師として、理論の講義と実習を行いました。"
+      },
+      "es": {
+        "headline": "Impartí un curso de IA de jornada completa para ingenieros de HD Hyundai Heavy Industries.",
+        "detail": "Como profesor invitado en <a href=\"about.html#teaching\">UNIST AI Novatus Academia</a>, impartí teoría y dirigí sesiones prácticas."
+      },
+      "fr": {
+        "headline": "J’ai assuré une journée de formation en IA pour des ingénieurs de HD Hyundai Heavy Industries.",
+        "detail": "J’ai donné les cours théoriques et pratiques comme intervenant invité à l’<a href=\"about.html#teaching\">UNIST AI Novatus Academia</a>."
+      }
     }
   },
   {
@@ -141,36 +247,90 @@
     "date": "2026-02-05",
     "selected": true,
     "text": {
-      "en": "Received an IPIU 2026 award for the first-author poster <a href=\"talks.html#talk-ipiu-2026\">Topology-Based Model Classification in Weight Space</a>.",
-      "ko": "제1저자 포스터 <a href=\"talks.html#talk-ipiu-2026\">가중치 공간에서의 위상 기반 모델 분류</a>로 IPIU 2026에서 수상했습니다.",
-      "zh": "凭第一作者海报<a href=\"talks.html#talk-ipiu-2026\">基于拓扑的权重空间模型分类</a>获得 IPIU 2026 奖项。",
-      "ja": "筆頭著者のポスター<a href=\"talks.html#talk-ipiu-2026\">重み空間におけるトポロジーに基づくモデル分類</a>で IPIU 2026 の賞を受賞しました。",
-      "es": "Recibí un premio en IPIU 2026 por el póster como primer autor <a href=\"talks.html#talk-ipiu-2026\">Clasificación de modelos en el espacio de pesos mediante topología</a>.",
-      "fr": "J’ai reçu un prix à IPIU 2026 pour le poster en premier auteur <a href=\"talks.html#talk-ipiu-2026\">Classification topologique de modèles dans l’espace des poids</a>."
+      "en": {
+        "headline": "Received an IPIU 2026 award for topology-based model classification.",
+        "detail": "I was first author of the <a href=\"talks.html#talk-ipiu-2026\">poster on classifying models from their weights</a>."
+      },
+      "ko": {
+        "headline": "위상 기반 모델 분류 연구로 IPIU 2026에서 수상했습니다.",
+        "detail": "<a href=\"talks.html#talk-ipiu-2026\">가중치에서 모델을 분류하는 포스터</a>의 제1저자로 참여했습니다."
+      },
+      "zh": {
+        "headline": "凭借基于拓扑的模型分类研究获得 IPIU 2026 奖项。",
+        "detail": "我是这项<a href=\"talks.html#talk-ipiu-2026\">基于权重进行模型分类的海报</a>的第一作者。"
+      },
+      "ja": {
+        "headline": "位相に基づくモデル分類の研究で IPIU 2026 の賞を受けました。",
+        "detail": "<a href=\"talks.html#talk-ipiu-2026\">重みからモデルを分類するポスター</a>の筆頭著者です。"
+      },
+      "es": {
+        "headline": "Recibí un premio en IPIU 2026 por un trabajo de clasificación topológica de modelos.",
+        "detail": "Fui primer autor del <a href=\"talks.html#talk-ipiu-2026\">póster sobre clasificación de modelos a partir de sus pesos</a>."
+      },
+      "fr": {
+        "headline": "J’ai reçu un prix à IPIU 2026 pour des travaux sur la classification topologique de modèles.",
+        "detail": "J’étais le premier auteur du <a href=\"talks.html#talk-ipiu-2026\">poster sur la classification des modèles à partir de leurs poids</a>."
+      }
     }
   },
   {
     "id": "schwartz-publication",
     "date": "2025-11-14",
     "text": {
-      "en": "<a href=\"publications.html#pub-schwartz\">Schwartz duality for singularly perturbed differential equations</a> appeared online in the East Asian Journal on Applied Mathematics.",
-      "ko": "<a href=\"publications.html#pub-schwartz\">특이 섭동 미분방정식의 슈바르츠 쌍대성</a> 논문이 East Asian Journal on Applied Mathematics에 온라인 게재되었습니다.",
-      "zh": "<a href=\"publications.html#pub-schwartz\">奇异摄动微分方程的 Schwartz 对偶</a>论文在 East Asian Journal on Applied Mathematics 在线发表。",
-      "ja": "<a href=\"publications.html#pub-schwartz\">特異摂動微分方程式に対する Schwartz 双対性</a>の論文が East Asian Journal on Applied Mathematics にオンライン掲載されました。",
-      "es": "<a href=\"publications.html#pub-schwartz\">Dualidad de Schwartz para ecuaciones diferenciales con perturbaciones singulares</a> se publicó en línea en East Asian Journal on Applied Mathematics.",
-      "fr": "<a href=\"publications.html#pub-schwartz\">Dualité de Schwartz pour les équations différentielles à perturbation singulière</a> est paru en ligne dans East Asian Journal on Applied Mathematics."
+      "en": {
+        "headline": "Extended a spectral method for singular sources to nonlinear problems.",
+        "detail": "Our <a href=\"publications.html#pub-schwartz\">East Asian Journal on Applied Mathematics paper</a> reformulates the discrete source and tests it on nonlinear and two-dimensional equations."
+      },
+      "ko": {
+        "headline": "특이 소스 항을 다루는 스펙트럴 방법을 비선형 문제로 확장했습니다.",
+        "detail": "<a href=\"publications.html#pub-schwartz\">East Asian Journal on Applied Mathematics 논문</a>에서 소스 항의 이산화를 다시 정식화하고 비선형 및 2차원 방정식에 적용했습니다."
+      },
+      "zh": {
+        "headline": "将处理奇异源项的谱方法推广到非线性问题。",
+        "detail": "我们在 <a href=\"publications.html#pub-schwartz\">East Asian Journal on Applied Mathematics 的论文</a>中重新构造了离散源项，并在非线性和二维方程上进行了检验。"
+      },
+      "ja": {
+        "headline": "特異なソース項を扱うスペクトル法を非線形問題に拡張しました。",
+        "detail": "私たちの <a href=\"publications.html#pub-schwartz\">East Asian Journal on Applied Mathematics 論文</a>ではソース項の離散化を組み直し、非線形方程式と二次元方程式で検証しました。"
+      },
+      "es": {
+        "headline": "Extendimos un método espectral para fuentes singulares a problemas no lineales.",
+        "detail": "En nuestro <a href=\"publications.html#pub-schwartz\">artículo en East Asian Journal on Applied Mathematics</a>, reformulamos la fuente discreta y la probamos en ecuaciones no lineales y bidimensionales."
+      },
+      "fr": {
+        "headline": "Nous avons étendu une méthode spectrale pour les sources singulières aux problèmes non linéaires.",
+        "detail": "Notre <a href=\"publications.html#pub-schwartz\">article dans East Asian Journal on Applied Mathematics</a> reformule la source discrète et la teste sur des équations non linéaires et bidimensionnelles."
+      }
     }
   },
   {
     "id": "music-networks-publication",
     "date": "2025-11-04",
     "text": {
-      "en": "<a href=\"publications.html#pub-music\">Persistent homology of music networks with three distances</a> appeared online in the Journal of Mathematics and Music.",
-      "ko": "<a href=\"publications.html#pub-music\">세 가지 거리에서의 음악 네트워크 지속적 호몰로지</a> 논문이 Journal of Mathematics and Music에 온라인 게재되었습니다.",
-      "zh": "<a href=\"publications.html#pub-music\">三种距离下音乐网络的持久同调</a>论文在 Journal of Mathematics and Music 在线发表。",
-      "ja": "<a href=\"publications.html#pub-music\">三つの距離を用いた音楽ネットワークのパーシステントホモロジー</a>の論文が Journal of Mathematics and Music にオンライン掲載されました。",
-      "es": "<a href=\"publications.html#pub-music\">Homología persistente de redes musicales con tres distancias</a> se publicó en línea en Journal of Mathematics and Music.",
-      "fr": "<a href=\"publications.html#pub-music\">Homologie persistante de réseaux musicaux selon trois distances</a> est paru en ligne dans Journal of Mathematics and Music."
+      "en": {
+        "headline": "Traced how graph distances change the loops revealed in music.",
+        "detail": "Our <a href=\"publications.html#pub-music\">Journal of Mathematics and Music paper</a> proves inclusion relations for degree-one barcodes across three ordered distances and tests them on music data."
+      },
+      "ko": {
+        "headline": "그래프 거리의 선택에 따라 음악 네트워크에서 드러나는 순환 구조가 어떻게 달라지는지 밝혔습니다.",
+        "detail": "<a href=\"publications.html#pub-music\">Journal of Mathematics and Music 논문</a>에서 순서가 있는 세 거리의 1차원 바코드 사이 포함 관계를 증명하고 실제 음악 데이터로 확인했습니다."
+      },
+      "zh": {
+        "headline": "揭示了图距离如何改变音乐中可见的环结构。",
+        "detail": "我们的 <a href=\"publications.html#pub-music\">Journal of Mathematics and Music 论文</a>证明了三种有序距离下一维条形码的包含关系，并用真实音乐数据进行了检验。"
+      },
+      "ja": {
+        "headline": "グラフの距離によって音楽データに現れるループがどう変わるかを明らかにしました。",
+        "detail": "私たちの <a href=\"publications.html#pub-music\">Journal of Mathematics and Music 論文</a>では、順序のある三つの距離について一次のバーコードの包含関係を証明し、実際の音楽データで検証しました。"
+      },
+      "es": {
+        "headline": "Describimos cómo las distancias de un grafo cambian los ciclos que revela la música.",
+        "detail": "Nuestro <a href=\"publications.html#pub-music\">artículo en Journal of Mathematics and Music</a> demuestra relaciones de inclusión entre códigos de barras de grado uno para tres distancias ordenadas y las comprueba en datos musicales."
+      },
+      "fr": {
+        "headline": "Nous avons montré comment les distances dans un graphe modifient les cycles révélés par les données musicales.",
+        "detail": "Notre <a href=\"publications.html#pub-music\">article dans Journal of Mathematics and Music</a> établit des relations d’inclusion entre les codes-barres de degré un pour trois distances ordonnées et les vérifie sur des données musicales."
+      }
     }
   },
   {
@@ -178,37 +338,60 @@
     "date": "2025-11",
     "selected": true,
     "text": {
-      "en": "<a href=\"publications.html#pub-phlp\">PHLP</a> appeared online in Neurocomputing. It uses persistent homology for interpretable link prediction.",
-      "ko": "해석 가능한 링크 예측에 지속적 호몰로지를 활용하는 <a href=\"publications.html#pub-phlp\">PHLP</a> 논문이 Neurocomputing에 온라인 게재되었습니다.",
-      "zh": "<a href=\"publications.html#pub-phlp\">PHLP</a> 论文在 Neurocomputing 在线发表，利用持久同调实现可解释的链接预测。",
-      "ja": "解釈可能なリンク予測にパーシステントホモロジーを用いる<a href=\"publications.html#pub-phlp\">PHLP</a>の論文が Neurocomputing にオンライン掲載されました。",
-      "es": "<a href=\"publications.html#pub-phlp\">PHLP</a> se publicó en línea en Neurocomputing. Utiliza homología persistente para la predicción interpretable de enlaces.",
-      "fr": "<a href=\"publications.html#pub-phlp\">PHLP</a> est paru en ligne dans Neurocomputing. Ce travail utilise l’homologie persistante pour rendre la prédiction de liens interprétable."
+      "en": {
+        "headline": "Recovered a distinction lost by topological features for link prediction.",
+        "detail": "In our <a href=\"research.html#p-phlp\">Neurocomputing paper on PHLP</a>, we traced a feature collision to distance-based labels and resolved it by adding node degree."
+      },
+      "ko": {
+        "headline": "링크 예측용 위상 특징에서 사라진 차이를 찾아 복원했습니다.",
+        "detail": "<a href=\"research.html#p-phlp\">Neurocomputing의 PHLP 논문</a>에서 거리 기반 라벨 때문에 서로 다른 이웃 구조가 같은 특징을 갖게 됨을 확인하고, 노드 차수를 더해 구별했습니다."
+      },
+      "zh": {
+        "headline": "诊断并修复了链接预测中拓扑特征丢失的区分。",
+        "detail": "在我们的 <a href=\"research.html#p-phlp\">Neurocomputing PHLP 论文</a>中，我们发现基于距离的标签会使不同邻域产生相同特征，并通过加入节点度数加以区分。"
+      },
+      "ja": {
+        "headline": "リンク予測の位相特徴が失った区別を特定し、取り戻しました。",
+        "detail": "私たちの <a href=\"research.html#p-phlp\">Neurocomputing の PHLP 論文</a>では、距離に基づくラベルによって異なる近傍が同じ特徴を持つ原因を特定し、ノードの次数を加えて区別しました。"
+      },
+      "es": {
+        "headline": "Identificamos y recuperamos una distinción perdida por las características topológicas en la predicción de enlaces.",
+        "detail": "En nuestro <a href=\"research.html#p-phlp\">artículo sobre PHLP en Neurocomputing</a>, rastreamos la coincidencia de características hasta las etiquetas basadas en distancias y distinguimos las vecindades al incorporar el grado de los nodos."
+      },
+      "fr": {
+        "headline": "Nous avons identifié et rétabli une distinction perdue par les caractéristiques topologiques en prédiction de liens.",
+        "detail": "Dans notre <a href=\"research.html#p-phlp\">article sur PHLP dans Neurocomputing</a>, nous avons identifié les étiquettes fondées sur les distances comme cause de la collision et distingué les voisinages en ajoutant le degré des sommets."
+      }
     }
   },
   {
     "id": "tda-im-2025",
     "date": "2025-08-06",
-    "selected": true,
     "text": {
-      "en": "Presented <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">total persistence difference</a>, a way to quantify graph topology, at TDA+IM 2025 in Fukuoka.",
-      "ko": "후쿠오카 TDA+IM 2025에서 그래프의 위상 구조를 정량화하는 <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">총 지속성 차이</a>를 발표했습니다.",
-      "zh": "在福冈 TDA+IM 2025 会议上报告了用于量化图拓扑结构的<a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">总持续性差异</a>。",
-      "ja": "福岡で開催された TDA+IM 2025 で、グラフの位相構造を定量化する<a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">総持続性差</a>を発表しました。",
-      "es": "Presenté la <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">diferencia de persistencia total</a>, una medida de la topología de grafos, en TDA+IM 2025, en Fukuoka.",
-      "fr": "J’ai présenté la <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">différence de persistance totale</a>, une mesure de la topologie des graphes, à TDA+IM 2025, à Fukuoka."
-    }
-  },
-  {
-    "id": "phd-mathematics",
-    "date": "2025-08",
-    "text": {
-      "en": "Received a Ph.D. in Mathematics from POSTECH with a <a href=\"publications.html#pub-thesis\">dissertation on persistent homology of graph data</a>, advised by Jae-Hun Jung.",
-      "ko": "정재훈 교수의 지도 아래 <a href=\"publications.html#pub-thesis\">그래프 데이터의 지속적 호몰로지</a>를 연구하여 POSTECH에서 수학 박사학위를 받았습니다.",
-      "zh": "在 Jae-Hun Jung 指导下完成<a href=\"publications.html#pub-thesis\">图数据持久同调博士论文</a>，获 POSTECH 数学博士学位。",
-      "ja": "Jae-Hun Jung の指導のもと<a href=\"publications.html#pub-thesis\">グラフデータのパーシステントホモロジーに関する博士論文</a>を執筆し、POSTECH で数学の博士号を取得しました。",
-      "es": "Obtuve el doctorado en Matemáticas en POSTECH con una <a href=\"publications.html#pub-thesis\">tesis sobre homología persistente de datos de grafos</a>, dirigida por Jae-Hun Jung.",
-      "fr": "J’ai obtenu un doctorat en mathématiques à POSTECH avec une <a href=\"publications.html#pub-thesis\">thèse sur l’homologie persistante des données de graphes</a>, sous la direction de Jae-Hun Jung."
+      "en": {
+        "headline": "Used total persistence difference to quantify the topology of graphs.",
+        "detail": "I presented our approach at <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">TDA+IM 2025 in Fukuoka</a>."
+      },
+      "ko": {
+        "headline": "총 지속성 차이로 그래프의 위상 구조를 정량화했습니다.",
+        "detail": "저희 접근법을 <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">후쿠오카 TDA+IM 2025</a>에서 발표했습니다."
+      },
+      "zh": {
+        "headline": "用总持久性差量化图的拓扑。",
+        "detail": "我在福冈举行的 <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">TDA+IM 2025</a> 上报告了我们的方法。"
+      },
+      "ja": {
+        "headline": "総持続性差を使ってグラフの位相構造を定量化しました。",
+        "detail": "福岡で開催された <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">TDA+IM 2025</a> で私たちの手法を発表しました。"
+      },
+      "es": {
+        "headline": "Cuantificamos la topología de grafos mediante la diferencia de persistencia total.",
+        "detail": "Presenté nuestro enfoque en <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">TDA+IM 2025 en Fukuoka</a>."
+      },
+      "fr": {
+        "headline": "Nous avons quantifié la topologie de graphes par la différence de persistance totale.",
+        "detail": "J’ai présenté notre approche à <a href=\"https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf\">TDA+IM 2025 à Fukuoka</a>."
+      }
     }
   },
   {
@@ -216,121 +399,151 @@
     "date": "2025-08",
     "selected": true,
     "text": {
-      "en": "Joined the UNIST Graduate School of AI as an <a href=\"about.html#honors\">InnoCORE Postdoctoral Fellow</a>, funded by Korea’s Ministry of Science and ICT.",
-      "ko": "과학기술정보통신부 지원 <a href=\"about.html#honors\">InnoCORE 박사후연구원</a>으로 UNIST 인공지능대학원에 합류했습니다.",
-      "zh": "加入 UNIST 人工智能研究生院，担任由韩国科学技术信息通信部资助的 <a href=\"about.html#honors\">InnoCORE 博士后研究员</a>。",
-      "ja": "韓国科学技術情報通信部の支援を受ける <a href=\"about.html#honors\">InnoCORE 博士研究員</a>として、UNIST 人工知能大学院に着任しました。",
-      "es": "Me incorporé a la Escuela de Posgrado de IA de UNIST como <a href=\"about.html#honors\">investigador posdoctoral InnoCORE</a>, con financiación del Ministerio de Ciencia y TIC de Corea.",
-      "fr": "J’ai rejoint l’École supérieure d’IA d’UNIST comme <a href=\"about.html#honors\">chercheur postdoctoral InnoCORE</a>, avec le soutien du ministère coréen des Sciences et des TIC."
-    }
-  },
-  {
-    "id": "music-networks-preprint",
-    "date": "2025-06-16",
-    "text": {
-      "en": "Released a <a href=\"https://arxiv.org/abs/2506.13595\">preprint on three graph distances for music networks</a>.",
-      "ko": "<a href=\"https://arxiv.org/abs/2506.13595\">음악 네트워크에서 세 가지 그래프 거리를 비교한 프리프린트</a>를 공개했습니다.",
-      "zh": "发布了<a href=\"https://arxiv.org/abs/2506.13595\">音乐网络中三种图距离的预印本</a>。",
-      "ja": "<a href=\"https://arxiv.org/abs/2506.13595\">音楽ネットワークにおける三つのグラフ距離のプレプリント</a>を公開しました。",
-      "es": "Publiqué una <a href=\"https://arxiv.org/abs/2506.13595\">prepublicación sobre tres distancias de grafo para redes musicales</a>.",
-      "fr": "J’ai publié une <a href=\"https://arxiv.org/abs/2506.13595\">prépublication sur trois distances de graphe pour les réseaux musicaux</a>."
-    }
-  },
-  {
-    "id": "schwartz-preprint",
-    "date": "2025-02-18",
-    "text": {
-      "en": "Released a <a href=\"https://arxiv.org/abs/2502.12432\">preprint on Schwartz duality and Chebyshev spectral methods</a>.",
-      "ko": "<a href=\"https://arxiv.org/abs/2502.12432\">슈바르츠 쌍대성과 체비쇼프 스펙트럴 방법에 관한 프리프린트</a>를 공개했습니다.",
-      "zh": "发布了<a href=\"https://arxiv.org/abs/2502.12432\">Schwartz 对偶与 Chebyshev 谱方法的预印本</a>。",
-      "ja": "<a href=\"https://arxiv.org/abs/2502.12432\">Schwartz 双対性とチェビシェフ・スペクトル法のプレプリント</a>を公開しました。",
-      "es": "Publiqué una <a href=\"https://arxiv.org/abs/2502.12432\">prepublicación sobre dualidad de Schwartz y métodos espectrales de Chebyshev</a>.",
-      "fr": "J’ai publié une <a href=\"https://arxiv.org/abs/2502.12432\">prépublication sur la dualité de Schwartz et les méthodes spectrales de Tchebychev</a>."
+      "en": {
+        "headline": "Joined UNIST as an <a href=\"about.html#honors\">InnoCORE Postdoctoral Fellow</a>.",
+        "detail": "After my mathematics Ph.D. at POSTECH, I began research in UNIST’s Graduate School of AI with fellowship support from Korea’s Ministry of Science and ICT."
+      },
+      "ko": {
+        "headline": "<a href=\"about.html#honors\">InnoCORE 박사후연구원</a>으로 UNIST에 합류했습니다.",
+        "detail": "POSTECH에서 수학 박사학위를 받은 뒤 과학기술정보통신부의 펠로십 지원으로 UNIST 인공지능대학원에서 연구를 시작했습니다."
+      },
+      "zh": {
+        "headline": "以 <a href=\"about.html#honors\">InnoCORE 博士后研究员</a>身份加入 UNIST。",
+        "detail": "在 POSTECH 获得数学博士学位后，我在韩国科学技术信息通信部资助下到 UNIST 人工智能研究生院从事研究。"
+      },
+      "ja": {
+        "headline": "<a href=\"about.html#honors\">InnoCORE 博士研究員</a>として UNIST に着任しました。",
+        "detail": "POSTECH で数学の博士号を取得した後、韓国科学技術情報通信部の支援を受けて UNIST 人工知能大学院で研究を始めました。"
+      },
+      "es": {
+        "headline": "Me incorporé a UNIST como <a href=\"about.html#honors\">investigador posdoctoral InnoCORE</a>.",
+        "detail": "Tras doctorarme en matemáticas en POSTECH, me incorporé a la Escuela de Posgrado de IA con financiación del Ministerio de Ciencia y TIC de Corea."
+      },
+      "fr": {
+        "headline": "J’ai rejoint UNIST comme <a href=\"about.html#honors\">chercheur postdoctoral InnoCORE</a>.",
+        "detail": "Après mon doctorat en mathématiques à POSTECH, j’ai intégré l’École supérieure d’IA avec le soutien du ministère coréen des Sciences et des TIC."
+      }
     }
   },
   {
     "id": "postech-pnu-invited",
     "date": "2025-02-13",
-    "selected": true,
     "text": {
-      "en": "Gave an invited talk on <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">path-representable distances and persistent homology</a> at the POSTECH–PNU BK21 FOUR Workshop.",
-      "ko": "POSTECH–부산대 BK21 FOUR 워크숍에서 <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">경로로 표현되는 거리와 지속적 호몰로지</a>를 초청 발표했습니다.",
-      "zh": "在 POSTECH–PNU BK21 FOUR 研讨会上就<a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">路径可表示距离与持久同调</a>作邀请报告。",
-      "ja": "POSTECH–PNU BK21 FOUR ワークショップで<a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">経路表現可能距離とパーシステントホモロジー</a>について招待講演しました。",
-      "es": "Impartí una ponencia invitada sobre <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">distancias representables por caminos y homología persistente</a> en el taller POSTECH–PNU BK21 FOUR.",
-      "fr": "J’ai donné un exposé invité sur les <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">distances représentables par des chemins et l’homologie persistante</a> à l’atelier POSTECH–PNU BK21 FOUR."
-    }
-  },
-  {
-    "id": "postech-pnu-phlp-poster",
-    "date": "2025-02-12",
-    "text": {
-      "en": "Co-authored a <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">PHLP poster</a> presented by Junwon You at the POSTECH–PNU BK21 FOUR Workshop, February 12–13.",
-      "ko": "2월 12~13일 POSTECH–부산대 BK21 FOUR 워크숍에서 유준원이 발표한 <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">PHLP 포스터</a>의 공동저자로 참여했습니다.",
-      "zh": "共同署名的<a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">PHLP 海报</a>由 Junwon You 在2月12日至13日的 POSTECH–PNU BK21 FOUR 研讨会上展示。",
-      "ja": "2月12〜13日の POSTECH–PNU BK21 FOUR ワークショップで Junwon You が発表した<a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">PHLP のポスター</a>に共同著者として参加しました。",
-      "es": "Fui coautor de <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">un póster sobre PHLP</a> presentado por Junwon You en el taller POSTECH–PNU BK21 FOUR del 12 al 13 de febrero.",
-      "fr": "J’ai cosigné <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">un poster sur PHLP</a> présenté par Junwon You à l’atelier POSTECH–PNU BK21 FOUR des 12 et 13 février."
+      "en": {
+        "headline": "Explained what persists when graph distances change.",
+        "detail": "I presented our results on path-representable distances in an <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">invited talk at the POSTECH–PNU BK21 FOUR Workshop</a>."
+      },
+      "ko": {
+        "headline": "그래프 거리를 바꿀 때 어떤 위상 정보가 남는지 설명했습니다.",
+        "detail": "경로로 표현되는 거리에 관한 저희 결과를 <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">POSTECH–부산대 BK21 FOUR 워크숍 초청 발표</a>에서 소개했습니다."
+      },
+      "zh": {
+        "headline": "解释了改变图距离时哪些拓扑信息可以保留。",
+        "detail": "我在 <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">POSTECH–釜山大学 BK21 FOUR 研讨会的邀请报告</a>中介绍了我们关于路径可表示距离的结果。"
+      },
+      "ja": {
+        "headline": "グラフの距離を変えたときにどの位相情報が残るかを解説しました。",
+        "detail": "経路で表現できる距離に関する私たちの結果を、<a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">POSTECH・釜山大学 BK21 FOUR ワークショップの招待講演</a>で発表しました。"
+      },
+      "es": {
+        "headline": "Expliqué qué información topológica se conserva cuando cambian las distancias de un grafo.",
+        "detail": "Presenté nuestros resultados sobre distancias representables por caminos en una <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">charla invitada del taller POSTECH–PNU BK21 FOUR</a>."
+      },
+      "fr": {
+        "headline": "J’ai expliqué quelles informations topologiques subsistent quand les distances dans un graphe changent.",
+        "detail": "J’ai présenté nos résultats sur les distances représentables par chemins lors d’un <a href=\"https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract\">exposé invité à l’atelier POSTECH–PNU BK21 FOUR</a>."
+      }
     }
   },
   {
     "id": "pohang-ai-academy-2025",
     "date": "2025-02-10",
     "text": {
-      "en": "<span class=\"talk\">3rd Pohang Artificial Intelligence Mathematics Academy</span><span class=\"event\">Co-led hands-on AI music sessions on both days and served as an AI teaching assistant for the group studying the daegeum. POSTECH MINDS, Pohang. <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">Schedule</a></span>",
-      "ko": "<span class=\"talk\">제3회 포항 인공지능 수학 아카데미</span><span class=\"event\">이틀간 AI 음악 실습을 공동 진행하고, 대금 분반의 AI 조교를 맡았습니다. POSTECH MINDS, 포항. <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">일정</a></span>",
-      "zh": "<span class=\"talk\">第三届浦项人工智能数学学院</span><span class=\"event\">两天均共同指导人工智能音乐实践，并为学习大笒的组担任人工智能助教。POSTECH MINDS，浦项。<a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">日程</a></span>",
-      "ja": "<span class=\"talk\">第3回浦項AI数学アカデミー</span><span class=\"event\">2日間のAI音楽実習を共同で指導し、テグムのグループでAIの指導補助を担当。POSTECH MINDS、浦項。<a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">日程</a></span>",
-      "es": "<span class=\"talk\">Tercera Academia de Matemáticas e IA de Pohang</span><span class=\"event\">Codirigí las prácticas de música con IA de ambos días y fui asistente de IA del grupo que estudiaba el daegeum. POSTECH MINDS, Pohang. <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">Calendario</a></span>",
-      "fr": "<span class=\"talk\">Troisième académie de mathématiques et d’IA de Pohang</span><span class=\"event\">J’ai codirigé les ateliers de musique assistée par IA pendant les deux jours et encadré en IA le groupe étudiant le daegeum. POSTECH MINDS, Pohang. <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">Calendrier</a></span>"
+      "en": {
+        "headline": "Co-led hands-on AI music sessions at the <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">third Pohang AI Mathematics Academy</a>.",
+        "detail": "I also supported the academy’s daegeum group at POSTECH MINDS."
+      },
+      "ko": {
+        "headline": "<a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">제3회 포항 인공지능 수학 아카데미</a>에서 AI 음악 실습을 공동으로 진행했습니다.",
+        "detail": "POSTECH MINDS 프로그램에서 대금 실습 팀도 지도했습니다."
+      },
+      "zh": {
+        "headline": "在<a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">第三届浦项人工智能数学学院</a>共同带领了人工智能音乐实操课。",
+        "detail": "我也在 POSTECH MINDS 的项目中辅导了大笒小组。"
+      },
+      "ja": {
+        "headline": "<a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">第 3 回浦項 AI 数学アカデミー</a>で AI と音楽の実習を共同で指導しました。",
+        "detail": "POSTECH MINDS のプログラムでテグムのグループも指導しました。"
+      },
+      "es": {
+        "headline": "Codirigí las prácticas de IA musical en la <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">tercera Academia de Matemáticas e IA de Pohang</a>.",
+        "detail": "También apoyé al grupo de daegeum en el programa de POSTECH MINDS."
+      },
+      "fr": {
+        "headline": "J’ai coanimé des séances pratiques d’IA musicale à la <a href=\"https://sites.google.com/view/pohang-ai-academy-2025/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9D%BC%EC%A0%95\">troisième Académie de mathématiques et d’IA de Pohang</a>.",
+        "detail": "J’ai aussi accompagné le groupe de daegeum dans le programme de POSTECH MINDS."
+      }
     }
   },
   {
     "id": "path-representable-preprint",
     "date": "2025-01-07",
+    "selected": true,
     "text": {
-      "en": "Released a <a href=\"publications.html#pub-path\">preprint on persistent homology with path-representable distances on graphs</a>.",
-      "ko": "<a href=\"publications.html#pub-path\">그래프에서 경로로 표현되는 거리와 지속적 호몰로지에 관한 프리프린트</a>를 공개했습니다.",
-      "zh": "发布了<a href=\"publications.html#pub-path\">图上的路径可表示距离与持久同调预印本</a>。",
-      "ja": "<a href=\"publications.html#pub-path\">グラフの経路表現可能距離とパーシステントホモロジーのプレプリント</a>を公開しました。",
-      "es": "Publiqué una <a href=\"publications.html#pub-path\">prepublicación sobre homología persistente con distancias representables por caminos en grafos</a>.",
-      "fr": "J’ai publié une <a href=\"publications.html#pub-path\">prépublication sur l’homologie persistante et les distances représentables par des chemins sur des graphes</a>."
-    }
-  },
-  {
-    "id": "atmcs-reviewing",
-    "date": "2025",
-    "text": {
-      "en": "Reviewed a submission for <a href=\"https://comptag.github.io/atmcs11/\">Algebraic Topology: Methods, Computation, and Science (ATMCS 11)</a>.",
-      "ko": "<a href=\"https://comptag.github.io/atmcs11/\">대수적 위상수학의 방법·계산·과학 학회(ATMCS 11)</a> 제출 논문을 심사했습니다.",
-      "zh": "为<a href=\"https://comptag.github.io/atmcs11/\">代数拓扑方法、计算与科学会议（ATMCS 11）</a>审阅了一篇投稿。",
-      "ja": "<a href=\"https://comptag.github.io/atmcs11/\">代数的トポロジーの方法・計算・科学に関する会議（ATMCS 11）</a>で投稿論文を査読しました。",
-      "es": "Revisé un trabajo para <a href=\"https://comptag.github.io/atmcs11/\">Algebraic Topology: Methods, Computation, and Science (ATMCS 11)</a>.",
-      "fr": "J’ai évalué une soumission pour <a href=\"https://comptag.github.io/atmcs11/\">Algebraic Topology: Methods, Computation, and Science (ATMCS 11)</a>."
+      "en": {
+        "headline": "Proved a degree-one persistence guarantee under changes in graph distance.",
+        "detail": "Our <a href=\"research.html#p-path\">preprint on path-representable distances</a> gives a distinct match for every bar from the smaller distance under a cost condition, with counterexamples in higher degrees."
+      },
+      "ko": {
+        "headline": "그래프 거리를 바꿀 때 1차원 지속성이 어떤 조건에서 보존되는지 증명했습니다.",
+        "detail": "<a href=\"research.html#p-path\">경로로 표현되는 거리에 관한 프리프린트</a>에서 비용 조건을 만족하면 작은 거리의 각 바가 큰 거리의 서로 다른 바에 대응함을 보이고, 고차원에서는 반례를 제시했습니다."
+      },
+      "zh": {
+        "headline": "证明了改变图距离时一维持久性的一个保证。",
+        "detail": "我们的<a href=\"research.html#p-path\">路径可表示距离预印本</a>表明，在一定代价条件下，较小距离的每条条形码都能找到一个不同的对应条，并给出了更高维的反例。"
+      },
+      "ja": {
+        "headline": "グラフの距離を変えたときの一次パーシステンスの保証を証明しました。",
+        "detail": "私たちの<a href=\"research.html#p-path\">経路で表現できる距離のプレプリント</a>では、コスト条件のもとで小さい距離の各バーが異なるバーに対応することを示し、高次元の反例も示しました。"
+      },
+      "es": {
+        "headline": "Demostramos una garantía para la persistencia de grado uno al cambiar las distancias de un grafo.",
+        "detail": "Nuestra <a href=\"research.html#p-path\">prepublicación sobre distancias representables por caminos</a> establece una correspondencia distinta para cada barra de la distancia menor bajo una condición de coste y da contraejemplos en grados superiores."
+      },
+      "fr": {
+        "headline": "Nous avons établi une garantie en degré un quand les distances dans un graphe changent.",
+        "detail": "Notre <a href=\"research.html#p-path\">prépublication sur les distances représentables par chemins</a> donne une correspondance distincte pour chaque barre de la plus petite distance sous une condition de coût, et des contre-exemples en degrés supérieurs."
+      }
     }
   },
   {
     "id": "kms-annual-2024",
     "date": "2024-10-26",
     "text": {
-      "en": "<span class=\"talk\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">KMS Annual Meeting, special session SS-14, Sungkyunkwan University, Suwon.</span>",
-      "ko": "<span class=\"talk\">특징을 반영한 시계열의 지속적 호몰로지와 응용</span><span class=\"event\">대한수학회 정기학술대회 특별 세션 SS-14, 성균관대, 수원.</span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">韩国数学会年会 SS-14 专题分会，成均馆大学，水原。</span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">韓国数学会年次大会の特別セッション SS-14、成均館大学校、水原。</span>",
-      "es": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Reunión anual de la KMS, sesión especial SS-14, Universidad Sungkyunkwan, Suwon.</span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Réunion annuelle de la KMS, session spéciale SS-14, Université Sungkyunkwan, Suwon.</span>"
-    }
-  },
-  {
-    "id": "geometry-topology-workshop",
-    "date": "2024-09-28",
-    "text": {
-      "en": "<span class=\"talk\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">5th Workshop on Geometry and Topology, Pusan National University, Busan.</span>",
-      "ko": "<span class=\"talk\">특징을 반영한 시계열의 지속적 호몰로지와 응용</span><span class=\"event\">제5회 기하학과 위상수학 워크숍, 부산대, 부산.</span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">第五届几何与拓扑研讨会，釜山大学，釜山。</span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">第5回幾何とトポロジーのワークショップ、釜山大学校、釜山。</span>",
-      "es": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Quinto taller de Geometría y Topología, Universidad Nacional de Pusan, Busan.</span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Cinquième atelier de géométrie et topologie, Université nationale de Pusan, Busan.</span>"
+      "en": {
+        "headline": "Showed how domain features guide topological analysis of time series.",
+        "detail": "I presented our <a href=\"research.html#p-featured\">featured time series research</a> in a special session at the KMS Annual Meeting."
+      },
+      "ko": {
+        "headline": "도메인 특징을 활용해 시계열의 위상 구조를 분석하는 방법을 소개했습니다.",
+        "detail": "대한수학회 정기학술대회 특별 세션에서 저희 <a href=\"research.html#p-featured\">특징을 반영한 시계열 연구</a>를 발표했습니다."
+      },
+      "zh": {
+        "headline": "展示了如何用领域特征引导时间序列的拓扑分析。",
+        "detail": "我在韩国数学会年会的专题分会上报告了我们的<a href=\"research.html#p-featured\">特征时间序列研究</a>。"
+      },
+      "ja": {
+        "headline": "分野固有の特徴を用いた時系列の位相解析を紹介しました。",
+        "detail": "韓国数学会年次大会の特別セッションで私たちの<a href=\"research.html#p-featured\">特徴付き時系列の研究</a>を発表しました。"
+      },
+      "es": {
+        "headline": "Mostré cómo las características del dominio orientan el análisis topológico de series temporales.",
+        "detail": "Presenté nuestro <a href=\"research.html#p-featured\">trabajo sobre series temporales con características</a> en una sesión especial de la reunión anual de la KMS."
+      },
+      "fr": {
+        "headline": "J’ai montré comment des caractéristiques du domaine orientent l’analyse topologique de séries temporelles.",
+        "detail": "J’ai présenté nos <a href=\"research.html#p-featured\">travaux sur les séries temporelles enrichies</a> lors d’une session spéciale de la réunion annuelle de la KMS."
+      }
     }
   },
   {
@@ -338,25 +551,60 @@
     "date": "2024-09-18",
     "selected": true,
     "text": {
-      "en": "Published <a href=\"publications.html#pub-featured\">Persistent Homology of Featured Time Series Data and Its Applications</a> in AIMS Mathematics, with a stability bound for feature reweighting.",
-      "ko": "특징의 가중치를 바꿀 때의 안정성 경계를 제시한 <a href=\"publications.html#pub-featured\">특징을 반영한 시계열의 지속적 호몰로지와 응용</a>을 AIMS Mathematics에 게재했습니다.",
-      "zh": "在 AIMS Mathematics 发表<a href=\"publications.html#pub-featured\">融入特征的时间序列数据的持久同调及其应用</a>，给出了重新加权时的稳定性界。",
-      "ja": "特徴への重み付けを変えたときの安定性の上界を示した<a href=\"publications.html#pub-featured\">領域特徴を組み込んだ時系列のパーシステントホモロジーとその応用</a>を AIMS Mathematics に掲載しました。",
-      "es": "Publiqué <a href=\"publications.html#pub-featured\">Homología persistente de series temporales enriquecidas y sus aplicaciones</a> en AIMS Mathematics, con una cota de estabilidad para la ponderación de características.",
-      "fr": "J’ai publié <a href=\"publications.html#pub-featured\">Homologie persistante de séries temporelles enrichies et ses applications</a> dans AIMS Mathematics, avec une borne de stabilité pour la modification des poids."
+      "en": {
+        "headline": "Proved stability when reweighting domain features in time-series analysis.",
+        "detail": "Our <a href=\"publications.html#pub-featured\">AIMS Mathematics paper</a> bounds how much persistence diagrams change when feature weights vary."
+      },
+      "ko": {
+        "headline": "시계열에서 도메인 특징의 가중치를 바꿀 때의 안정성을 증명했습니다.",
+        "detail": "<a href=\"publications.html#pub-featured\">AIMS Mathematics 논문</a>은 가중치 변화에 따라 지속성 다이어그램이 얼마나 달라질 수 있는지 상계를 제시합니다."
+      },
+      "zh": {
+        "headline": "证明了时间序列分析中调整领域特征权重时的稳定性。",
+        "detail": "我们的 <a href=\"publications.html#pub-featured\">AIMS Mathematics 论文</a>给出了特征权重变化时持久图变化幅度的上界。"
+      },
+      "ja": {
+        "headline": "時系列解析で分野固有の特徴の重みを変えるときの安定性を証明しました。",
+        "detail": "私たちの <a href=\"publications.html#pub-featured\">AIMS Mathematics 論文</a>は、重みが変わったときのパーシステンス図の変化に上界を与えます。"
+      },
+      "es": {
+        "headline": "Demostramos la estabilidad al cambiar los pesos de las características del dominio en series temporales.",
+        "detail": "Nuestro <a href=\"publications.html#pub-featured\">artículo en AIMS Mathematics</a> acota cuánto cambian los diagramas de persistencia cuando varían esos pesos."
+      },
+      "fr": {
+        "headline": "Nous avons démontré la stabilité lors d’un changement de poids des caractéristiques du domaine dans les séries temporelles.",
+        "detail": "Notre <a href=\"publications.html#pub-featured\">article dans AIMS Mathematics</a> borne les variations des diagrammes de persistance quand ces poids changent."
+      }
     }
   },
   {
     "id": "excellent-ta",
     "date": "2024-09-06",
-    "selected": true,
     "text": {
-      "en": "Excellent Teaching Assistant Award, Department of Mathematics, POSTECH",
-      "ko": "POSTECH 수학과 우수 조교상",
-      "zh": "浦项工科大学数学系优秀助教奖",
-      "ja": "POSTECH 数学科優秀ティーチングアシスタント賞",
-      "es": "Premio a la excelencia en asistencia docente, Departamento de Matemáticas de POSTECH",
-      "fr": "Prix du meilleur assistant d’enseignement, Département de mathématiques de POSTECH"
+      "en": {
+        "headline": "Received POSTECH’s Excellent Teaching Assistant Award.",
+        "detail": "The Department of Mathematics recognized my teaching assistance."
+      },
+      "ko": {
+        "headline": "POSTECH 우수 조교상을 받았습니다.",
+        "detail": "수학과에서 조교로서의 교육 기여를 인정받았습니다."
+      },
+      "zh": {
+        "headline": "获 POSTECH 优秀助教奖。",
+        "detail": "数学系表彰了我在助教工作中的教学贡献。"
+      },
+      "ja": {
+        "headline": "POSTECH の優秀ティーチングアシスタント賞を受けました。",
+        "detail": "数学科での教育補助への貢献が認められました。"
+      },
+      "es": {
+        "headline": "Recibí el Premio al Asistente Docente Excelente de POSTECH.",
+        "detail": "El Departamento de Matemáticas reconoció mi labor como asistente docente."
+      },
+      "fr": {
+        "headline": "J’ai reçu le prix d’excellence des assistants d’enseignement de POSTECH.",
+        "detail": "Le département de mathématiques a distingué ma contribution à l’enseignement."
+      }
     }
   },
   {
@@ -364,207 +612,290 @@
     "date": "2024-07",
     "selected": true,
     "text": {
-      "en": "Received the <a href=\"Eunwoo-Heo-CV.pdf\">POSTECH Alchemist Fellowship</a> (BK21 FOUR, July–November 2024).",
-      "ko": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH Alchemist 펠로십</a>(BK21 FOUR, 2024년 7~11월)을 받았습니다.",
-      "zh": "获得<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH Alchemist 奖学金</a>（BK21 FOUR，2024年7月至11月）。",
-      "ja": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH Alchemist フェローシップ</a>（BK21 FOUR、2024年7〜11月）を受けました。",
-      "es": "Recibí la <a href=\"../Eunwoo-Heo-CV.pdf\">beca POSTECH Alchemist</a> (BK21 FOUR, de julio a noviembre de 2024).",
-      "fr": "J’ai obtenu la <a href=\"../Eunwoo-Heo-CV.pdf\">bourse POSTECH Alchemist</a> (BK21 FOUR, de juillet à novembre 2024)."
-    }
-  },
-  {
-    "id": "ksiam-spring-2024",
-    "date": "2024-05-17",
-    "text": {
-      "en": "<span class=\"talk\">PHLP: Persistent Homology for Link Prediction – Unlocking the Black Box of Link Prediction</span><span class=\"event\">KSIAM Spring Conference, Kyungpook National University, Daegu.</span>",
-      "ko": "<span class=\"talk\">PHLP: 지속적 호몰로지를 이용해 링크 예측의 근거 밝히기</span><span class=\"event\">한국산업응용수학회 봄 학술대회, 경북대, 대구.</span>",
-      "zh": "<span class=\"talk\" lang=\"en\">PHLP: Persistent Homology for Link Prediction – Unlocking the Black Box of Link Prediction</span><span class=\"event\">韩国工业与应用数学学会（KSIAM）春季会议，庆北大学，大邱。</span>",
-      "ja": "<span class=\"talk\" lang=\"en\">PHLP: Persistent Homology for Link Prediction – Unlocking the Black Box of Link Prediction</span><span class=\"event\">KSIAM 春季大会、慶北大学校、大邱。</span>",
-      "es": "<span class=\"talk\" lang=\"en\">PHLP: Persistent Homology for Link Prediction – Unlocking the Black Box of Link Prediction</span><span class=\"event\">Congreso de primavera de KSIAM, Universidad Nacional de Kyungpook, Daegu.</span>",
-      "fr": "<span class=\"talk\" lang=\"en\">PHLP: Persistent Homology for Link Prediction – Unlocking the Black Box of Link Prediction</span><span class=\"event\">Conférence de printemps de la KSIAM, Université nationale de Kyungpook, Daegu.</span>"
-    }
-  },
-  {
-    "id": "featured-preprint",
-    "date": "2024-05-08",
-    "text": {
-      "en": "Released a <a href=\"https://arxiv.org/abs/2405.04796\">preprint on persistent homology of featured time series</a>.",
-      "ko": "<a href=\"https://arxiv.org/abs/2405.04796\">특징을 반영한 시계열의 지속적 호몰로지 프리프린트</a>를 공개했습니다.",
-      "zh": "发布了<a href=\"https://arxiv.org/abs/2405.04796\">融入特征的时间序列的持久同调预印本</a>。",
-      "ja": "<a href=\"https://arxiv.org/abs/2405.04796\">領域特徴を組み込んだ時系列のパーシステントホモロジーに関するプレプリント</a>を公開しました。",
-      "es": "Publiqué una <a href=\"https://arxiv.org/abs/2405.04796\">prepublicación sobre homología persistente de series temporales con características del dominio</a>.",
-      "fr": "J’ai publié une <a href=\"https://arxiv.org/abs/2405.04796\">prépublication sur l’homologie persistante de séries temporelles enrichies</a>."
+      "en": {
+        "headline": "Received the <a href=\"Eunwoo-Heo-CV.pdf\">POSTECH Alchemist Fellowship</a>.",
+        "detail": "The BK21 FOUR fellowship ran from July through November 2024."
+      },
+      "ko": {
+        "headline": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH Alchemist 펠로십</a>에 선정되었습니다.",
+        "detail": "BK21 FOUR의 지원을 2024년 7월부터 11월까지 받았습니다."
+      },
+      "zh": {
+        "headline": "获得 <a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH Alchemist 奖学金</a>。",
+        "detail": "该奖学金由 BK21 FOUR 提供，资助时间为 2024 年 7 月至 11 月。"
+      },
+      "ja": {
+        "headline": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH Alchemist フェローシップ</a>を受けました。",
+        "detail": "BK21 FOUR の支援期間は 2024 年 7 月から 11 月でした。"
+      },
+      "es": {
+        "headline": "Recibí la <a href=\"../Eunwoo-Heo-CV.pdf\">beca POSTECH Alchemist</a>.",
+        "detail": "La beca BK21 FOUR abarcó de julio a noviembre de 2024."
+      },
+      "fr": {
+        "headline": "J’ai reçu la <a href=\"../Eunwoo-Heo-CV.pdf\">bourse POSTECH Alchemist</a>.",
+        "detail": "La bourse BK21 FOUR a couvert la période de juillet à novembre 2024."
+      }
     }
   },
   {
     "id": "kaist-togeda-seminar",
     "date": "2024-05-03",
-    "selected": true,
     "text": {
-      "en": "Gave a KAIST ToGeDA seminar on <a href=\"publications.html#pub-phlp\">PHLP</a> and interpretable feature extraction for link prediction.",
-      "ko": "KAIST ToGeDA 세미나에서 <a href=\"publications.html#pub-phlp\">PHLP</a>와 해석 가능한 링크 예측 특징 추출을 발표했습니다.",
-      "zh": "在 KAIST ToGeDA 研讨会上报告了<a href=\"publications.html#pub-phlp\">PHLP</a>及其用于链接预测的可解释特征提取方法。",
-      "ja": "KAIST の ToGeDA セミナーで、<a href=\"publications.html#pub-phlp\">PHLP</a> とリンク予測のための解釈可能な特徴抽出について発表しました。",
-      "es": "Di un seminario ToGeDA en KAIST sobre <a href=\"publications.html#pub-phlp\">PHLP</a> y la extracción interpretable de características para la predicción de enlaces.",
-      "fr": "J’ai donné un séminaire ToGeDA au KAIST sur <a href=\"publications.html#pub-phlp\">PHLP</a> et l’extraction de caractéristiques interprétables pour la prédiction de liens."
-    }
-  },
-  {
-    "id": "phlp-preprint",
-    "date": "2024-04-23",
-    "text": {
-      "en": "Released the <a href=\"https://arxiv.org/abs/2404.15225\">PHLP preprint</a> on interpretable topological features for link prediction.",
-      "ko": "링크 예측에 쓰이는 해석 가능한 위상 특징을 다룬 <a href=\"https://arxiv.org/abs/2404.15225\">PHLP 프리프린트</a>를 공개했습니다.",
-      "zh": "发布了<a href=\"https://arxiv.org/abs/2404.15225\">PHLP 预印本</a>，研究用于链接预测的可解释拓扑特征。",
-      "ja": "リンク予測の解釈可能な位相特徴に関する<a href=\"https://arxiv.org/abs/2404.15225\">PHLP のプレプリント</a>を公開しました。",
-      "es": "Publiqué la <a href=\"https://arxiv.org/abs/2404.15225\">prepublicación de PHLP</a> sobre características topológicas interpretables para la predicción de enlaces.",
-      "fr": "J’ai publié la <a href=\"https://arxiv.org/abs/2404.15225\">prépublication de PHLP</a> sur les caractéristiques topologiques interprétables pour la prédiction de liens."
+      "en": {
+        "headline": "Explained how explicit topological features make link prediction inspectable.",
+        "detail": "I presented our <a href=\"research.html#p-phlp\">PHLP work</a> at KAIST’s ToGeDA seminar."
+      },
+      "ko": {
+        "headline": "명시적인 위상 특징으로 링크 예측의 근거를 살펴보는 방법을 소개했습니다.",
+        "detail": "KAIST ToGeDA 세미나에서 저희 <a href=\"research.html#p-phlp\">PHLP 연구</a>를 발표했습니다."
+      },
+      "zh": {
+        "headline": "解释了显式拓扑特征如何让链接预测的依据可供检查。",
+        "detail": "我在 KAIST 的 ToGeDA 研讨会上介绍了我们的 <a href=\"research.html#p-phlp\">PHLP 研究</a>。"
+      },
+      "ja": {
+        "headline": "明示的な位相特徴からリンク予測の根拠を調べる方法を紹介しました。",
+        "detail": "KAIST の ToGeDA セミナーで私たちの <a href=\"research.html#p-phlp\">PHLP 研究</a>を発表しました。"
+      },
+      "es": {
+        "headline": "Expliqué cómo las características topológicas explícitas permiten examinar la predicción de enlaces.",
+        "detail": "Presenté nuestro <a href=\"research.html#p-phlp\">trabajo sobre PHLP</a> en el seminario ToGeDA de KAIST."
+      },
+      "fr": {
+        "headline": "J’ai expliqué comment des caractéristiques topologiques explicites permettent d’examiner la prédiction de liens.",
+        "detail": "J’ai présenté nos <a href=\"research.html#p-phlp\">travaux sur PHLP</a> au séminaire ToGeDA du KAIST."
+      }
     }
   },
   {
     "id": "kms-poster-award-2024",
     "date": "2024-04-19",
-    "selected": true,
     "text": {
-      "en": "<strong>Co-author of the Excellent Poster Award–winning poster, 2024 KMS Spring Meeting.</strong> Junwon You received the award and presented “Topological Feature Extraction for Link Prediction Using Persistent Homology.” <a href=\"https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring\">Award record</a> · <a href=\"https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70\">POSTECH notice</a>",
-      "ko": "<strong>2024년 대한수학회 봄 학술대회 우수 포스터상 수상작 공동저자.</strong> Junwon You가 「지속적 호몰로지를 이용한 링크 예측용 위상 특징 추출」 포스터를 발표하고 수상했습니다. <a href=\"https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring\">수상 기록</a> · <a href=\"https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70\">POSTECH 공지</a>",
-      "zh": "<strong>2024 年韩国数学会春季会议优秀海报奖获奖海报的共同作者。</strong> Junwon You 展示了“Topological Feature Extraction for Link Prediction Using Persistent Homology”并领取了该奖项。<a href=\"https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring\">获奖记录</a> · <a href=\"https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70\">POSTECH 公告</a>",
-      "ja": "<strong>2024年韓国数学会春季大会の優秀ポスター賞を受賞した発表の共同著者。</strong> Junwon You が「Topological Feature Extraction for Link Prediction Using Persistent Homology」を発表し、賞を受け取りました。<a href=\"https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring\">受賞記録</a> · <a href=\"https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70\">POSTECH のお知らせ</a>",
-      "es": "<strong>Coautor del póster ganador del premio al póster excelente en la reunión de primavera de la KMS de 2024.</strong> Junwon You recibió el premio y presentó «Topological Feature Extraction for Link Prediction Using Persistent Homology». <a href=\"https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring\">Registro del premio</a> · <a href=\"https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70\">Anuncio de POSTECH</a>",
-      "fr": "<strong>Coauteur du poster distingué lors de la réunion de printemps de la KMS en 2024.</strong> Junwon You a reçu le prix et présenté « Topological Feature Extraction for Link Prediction Using Persistent Homology ». <a href=\"https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring\">Annonce du prix</a> · <a href=\"https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70\">Annonce de POSTECH</a>"
+      "en": {
+        "headline": "Co-authored a link-prediction poster that won a <a href=\"about.html#honor-kms-poster-2024\">KMS Excellent Poster Award</a>.",
+        "detail": "Junwon You presented our work and received the award at the KMS Spring Meeting."
+      },
+      "ko": {
+        "headline": "<a href=\"about.html#honor-kms-poster-2024\">대한수학회 우수 포스터상</a>을 받은 링크 예측 연구에 공동저자로 참여했습니다.",
+        "detail": "대한수학회 봄 학술대회에서 공동저자 Junwon You가 포스터를 발표하고 수상했습니다."
+      },
+      "zh": {
+        "headline": "共同完成了获得<a href=\"about.html#honor-kms-poster-2024\">韩国数学会优秀海报奖</a>的链接预测海报。",
+        "detail": "共同作者 Junwon You 在韩国数学会春季会议上展示了我们的工作并领取了奖项。"
+      },
+      "ja": {
+        "headline": "<a href=\"about.html#honor-kms-poster-2024\">韓国数学会の優秀ポスター賞</a>を受けたリンク予測のポスターを共著しました。",
+        "detail": "韓国数学会春季大会で共著者の Junwon You が研究を発表し、賞を受け取りました。"
+      },
+      "es": {
+        "headline": "Fui coautor de un póster de predicción de enlaces que obtuvo un <a href=\"about.html#honor-kms-poster-2024\">Premio a Póster Excelente de la KMS</a>.",
+        "detail": "Junwon You presentó nuestro trabajo y recibió el premio en la reunión de primavera de la KMS."
+      },
+      "fr": {
+        "headline": "J’ai coécrit un poster sur la prédiction de liens qui a reçu un <a href=\"about.html#honor-kms-poster-2024\">prix d’excellence de la KMS</a>.",
+        "detail": "Junwon You a présenté notre travail et reçu le prix lors de la réunion de printemps de la KMS."
+      }
     }
   },
   {
     "id": "postech-minds-2024",
     "date": "2024-01-31",
-    "selected": true,
     "text": {
-      "en": "Gave an invited talk on persistent homology of featured time series at the <a href=\"https://sites.google.com/view/2024-tda-ml/home\">4th POSTECH MINDS Workshop on Topological Data Analysis and Machine Learning</a>.",
-      "ko": "<a href=\"https://sites.google.com/view/2024-tda-ml/home\">제4회 POSTECH MINDS 위상적 데이터 분석 및 기계학습 워크숍</a>에서 특징을 포함한 시계열의 지속 호몰로지를 주제로 초청 발표를 했습니다.",
-      "zh": "在<a href=\"https://sites.google.com/view/2024-tda-ml/home\">第 4 届 POSTECH MINDS 拓扑数据分析与机器学习研讨会</a>上作了关于特征时间序列持续同调的邀请报告。",
-      "ja": "<a href=\"https://sites.google.com/view/2024-tda-ml/home\">第4回 POSTECH MINDS 位相的データ解析・機械学習ワークショップ</a>で、特徴付き時系列のパーシステントホモロジーについて招待講演を行いました。",
-      "es": "Di una charla invitada sobre homología persistente de series temporales con características en el <a href=\"https://sites.google.com/view/2024-tda-ml/home\">cuarto taller de POSTECH MINDS sobre análisis topológico de datos y aprendizaje automático</a>.",
-      "fr": "J’ai donné un exposé invité sur l’homologie persistante des séries temporelles enrichies au <a href=\"https://sites.google.com/view/2024-tda-ml/home\">quatrième atelier POSTECH MINDS sur l’analyse topologique des données et l’apprentissage automatique</a>."
-    }
-  },
-  {
-    "id": "postechian-experience-talk",
-    "date": "2024-01-30",
-    "text": {
-      "en": "Shared my experience as a POSTECHIAN Fellow at a <a href=\"Eunwoo-Heo-CV.pdf\">POSTECH Graduate Innovation Program event</a>.",
-      "ko": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH 대학원혁신 프로그램 행사</a>에서 POSTECHIAN 펠로십 경험을 발표했습니다.",
-      "zh": "在<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH 研究生创新项目活动</a>中分享了获得 POSTECHIAN 奖学金的经历。",
-      "ja": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECH 大学院イノベーションプログラムの行事</a>で POSTECHIAN フェローとしての経験を紹介しました。",
-      "es": "Compartí mi experiencia como becario POSTECHIAN en un <a href=\"../Eunwoo-Heo-CV.pdf\">acto del programa de innovación de posgrado de POSTECH</a>.",
-      "fr": "J’ai présenté mon expérience de boursier POSTECHIAN lors d’un <a href=\"../Eunwoo-Heo-CV.pdf\">événement du programme d’innovation des études supérieures de POSTECH</a>."
-    }
-  },
-  {
-    "id": "young-mathematicians-workshop",
-    "date": "2024-01-29",
-    "text": {
-      "en": "<span class=\"talk\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Workshop for Young Mathematicians in Korea: Topological Data Analysis, POSTECH, Pohang. <a href=\"https://sites.google.com/view/wymk-tda-2024/\">Workshop</a></span>",
-      "ko": "<span class=\"talk\">특징을 반영한 시계열의 지속적 호몰로지와 응용</span><span class=\"event\">한국 젊은 수학자 워크숍 위상수학적 데이터 분석 분야, POSTECH, 포항. <a href=\"https://sites.google.com/view/wymk-tda-2024/\">워크숍</a></span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">韩国青年数学家研讨会：拓扑数据分析，浦项工科大学，浦项。<a href=\"https://sites.google.com/view/wymk-tda-2024/\">研讨会</a></span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">韓国の若手数学者のためのワークショップ「トポロジカルデータ解析」、POSTECH、浦項。<a href=\"https://sites.google.com/view/wymk-tda-2024/\">ワークショップ</a></span>",
-      "es": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Taller para jóvenes matemáticos en Corea: Análisis Topológico de Datos, POSTECH, Pohang. <a href=\"https://sites.google.com/view/wymk-tda-2024/\">Taller</a></span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Persistent Homology of Featured Time Series Data and Its Applications</span><span class=\"event\">Atelier des jeunes mathématiciens en Corée : analyse topologique des données, POSTECH, Pohang. <a href=\"https://sites.google.com/view/wymk-tda-2024/\">Atelier</a></span>"
-    }
-  },
-  {
-    "id": "postech-bk21-oral",
-    "date": "2024-01-19",
-    "text": {
-      "en": "Gave an <a href=\"Eunwoo-Heo-CV.pdf\">oral presentation on persistent homology of featured time series</a> at the POSTECH BK21 FOUR Mathematics Workshop.",
-      "ko": "POSTECH BK21 FOUR 수학 워크숍에서 <a href=\"../Eunwoo-Heo-CV.pdf\">특징을 반영한 시계열의 지속적 호몰로지</a>를 구두 발표했습니다.",
-      "zh": "在 POSTECH BK21 FOUR 数学研讨会上就<a href=\"../Eunwoo-Heo-CV.pdf\">融入特征的时间序列的持久同调</a>作口头报告。",
-      "ja": "POSTECH BK21 FOUR 数学ワークショップで<a href=\"../Eunwoo-Heo-CV.pdf\">領域特徴を組み込んだ時系列のパーシステントホモロジー</a>を口頭発表しました。",
-      "es": "Di una <a href=\"../Eunwoo-Heo-CV.pdf\">presentación oral sobre homología persistente de series temporales enriquecidas</a> en el taller de matemáticas POSTECH BK21 FOUR.",
-      "fr": "J’ai donné une <a href=\"../Eunwoo-Heo-CV.pdf\">présentation orale sur l’homologie persistante de séries temporelles enrichies</a> à l’atelier de mathématiques POSTECH BK21 FOUR."
-    }
-  },
-  {
-    "id": "dacon-lecture",
-    "date": "2023-12-07",
-    "text": {
-      "en": "<span class=\"talk\">DACON Ranker Special Lecture: Winning Strategies for AI Competitions</span><span class=\"event\">Lecture organizer as president of the POSTECH SIAM Student Chapter. <a href=\"https://minds.postech.ac.kr/minds2/bbs/notice.do?articleNo=28644&amp;mode=view\">Event notice</a></span>",
-      "ko": "<span class=\"talk\">데이콘 랭커 특강: AI 경진대회 우승 전략</span><span class=\"event\">POSTECH SIAM 학생 지부 회장으로 특강을 기획했습니다. <a href=\"https://minds.postech.ac.kr/minds2/bbs/notice.do?articleNo=28644&amp;mode=view\">행사 안내</a></span>",
-      "zh": "<span class=\"talk\">DACON 高排名选手特别讲座：人工智能竞赛获胜策略</span><span class=\"event\">作为 POSTECH SIAM 学生分会会长组织了该讲座。<a href=\"https://minds.postech.ac.kr/minds2/bbs/notice.do?articleNo=28644&amp;mode=view\">活动通知</a></span>",
-      "ja": "<span class=\"talk\">DACON上位入賞者の特別講演「AIコンテストで勝つための戦略」</span><span class=\"event\">POSTECH SIAM 学生支部会長として講演会を企画しました。<a href=\"https://minds.postech.ac.kr/minds2/bbs/notice.do?articleNo=28644&amp;mode=view\">開催案内</a></span>",
-      "es": "<span class=\"talk\">Conferencia de un participante destacado de DACON sobre estrategias para ganar competiciones de IA</span><span class=\"event\">Organicé la charla como presidente del capítulo estudiantil de SIAM de POSTECH. <a href=\"https://minds.postech.ac.kr/minds2/bbs/notice.do?articleNo=28644&amp;mode=view\">Anuncio del evento</a></span>",
-      "fr": "<span class=\"talk\">Conférence d’un lauréat de DACON sur les stratégies pour réussir les compétitions d’IA</span><span class=\"event\">J’ai organisé cette conférence en tant que président du chapitre étudiant de la SIAM à POSTECH. <a href=\"https://minds.postech.ac.kr/minds2/bbs/notice.do?articleNo=28644&amp;mode=view\">Annonce de l’événement</a></span>"
+      "en": {
+        "headline": "Discussed how feature weights shape the topology of time series.",
+        "detail": "I presented our results in an invited research talk at the <a href=\"https://sites.google.com/view/2024-tda-ml/home\">fourth POSTECH MINDS TDA and Machine Learning Workshop</a>."
+      },
+      "ko": {
+        "headline": "특징의 가중치가 시계열의 위상 구조에 미치는 영향을 설명했습니다.",
+        "detail": "<a href=\"https://sites.google.com/view/2024-tda-ml/home\">제4회 POSTECH MINDS 위상적 데이터 분석·기계학습 워크숍</a>에서 저희 연구 결과를 초청 발표했습니다."
+      },
+      "zh": {
+        "headline": "解释了特征权重如何影响时间序列的拓扑。",
+        "detail": "我在<a href=\"https://sites.google.com/view/2024-tda-ml/home\">第四届 POSTECH MINDS 拓扑数据分析与机器学习研讨会</a>上应邀报告了我们的结果。"
+      },
+      "ja": {
+        "headline": "特徴の重みが時系列の位相構造に与える影響を解説しました。",
+        "detail": "<a href=\"https://sites.google.com/view/2024-tda-ml/home\">第 4 回 POSTECH MINDS 位相的データ解析・機械学習ワークショップ</a>の招待講演で私たちの結果を発表しました。"
+      },
+      "es": {
+        "headline": "Expliqué cómo los pesos de las características afectan a la topología de las series temporales.",
+        "detail": "Presenté nuestros resultados en una charla invitada en el <a href=\"https://sites.google.com/view/2024-tda-ml/home\">cuarto taller POSTECH MINDS sobre análisis topológico de datos y aprendizaje automático</a>."
+      },
+      "fr": {
+        "headline": "J’ai expliqué comment les poids des caractéristiques modifient la topologie des séries temporelles.",
+        "detail": "J’ai présenté nos résultats lors d’un exposé invité au <a href=\"https://sites.google.com/view/2024-tda-ml/home\">quatrième atelier POSTECH MINDS sur l’analyse topologique des données et l’apprentissage automatique</a>."
+      }
     }
   },
   {
     "id": "postechian-chapter-award",
     "date": "2023-12-01",
     "text": {
-      "en": "POSTECHIAN Award (student group category), awarded to the POSTECH SIAM Student Chapter during my term as president",
-      "ko": "POSTECHIAN상 학생단체 부문. 회장 재임 중 POSTECH SIAM 학생 지부가 수상했습니다.",
-      "zh": "POSTECHIAN 奖（学生团体类别），在我担任会长期间授予 POSTECH SIAM 学生分会",
-      "ja": "POSTECHIAN 賞（学生団体部門）。会長在任時の POSTECH SIAM 学生支部が受賞",
-      "es": "Premio POSTECHIAN (categoría de grupos estudiantiles), concedido al capítulo estudiantil de SIAM de POSTECH durante mi presidencia",
-      "fr": "Prix POSTECHIAN (catégorie des groupes étudiants), décerné au chapitre étudiant de la SIAM à POSTECH sous ma présidence"
+      "en": {
+        "headline": "POSTECH recognized the SIAM Student Chapter I led.",
+        "detail": "The chapter received the student-group <a href=\"about.html#honors\">POSTECHIAN Award</a> during my term as president."
+      },
+      "ko": {
+        "headline": "회장으로 활동한 POSTECH SIAM 학생지부가 수상했습니다.",
+        "detail": "학생지부가 제 임기 동안 학생단체 부문 <a href=\"about.html#honors\">POSTECHIAN Award</a>를 받았습니다."
+      },
+      "zh": {
+        "headline": "我担任主席期间，POSTECH SIAM 学生分会获得校方表彰。",
+        "detail": "分会获得了学生团体类别的 <a href=\"about.html#honors\">POSTECHIAN 奖</a>。"
+      },
+      "ja": {
+        "headline": "私が代表を務めた POSTECH SIAM 学生支部が大学の表彰を受けました。",
+        "detail": "在任中、支部は学生団体部門の <a href=\"about.html#honors\">POSTECHIAN 賞</a>を受賞しました。"
+      },
+      "es": {
+        "headline": "POSTECH distinguió a la sección estudiantil de SIAM que presidí.",
+        "detail": "La sección recibió el <a href=\"about.html#honors\">Premio POSTECHIAN</a> en la categoría de grupos estudiantiles durante mi mandato."
+      },
+      "fr": {
+        "headline": "POSTECH a distingué la section étudiante SIAM que j’ai présidée.",
+        "detail": "La section a reçu le <a href=\"about.html#honors\">prix POSTECHIAN</a> dans la catégorie des associations étudiantes pendant mon mandat."
+      }
     }
   },
   {
     "id": "siam-joint-conference",
     "date": "2023-11-17",
     "text": {
-      "en": "Organized the <a href=\"https://sites.google.com/view/2023-joint-conference/home\">3rd POSTECH–Peking University SIAM Student Chapter Joint Conference</a>.",
-      "ko": "<a href=\"https://sites.google.com/view/2023-joint-conference/home\">제3회 POSTECH–베이징대 SIAM 학생지부 공동 학술대회</a>를 주관했습니다.",
-      "zh": "组织了<a href=\"https://sites.google.com/view/2023-joint-conference/home\">第 3 届 POSTECH–北京大学 SIAM 学生分会联合会议</a>。",
-      "ja": "<a href=\"https://sites.google.com/view/2023-joint-conference/home\">第3回 POSTECH・北京大学 SIAM 学生支部合同会議</a>を企画しました。",
-      "es": "Organicé la <a href=\"https://sites.google.com/view/2023-joint-conference/home\">tercera conferencia conjunta de las secciones estudiantiles de SIAM de POSTECH y la Universidad de Pekín</a>.",
-      "fr": "J’ai organisé la <a href=\"https://sites.google.com/view/2023-joint-conference/home\">troisième conférence conjointe des sections étudiantes SIAM de POSTECH et de l’Université de Pékin</a>."
+      "en": {
+        "headline": "Organized the <a href=\"https://sites.google.com/view/2023-joint-conference/home\">third POSTECH–Peking University SIAM Student Chapter Joint Conference</a>."
+      },
+      "ko": {
+        "headline": "<a href=\"https://sites.google.com/view/2023-joint-conference/home\">제3회 POSTECH–베이징대 SIAM 학생지부 공동 학술대회</a>를 주관했습니다."
+      },
+      "zh": {
+        "headline": "组织了<a href=\"https://sites.google.com/view/2023-joint-conference/home\">第三届 POSTECH–北京大学 SIAM 学生分会联合会议</a>。"
+      },
+      "ja": {
+        "headline": "<a href=\"https://sites.google.com/view/2023-joint-conference/home\">第 3 回 POSTECH・北京大学 SIAM 学生支部合同会議</a>を企画しました。"
+      },
+      "es": {
+        "headline": "Organicé la <a href=\"https://sites.google.com/view/2023-joint-conference/home\">tercera conferencia conjunta de las secciones estudiantiles de SIAM de POSTECH y la Universidad de Pekín</a>."
+      },
+      "fr": {
+        "headline": "J’ai organisé la <a href=\"https://sites.google.com/view/2023-joint-conference/home\">troisième conférence conjointe des sections étudiantes SIAM de POSTECH et de l’Université de Pékin</a>."
+      }
+    }
+  },
+  {
+    "id": "samsung-ai-challenge",
+    "date": "2023-11-07",
+    "selected": true,
+    "text": {
+      "en": {
+        "headline": "Led a team that won a <a href=\"https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1\">Samsung AI Challenge Encouragement Award</a>.",
+        "detail": "Our entry addressed semantic segmentation across different cameras, and the award was presented at the Samsung AI Forum."
+      },
+      "ko": {
+        "headline": "제가 이끈 팀이 <a href=\"https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1\">삼성 AI 챌린지 장려상</a>을 받았습니다.",
+        "detail": "카메라가 달라져도 의미론적 분할을 수행하는 문제에 접근했고, 삼성 AI 포럼에서 상을 받았습니다."
+      },
+      "zh": {
+        "headline": "我带领的团队获得 <a href=\"https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1\">Samsung AI Challenge 鼓励奖</a>。",
+        "detail": "我们的参赛方案针对不同相机间的语义分割，奖项在 Samsung AI Forum 上颁发。"
+      },
+      "ja": {
+        "headline": "私が率いたチームが <a href=\"https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1\">Samsung AI Challenge の奨励賞</a>を受賞しました。",
+        "detail": "異なるカメラ間のセマンティックセグメンテーションに取り組み、Samsung AI Forum で賞が授与されました。"
+      },
+      "es": {
+        "headline": "Lideré el equipo que obtuvo el <a href=\"https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1\">Premio de Estímulo del Samsung AI Challenge</a>.",
+        "detail": "Nuestro trabajo abordó la segmentación semántica con distintas cámaras y el premio se entregó en el Samsung AI Forum."
+      },
+      "fr": {
+        "headline": "J’ai dirigé l’équipe qui a reçu un <a href=\"https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1\">prix d’encouragement au Samsung AI Challenge</a>.",
+        "detail": "Notre travail portait sur la segmentation sémantique entre différentes caméras et le prix a été remis au Samsung AI Forum."
+      }
     }
   },
   {
     "id": "pssc-summer-camp",
     "date": "2023-08-30",
     "text": {
-      "en": "<span class=\"talk\">3rd PSSC Summer Camp on Applied Mathematics and Machine Learning</span><span class=\"event\">Camp organizer for a two-day program of tutorials, team projects, and presentations at POSTECH. <a href=\"https://sites.google.com/view/2023psscaicamp/\">Program</a></span>",
-      "ko": "<span class=\"talk\">제3회 PSSC 응용수학·머신러닝 여름 캠프</span><span class=\"event\">POSTECH에서 강의, 팀 프로젝트, 발표로 구성된 이틀간의 캠프를 기획했습니다. <a href=\"https://sites.google.com/view/2023psscaicamp/\">프로그램</a></span>",
-      "zh": "<span class=\"talk\">第三届 PSSC 应用数学与机器学习夏令营</span><span class=\"event\">在浦项工科大学组织为期两天的夏令营，包括指导课、团队项目与报告。<a href=\"https://sites.google.com/view/2023psscaicamp/\">日程</a></span>",
-      "ja": "<span class=\"talk\">第3回 PSSC 応用数学・機械学習サマーキャンプ</span><span class=\"event\">POSTECH で、チュートリアル、グループプロジェクト、発表からなる2日間の合宿を企画しました。<a href=\"https://sites.google.com/view/2023psscaicamp/\">プログラム</a></span>",
-      "es": "<span class=\"talk\">tercer campamento de verano PSSC de Matemáticas Aplicadas y Aprendizaje Automático</span><span class=\"event\">Organicé un programa de dos días en POSTECH con tutoriales, proyectos de equipo y presentaciones. <a href=\"https://sites.google.com/view/2023psscaicamp/\">Programa</a></span>",
-      "fr": "<span class=\"talk\">troisième stage d’été PSSC de mathématiques appliquées et d’apprentissage automatique</span><span class=\"event\">J’ai organisé à POSTECH un stage de deux jours comprenant des tutoriels, des projets en équipe et des présentations. <a href=\"https://sites.google.com/view/2023psscaicamp/\">Programme</a></span>"
-    }
-  },
-  {
-    "id": "chugye-ai-gugak",
-    "date": "2023-08-24",
-    "text": {
-      "en": "Provided operational and technical support for the <a href=\"https://sites.google.com/view/kias-gugak-2025/history\">AI and Gugak Academy with Chugye University for the Arts</a>, August 24–26.",
-      "ko": "8월 24~26일 <a href=\"https://sites.google.com/view/kias-gugak-2025/history\">추계예술대학교 인공지능·국악 아카데미</a>의 운영과 기술 지원을 담당했습니다.",
-      "zh": "8月24日至26日为<a href=\"https://sites.google.com/view/kias-gugak-2025/history\">秋溪艺术大学人工智能与国乐活动</a>提供组织与技术支持。",
-      "ja": "8月24〜26日の<a href=\"https://sites.google.com/view/kias-gugak-2025/history\">秋渓芸術大学校とのAI・国楽アカデミー</a>で運営と技術支援を担当しました。",
-      "es": "Presté apoyo operativo y técnico a la <a href=\"https://sites.google.com/view/kias-gugak-2025/history\">Academia de IA y Gugak con la Universidad de las Artes de Chugye</a>, del 24 al 26 de agosto.",
-      "fr": "J’ai apporté un soutien opérationnel et technique à l’<a href=\"https://sites.google.com/view/kias-gugak-2025/history\">Académie d’IA et de gugak avec l’Université des arts de Chugye</a>, du 24 au 26 août."
+      "en": {
+        "headline": "Organized a <a href=\"https://sites.google.com/view/2023psscaicamp/\">summer camp on applied mathematics and machine learning</a>.",
+        "detail": "The two-day POSTECH program combined tutorials and team projects with participant presentations."
+      },
+      "ko": {
+        "headline": "<a href=\"https://sites.google.com/view/2023psscaicamp/\">응용수학·기계학습 여름학교</a>를 주관했습니다.",
+        "detail": "POSTECH에서 이틀간 강의, 팀 프로젝트, 참가자 발표를 진행했습니다."
+      },
+      "zh": {
+        "headline": "组织了<a href=\"https://sites.google.com/view/2023psscaicamp/\">应用数学与机器学习暑期营</a>。",
+        "detail": "这个为期两天的 POSTECH 项目包括专题课程、团队项目和学员展示。"
+      },
+      "ja": {
+        "headline": "<a href=\"https://sites.google.com/view/2023psscaicamp/\">応用数学と機械学習のサマーキャンプ</a>を企画しました。",
+        "detail": "POSTECH での二日間のプログラムには、講義、チームプロジェクト、参加者の発表が含まれていました。"
+      },
+      "es": {
+        "headline": "Organicé un <a href=\"https://sites.google.com/view/2023psscaicamp/\">campamento de verano sobre matemáticas aplicadas y aprendizaje automático</a>.",
+        "detail": "El programa de dos días en POSTECH combinó cursos, proyectos en equipo y presentaciones de los participantes."
+      },
+      "fr": {
+        "headline": "J’ai organisé une <a href=\"https://sites.google.com/view/2023psscaicamp/\">école d’été sur les mathématiques appliquées et l’apprentissage automatique</a>.",
+        "detail": "Le programme de deux jours à POSTECH associait des cours, des projets en équipe et des présentations des participants."
+      }
     }
   },
   {
     "id": "excellent-research-student",
     "date": "2023-08-11",
     "text": {
-      "en": "Excellent Research Graduate Student, BK21 FOUR, POSTECH",
-      "ko": "BK21 FOUR 우수 연구 대학원생",
-      "zh": "优秀研究生研究奖，BK21 FOUR，浦项工科大学",
-      "ja": "優秀研究大学院生、BK21 FOUR、POSTECH",
-      "es": "Distinción a la excelencia investigadora de posgrado, BK21 FOUR, POSTECH",
-      "fr": "Distinction d’excellence en recherche de troisième cycle, BK21 FOUR, POSTECH"
+      "en": {
+        "headline": "Recognized by POSTECH BK21 FOUR as an <a href=\"about.html#honors\">Excellent Research Graduate Student</a>."
+      },
+      "ko": {
+        "headline": "POSTECH BK21 FOUR <a href=\"about.html#honors\">우수 연구 대학원생</a>으로 선정되었습니다."
+      },
+      "zh": {
+        "headline": "获评 POSTECH BK21 FOUR <a href=\"about.html#honors\">优秀科研研究生</a>。"
+      },
+      "ja": {
+        "headline": "POSTECH BK21 FOUR の<a href=\"about.html#honors\">優秀研究大学院生</a>に選ばれました。"
+      },
+      "es": {
+        "headline": "POSTECH BK21 FOUR me distinguió como <a href=\"about.html#honors\">estudiante de posgrado destacado en investigación</a>."
+      },
+      "fr": {
+        "headline": "Le programme BK21 FOUR de POSTECH m’a décerné une <a href=\"about.html#honors\">distinction pour mes travaux de recherche doctorale</a>."
+      }
     }
   },
   {
-    "id": "music-math-language-2023",
-    "date": "2023-06-28",
+    "id": "ai-spark-award",
+    "date": "2023-05-25",
+    "selected": true,
     "text": {
-      "en": "<span class=\"talk\">Applications of Topological Data Analysis to the Featured Graph Obtained from Time Series Data</span><span class=\"event\">Poster, KIAS–MINDS–ChosunCDS Joint Workshop on Music, Mathematics &amp; Language, POSCO Center, Seoul. <a href=\"https://sites.google.com/view/music-math-language/home\">Workshop</a></span>",
-      "ko": "<span class=\"talk\">시계열의 특징을 반영한 그래프에 위상수학적 데이터 분석 적용하기</span><span class=\"event\">KIAS–MINDS–ChosunCDS 공동 워크숍 Music, Mathematics &amp; Language 포스터 발표, 포스코센터, 서울. <a href=\"https://sites.google.com/view/music-math-language/home\">워크숍</a></span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Applications of Topological Data Analysis to the Featured Graph Obtained from Time Series Data</span><span class=\"event\">海报，KIAS–MINDS–ChosunCDS“音乐、数学与语言”联合研讨会，POSCO Center，首尔。<a href=\"https://sites.google.com/view/music-math-language/home\">研讨会</a></span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Applications of Topological Data Analysis to the Featured Graph Obtained from Time Series Data</span><span class=\"event\">ポスター発表、KIAS–MINDS–ChosunCDS「音楽、数学、言語」合同ワークショップ、POSCO Center、ソウル。<a href=\"https://sites.google.com/view/music-math-language/home\">ワークショップ</a></span>",
-      "es": "<span class=\"talk\" lang=\"en\">Applications of Topological Data Analysis to the Featured Graph Obtained from Time Series Data</span><span class=\"event\">Póster en el taller conjunto KIAS–MINDS–ChosunCDS de Música, Matemáticas y Lenguaje, POSCO Center, Seúl. <a href=\"https://sites.google.com/view/music-math-language/home\">Taller</a></span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Applications of Topological Data Analysis to the Featured Graph Obtained from Time Series Data</span><span class=\"event\">Poster à l’atelier conjoint KIAS–MINDS–ChosunCDS sur la musique, les mathématiques et le langage, POSCO Center, Séoul. <a href=\"https://sites.google.com/view/music-math-language/home\">Atelier</a></span>"
+      "en": {
+        "headline": "Our team won the Best Excellence Award at the <a href=\"https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0\">fourth AI SPARK Challenge</a>.",
+        "detail": "We built an unsupervised detector for industrial air-compressor faults and placed second among 353 teams."
+      },
+      "ko": {
+        "headline": "저희 팀이 <a href=\"https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0\">제4회 연구개발특구 AI SPARK 챌린지</a>에서 최우수상을 받았습니다.",
+        "detail": "산업용 공기압축기 이상을 탐지하는 비지도 학습 모델을 개발해 353개 팀 중 2위를 기록했습니다."
+      },
+      "zh": {
+        "headline": "我们团队在<a href=\"https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0\">第四届 AI SPARK Challenge</a>中获得最优秀奖。",
+        "detail": "我们开发了用于工业空气压缩机故障检测的无监督模型，在 353 支团队中排名第二。"
+      },
+      "ja": {
+        "headline": "私たちのチームが<a href=\"https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0\">第 4 回 AI SPARK Challenge</a>で最優秀賞を受賞しました。",
+        "detail": "産業用空気圧縮機の異常を検知する教師なし学習モデルを開発し、353 チーム中 2 位でした。"
+      },
+      "es": {
+        "headline": "Nuestro equipo obtuvo un premio a la excelencia en el <a href=\"https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0\">cuarto AI SPARK Challenge</a>.",
+        "detail": "Desarrollamos un detector no supervisado de fallos en compresores de aire industriales y quedamos segundos entre 353 equipos."
+      },
+      "fr": {
+        "headline": "Notre équipe a obtenu un prix d’excellence au <a href=\"https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0\">quatrième AI SPARK Challenge</a>.",
+        "detail": "Nous avons développé un détecteur non supervisé de pannes de compresseurs d’air industriels et terminé deuxièmes sur 353 équipes."
+      }
     }
   },
   {
@@ -572,134 +903,90 @@
     "date": "2023-03",
     "selected": true,
     "text": {
-      "en": "Received two consecutive <a href=\"Eunwoo-Heo-CV.pdf\">POSTECHIAN Fellowships</a> (BK21 FOUR Innovation Track, March 2023–February 2024).",
-      "ko": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECHIAN 펠로십</a>(BK21 FOUR 혁신 트랙, 2023년 3월~2024년 2월)에 두 차례 연속 선정되었습니다.",
-      "zh": "连续两次获<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECHIAN 奖学金</a>（BK21 FOUR 创新方向，2023年3月至2024年2月）。",
-      "ja": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECHIAN フェローシップ</a>（BK21 FOUR イノベーション枠、2023年3月〜2024年2月）に2期連続で採択されました。",
-      "es": "Recibí dos <a href=\"../Eunwoo-Heo-CV.pdf\">becas POSTECHIAN</a> consecutivas (modalidad de innovación de BK21 FOUR, marzo de 2023 a febrero de 2024).",
-      "fr": "J’ai obtenu deux <a href=\"../Eunwoo-Heo-CV.pdf\">bourses POSTECHIAN</a> consécutives (volet innovation de BK21 FOUR, de mars 2023 à février 2024)."
+      "en": {
+        "headline": "Received two consecutive <a href=\"Eunwoo-Heo-CV.pdf\">POSTECHIAN Fellowships</a>.",
+        "detail": "The BK21 FOUR Innovation Track fellowships ran from March 2023 through February 2024."
+      },
+      "ko": {
+        "headline": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECHIAN 펠로십</a>에 두 차례 연속 선정되었습니다.",
+        "detail": "BK21 FOUR 혁신 트랙의 지원을 2023년 3월부터 2024년 2월까지 받았습니다."
+      },
+      "zh": {
+        "headline": "连续两次获得 <a href=\"../Eunwoo-Heo-CV.pdf\">POSTECHIAN 奖学金</a>。",
+        "detail": "BK21 FOUR 创新方向的资助从 2023 年 3 月持续至 2024 年 2 月。"
+      },
+      "ja": {
+        "headline": "<a href=\"../Eunwoo-Heo-CV.pdf\">POSTECHIAN フェローシップ</a>を二期連続で受けました。",
+        "detail": "BK21 FOUR のイノベーショントラックの支援期間は 2023 年 3 月から 2024 年 2 月でした。"
+      },
+      "es": {
+        "headline": "Recibí dos <a href=\"../Eunwoo-Heo-CV.pdf\">becas POSTECHIAN</a> consecutivas.",
+        "detail": "El programa de innovación de BK21 FOUR me brindó apoyo de marzo de 2023 a febrero de 2024."
+      },
+      "fr": {
+        "headline": "J’ai reçu deux <a href=\"../Eunwoo-Heo-CV.pdf\">bourses POSTECHIAN</a> consécutives.",
+        "detail": "Le volet innovation de BK21 FOUR m’a soutenu de mars 2023 à février 2024."
+      }
     }
   },
   {
     "id": "kias-gugak-2023",
     "date": "2023-02-15",
     "text": {
-      "en": "<span class=\"talk\">Topological Analysis of Korean Traditional Music Considering the Notation of Jeongakbo</span><span class=\"event\">Joint conference of KIAS and the Seoul National University Institute of Oriental Music, KIAS, Seoul. <a href=\"https://sites.google.com/view/kias-gugak-6/home\">Program</a></span>",
-      "ko": "<span class=\"talk\">정악보의 기보법을 고려한 국악의 위상수학적 분석</span><span class=\"event\">고등과학원과 서울대 동양음악연구소 공동 학술대회, 고등과학원, 서울. <a href=\"https://sites.google.com/view/kias-gugak-6/home\">프로그램</a></span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Topological Analysis of Korean Traditional Music Considering the Notation of Jeongakbo</span><span class=\"event\">韩国高等科学院与首尔大学东方音乐研究所联合会议，KIAS，首尔。<a href=\"https://sites.google.com/view/kias-gugak-6/home\">日程</a></span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Topological Analysis of Korean Traditional Music Considering the Notation of Jeongakbo</span><span class=\"event\">KIAS とソウル大学校東洋音楽研究所の合同会議、KIAS、ソウル。<a href=\"https://sites.google.com/view/kias-gugak-6/home\">プログラム</a></span>",
-      "es": "<span class=\"talk\" lang=\"en\">Topological Analysis of Korean Traditional Music Considering the Notation of Jeongakbo</span><span class=\"event\">Congreso conjunto de KIAS y el Instituto de Música Oriental de la Universidad Nacional de Seúl, KIAS, Seúl. <a href=\"https://sites.google.com/view/kias-gugak-6/home\">Programa</a></span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Topological Analysis of Korean Traditional Music Considering the Notation of Jeongakbo</span><span class=\"event\">Colloque conjoint de KIAS et de l’Institut de musique orientale de l’Université nationale de Séoul, KIAS, Séoul. <a href=\"https://sites.google.com/view/kias-gugak-6/home\">Programme</a></span>"
-    }
-  },
-  {
-    "id": "siam-student-chapter-president",
-    "date": "2023-02",
-    "text": {
-      "en": "President, POSTECH SIAM Student Chapter. Organized the <a href=\"about.html#teaching-pssc-2023\">3rd PSSC Summer Camp on Applied Mathematics and Machine Learning</a> and the 3rd POSTECH–Peking University SIAM Student Chapter Joint Conference.",
-      "ko": "POSTECH SIAM 학생 지부 회장. <a href=\"about.html#teaching-pssc-2023\">제3회 PSSC 응용수학·머신러닝 여름 캠프</a>와 제3회 POSTECH–베이징대 SIAM 학생 지부 공동 학술대회를 기획했습니다.",
-      "zh": "担任 POSTECH SIAM 学生分会会长，组织了<a href=\"about.html#teaching-pssc-2023\">第三届 PSSC 应用数学与机器学习夏令营</a>与第三届 POSTECH–北京大学 SIAM 学生分会联合会议。",
-      "ja": "POSTECH SIAM 学生支部会長。<a href=\"about.html#teaching-pssc-2023\">第3回 PSSC 応用数学・機械学習サマーキャンプ</a>と第3回 POSTECH・北京大学 SIAM 学生支部合同会議を企画しました。",
-      "es": "Presidente del capítulo estudiantil de SIAM de POSTECH. Organicé el <a href=\"about.html#teaching-pssc-2023\">tercer campamento de verano PSSC de Matemáticas Aplicadas y Aprendizaje Automático</a> y el tercer congreso conjunto de los capítulos de SIAM de POSTECH y la Universidad de Pekín.",
-      "fr": "Président du chapitre étudiant de la SIAM à POSTECH. J’ai organisé le <a href=\"about.html#teaching-pssc-2023\">troisième stage d’été PSSC de mathématiques appliquées et d’apprentissage automatique</a> et la troisième conférence conjointe des chapitres de la SIAM de POSTECH et de l’Université de Pékin."
-    }
-  },
-  {
-    "id": "music-journal-collaborations",
-    "date": "2023",
-    "text": {
-      "en": "Co-authored two journal articles from earlier collaborations on computational analysis of Korean traditional music. <a href=\"Eunwoo-Heo-CV.pdf\">Publication record</a>",
-      "ko": "국악의 계산적 분석을 다룬 초기 공동연구에서 학술지 논문 두 편에 공동저자로 참여했습니다. <a href=\"../Eunwoo-Heo-CV.pdf\">전체 논문 기록</a>",
-      "zh": "以共同作者身份发表了两篇关于韩国传统音乐计算分析的早期合作论文。<a href=\"../Eunwoo-Heo-CV.pdf\">发表记录</a>",
-      "ja": "韓国伝統音楽の計算的分析を扱った初期の共同研究で、学術誌論文2編に共著者として参加しました。<a href=\"../Eunwoo-Heo-CV.pdf\">出版記録</a>",
-      "es": "Fui coautor de dos artículos surgidos de colaboraciones sobre el análisis computacional de la música tradicional coreana. <a href=\"../Eunwoo-Heo-CV.pdf\">Historial de publicaciones</a>",
-      "fr": "J’ai cosigné deux articles issus de collaborations sur l’analyse computationnelle de la musique traditionnelle coréenne. <a href=\"../Eunwoo-Heo-CV.pdf\">Liste des publications</a>"
-    }
-  },
-  {
-    "id": "samsung-ai-challenge",
-    "date": "2023",
-    "selected": true,
-    "text": {
-      "en": "Encouragement Award as team leader, Samsung AI Challenge: Camera-Invariant Domain Adaptation, Samsung Advanced Institute of Technology. <a href=\"https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA\">Code</a>",
-      "ko": "삼성종합기술원 Samsung AI Challenge 카메라 불변 도메인 적응 부문 장려상, 팀장. <a href=\"https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA\">코드</a>",
-      "zh": "作为队长在三星先进技术研究院的 Samsung AI Challenge: Camera-Invariant Domain Adaptation 中获得鼓励奖。<a href=\"https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA\">代码</a>",
-      "ja": "Samsung Advanced Institute of Technology の Samsung AI Challenge: Camera-Invariant Domain Adaptation で、チームリーダーとして奨励賞を受賞。<a href=\"https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA\">コード</a>",
-      "es": "Premio de estímulo como líder de equipo en Samsung AI Challenge: Camera-Invariant Domain Adaptation, Samsung Advanced Institute of Technology. <a href=\"https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA\">Código</a>",
-      "fr": "Prix d’encouragement en tant que chef d’équipe au Samsung AI Challenge: Camera-Invariant Domain Adaptation, Samsung Advanced Institute of Technology. <a href=\"https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA\">Code</a>"
-    }
-  },
-  {
-    "id": "ai-spark-award",
-    "date": "2023",
-    "selected": true,
-    "text": {
-      "en": "Best Excellence Award, 2nd of 353 teams, 4th AI SPARK Challenge, Korea Innovation Foundation",
-      "ko": "Korea Innovation Foundation 제4회 AI SPARK 챌린지 최우수상, 353개 팀 중 2위",
-      "zh": "第四届 AI SPARK Challenge 最优秀奖，353 个参赛队伍中排名第二，韩国创新基金会",
-      "ja": "第4回 AI SPARK Challenge 最優秀賞、353チーム中2位、Korea Innovation Foundation",
-      "es": "Premio a la máxima excelencia, segundo entre 353 equipos, cuarto AI SPARK Challenge, Korea Innovation Foundation",
-      "fr": "Prix d’excellence, deuxième sur 353 équipes, quatrième AI SPARK Challenge, Korea Innovation Foundation"
+      "en": {
+        "headline": "Applied Jeongakbo notation to topological analysis of Korean traditional music.",
+        "detail": "I presented this research at a <a href=\"https://sites.google.com/view/kias-gugak-6/home\">joint meeting of KIAS and Seoul National University’s Institute of Oriental Music</a>."
+      },
+      "ko": {
+        "headline": "정악보의 기보 특성을 활용해 국악의 위상 구조를 분석했습니다.",
+        "detail": "<a href=\"https://sites.google.com/view/kias-gugak-6/home\">고등과학원과 서울대 동양음악연구소의 공동 학술대회</a>에서 이 연구를 발표했습니다."
+      },
+      "zh": {
+        "headline": "用正乐谱的记谱特征分析韩国传统音乐的拓扑结构。",
+        "detail": "我在<a href=\"https://sites.google.com/view/kias-gugak-6/home\">韩国高等科学研究院与首尔大学东方音乐研究所联合会议</a>上介绍了这项研究。"
+      },
+      "ja": {
+        "headline": "正楽譜の記譜の特徴を使って韓国伝統音楽の位相構造を分析しました。",
+        "detail": "<a href=\"https://sites.google.com/view/kias-gugak-6/home\">KIAS とソウル大学東洋音楽研究所の合同会議</a>でこの研究を発表しました。"
+      },
+      "es": {
+        "headline": "Usé la notación Jeongakbo para el análisis topológico de la música tradicional coreana.",
+        "detail": "Presenté esta investigación en una <a href=\"https://sites.google.com/view/kias-gugak-6/home\">reunión conjunta de KIAS y el Instituto de Música Oriental de la Universidad Nacional de Seúl</a>."
+      },
+      "fr": {
+        "headline": "J’ai utilisé la notation Jeongakbo pour analyser la topologie de la musique traditionnelle coréenne.",
+        "detail": "J’ai présenté cette recherche lors d’une <a href=\"https://sites.google.com/view/kias-gugak-6/home\">rencontre conjointe du KIAS et de l’Institut de musique orientale de l’Université nationale de Séoul</a>."
+      }
     }
   },
   {
     "id": "kias-transdisciplinary-2022",
     "date": "2022-11-17",
     "text": {
-      "en": "<span class=\"talk\">Introduction to Local and Global Topological Cycle Analysis Using Trees and Their Application in Ensemble Analysis</span><span class=\"event\">10th Anniversary Integrated Symposium of the KIAS Transdisciplinary Program, Kumho Resort, Jeju. <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">Program</a></span>",
-      "ko": "<span class=\"talk\">트리를 이용한 국소·전역 위상 고리 분석과 합주 분석에의 응용</span><span class=\"event\">고등과학원 초학제 연구 프로그램 10주년 통합 심포지엄, 금호리조트, 제주. <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">프로그램</a></span>",
-      "zh": "<span class=\"talk\" lang=\"en\">Introduction to Local and Global Topological Cycle Analysis Using Trees and Their Application in Ensemble Analysis</span><span class=\"event\">韩国高等科学院跨学科项目十周年综合研讨会，Kumho Resort，济州。<a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">日程</a></span>",
-      "ja": "<span class=\"talk\" lang=\"en\">Introduction to Local and Global Topological Cycle Analysis Using Trees and Their Application in Ensemble Analysis</span><span class=\"event\">KIAS 学際プログラム10周年統合シンポジウム、Kumho Resort、済州。<a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">プログラム</a></span>",
-      "es": "<span class=\"talk\" lang=\"en\">Introduction to Local and Global Topological Cycle Analysis Using Trees and Their Application in Ensemble Analysis</span><span class=\"event\">Simposio integrador del décimo aniversario del programa transdisciplinario de KIAS, Kumho Resort, Jeju. <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">Programa</a></span>",
-      "fr": "<span class=\"talk\" lang=\"en\">Introduction to Local and Global Topological Cycle Analysis Using Trees and Their Application in Ensemble Analysis</span><span class=\"event\">Symposium du dixième anniversaire du programme transdisciplinaire de KIAS, Kumho Resort, Jeju. <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">Programme</a></span>"
-    }
-  },
-  {
-    "id": "pohang-ai-academy-2022",
-    "date": "2022-07-19",
-    "text": {
-      "en": "<span class=\"talk\">2nd Pohang Artificial Intelligence Mathematics Academy</span><span class=\"event\">Teaching assistant in an AI mathematics, programming, and music program for high school students at POSTECH. <a href=\"https://sites.google.com/view/pohang-ai-academy-2022/home\">Program</a></span>",
-      "ko": "<span class=\"talk\">제2회 포항 인공지능 수학 아카데미</span><span class=\"event\">POSTECH의 고등학생 대상 AI 수학·프로그래밍·음악 프로그램 조교. <a href=\"https://sites.google.com/view/pohang-ai-academy-2022/home\">프로그램</a></span>",
-      "zh": "<span class=\"talk\">第二届浦项人工智能数学学院</span><span class=\"event\">在浦项工科大学面向高中生的人工智能数学、编程和音乐项目中担任助教。<a href=\"https://sites.google.com/view/pohang-ai-academy-2022/home\">日程</a></span>",
-      "ja": "<span class=\"talk\">第2回浦項AI数学アカデミー</span><span class=\"event\">POSTECH の高校生向けAI数学・プログラミング・音楽プログラムで指導補助を担当しました。<a href=\"https://sites.google.com/view/pohang-ai-academy-2022/home\">プログラム</a></span>",
-      "es": "<span class=\"talk\">Segunda Academia de Matemáticas e IA de Pohang</span><span class=\"event\">Asistente de docencia en un programa de matemáticas para IA, programación y música para estudiantes de secundaria en POSTECH. <a href=\"https://sites.google.com/view/pohang-ai-academy-2022/home\">Programa</a></span>",
-      "fr": "<span class=\"talk\">Deuxième académie de mathématiques et d’IA de Pohang</span><span class=\"event\">Assistant d’enseignement dans un programme de mathématiques pour l’IA, de programmation et de musique destiné aux lycéens à POSTECH. <a href=\"https://sites.google.com/view/pohang-ai-academy-2022/home\">Programme</a></span>"
-    }
-  },
-  {
-    "id": "postech-math-student-president",
-    "date": "2020-02",
-    "text": {
-      "en": "Student president, Department of Mathematics, POSTECH",
-      "ko": "POSTECH 수학과 학생회장",
-      "zh": "浦项工科大学数学系学生会长",
-      "ja": "POSTECH 数学科学生会長",
-      "es": "Presidente de estudiantes, Departamento de Matemáticas de POSTECH",
-      "fr": "Président des étudiants, Département de mathématiques de POSTECH"
-    }
-  },
-  {
-    "id": "mathematics-education-degree",
-    "date": "2019-02",
-    "text": {
-      "en": "Completed a <a href=\"Eunwoo-Heo-CV.pdf\">B.S. in Mathematics Education</a> at Pusan National University.",
-      "ko": "부산대학교에서 <a href=\"../Eunwoo-Heo-CV.pdf\">수학교육 학사학위</a>를 받았습니다.",
-      "zh": "在釜山大学取得<a href=\"../Eunwoo-Heo-CV.pdf\">数学教育学士学位</a>。",
-      "ja": "釜山大学校で<a href=\"../Eunwoo-Heo-CV.pdf\">数学教育の学士号</a>を取得しました。",
-      "es": "Obtuve la <a href=\"../Eunwoo-Heo-CV.pdf\">licenciatura en Educación Matemática</a> en la Universidad Nacional de Pusan.",
-      "fr": "J’ai obtenu une <a href=\"../Eunwoo-Heo-CV.pdf\">licence en enseignement des mathématiques</a> à l’Université nationale de Pusan."
-    }
-  },
-  {
-    "id": "postech-mathematics-ta",
-    "date": "2019",
-    "text": {
-      "en": "<span class=\"talk\">Teaching Assistant, Department of Mathematics, POSTECH</span><span class=\"event\">2019–2025. Twelve semesters covering Calculus I and II, Linear Algebra, Analysis I and II, Differential Equations I and II, Combinatorics, and Mathematical Data Science.</span>",
-      "ko": "<span class=\"talk\">POSTECH 수학과 수업 조교</span><span class=\"event\">2019–2025. 12학기 동안 미적분학 I·II, 선형대수학, 해석학 I·II, 미분방정식 I·II, 조합론, 수학적 데이터 과학 과목의 조교를 맡았습니다.</span>",
-      "zh": "<span class=\"talk\">浦项工科大学数学系助教</span><span class=\"event\">2019–2025. 共十二个学期，涉及微积分 I、II，线性代数，分析 I、II，微分方程 I、II，组合数学及数学数据科学。</span>",
-      "ja": "<span class=\"talk\">POSTECH 数学科ティーチングアシスタント</span><span class=\"event\">2019–2025. 12学期にわたり、微積分 I・II、線形代数、解析学 I・II、微分方程式 I・II、組合せ論、数理データサイエンスを担当。</span>",
-      "es": "<span class=\"talk\">Asistente de docencia, Departamento de Matemáticas, POSTECH</span><span class=\"event\">2019–2025. Doce semestres de Cálculo I y II, Álgebra Lineal, Análisis I y II, Ecuaciones Diferenciales I y II, Combinatoria y Ciencia de Datos Matemática.</span>",
-      "fr": "<span class=\"talk\">Assistant d’enseignement, Département de mathématiques, POSTECH</span><span class=\"event\">2019–2025. Douze semestres de calcul différentiel et intégral I et II, d’algèbre linéaire, d’analyse I et II, d’équations différentielles I et II, de combinatoire et de science mathématique des données.</span>"
+      "en": {
+        "headline": "Used trees to analyze local and global topological cycles in ensemble data.",
+        "detail": "I presented this research at the <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">KIAS Transdisciplinary Program’s tenth-anniversary symposium</a>."
+      },
+      "ko": {
+        "headline": "트리로 앙상블 데이터의 국소적·전역적 위상 순환을 분석했습니다.",
+        "detail": "<a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">고등과학원 초학제연구 프로그램 10주년 통합 심포지엄</a>에서 이 연구를 발표했습니다."
+      },
+      "zh": {
+        "headline": "用树分析集合数据中的局部和全局拓扑环。",
+        "detail": "我在<a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">韩国高等科学研究院跨学科研究项目十周年研讨会</a>上报告了这项研究。"
+      },
+      "ja": {
+        "headline": "木構造を用いてアンサンブルデータの局所的・大域的な位相サイクルを分析しました。",
+        "detail": "<a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">KIAS 学際研究プログラムの 10 周年記念シンポジウム</a>でこの研究を発表しました。"
+      },
+      "es": {
+        "headline": "Usé árboles para analizar ciclos topológicos locales y globales en datos de conjuntos.",
+        "detail": "Presenté esta investigación en el <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">simposio del décimo aniversario del programa transdisciplinario de KIAS</a>."
+      },
+      "fr": {
+        "headline": "J’ai utilisé des arbres pour analyser les cycles topologiques locaux et globaux dans des données d’ensemble.",
+        "detail": "J’ai présenté cette recherche au <a href=\"https://symposia.kias.re.kr/h/TRANS22/page-4888.html\">symposium du dixième anniversaire du programme transdisciplinaire du KIAS</a>."
+      }
     }
   },
   {
@@ -707,12 +994,30 @@
     "date": "2016-11-19",
     "selected": true,
     "text": {
-      "en": "Silver Prize, 35th National Mathematics Competition for University Students, Korean Mathematical Society",
-      "ko": "대한수학회 제35회 전국 대학생 수학 경시대회 은상",
-      "zh": "第三十五届全国大学生数学竞赛银奖，韩国数学会",
-      "ja": "韓国数学会主催の第35回全国大学生数学コンテスト銀賞",
-      "es": "Medalla de plata, 35.º Concurso Nacional de Matemáticas para Universitarios, Sociedad Matemática de Corea",
-      "fr": "Médaille d’argent, 35ᵉ concours national de mathématiques pour étudiants universitaires, Société mathématique coréenne"
+      "en": {
+        "headline": "Won silver in the <a href=\"about.html#honors\">National Mathematics Competition for University Students</a>.",
+        "detail": "The Korean Mathematical Society organized the 35th edition."
+      },
+      "ko": {
+        "headline": "<a href=\"about.html#honors\">전국 대학생 수학경시대회</a>에서 은상을 받았습니다.",
+        "detail": "대한수학회가 주관한 제35회 대회입니다."
+      },
+      "zh": {
+        "headline": "在<a href=\"about.html#honors\">全国大学生数学竞赛</a>中获得银奖。",
+        "detail": "该届竞赛由韩国数学会主办，为第 35 届。"
+      },
+      "ja": {
+        "headline": "<a href=\"about.html#honors\">全国大学生数学コンテスト</a>で銀賞を受賞しました。",
+        "detail": "韓国数学会が主催した第 35 回大会です。"
+      },
+      "es": {
+        "headline": "Gané la plata en el <a href=\"about.html#honors\">Concurso Nacional de Matemáticas para Estudiantes Universitarios</a>.",
+        "detail": "La Sociedad Matemática de Corea organizó la 35.ª edición."
+      },
+      "fr": {
+        "headline": "J’ai remporté l’argent au <a href=\"about.html#honors\">concours national de mathématiques pour étudiants</a>.",
+        "detail": "La 35ᵉ édition a été organisée par la Société mathématique de Corée."
+      }
     }
   }
 ]

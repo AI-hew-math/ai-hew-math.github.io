@@ -24,8 +24,12 @@ for (const entry of news) {
     throw new Error("Invalid news date on " + entry.id);
   }
   for (const language of Object.keys(locales)) {
-    if (typeof entry.text[language] !== "string" || !entry.text[language].trim()) {
-      throw new Error("Missing " + language + " text on " + entry.id);
+    const copy = entry.text[language];
+    if (typeof copy?.headline !== "string" || !copy.headline.trim()) {
+      throw new Error("Missing " + language + " headline on " + entry.id);
+    }
+    if (copy.detail !== undefined && (typeof copy.detail !== "string" || !copy.detail.trim())) {
+      throw new Error("Invalid " + language + " detail on " + entry.id);
     }
   }
   ids.add(entry.id);
@@ -40,12 +44,18 @@ for (const entry of news) {
   years.get(year).push(entry);
 }
 
-function renderList(entries, language, formatter, indent) {
+function renderList(entries, language, formatDate, indent) {
   const lines = [indent + '<ul class="dated" role="list">'];
   for (const entry of entries) {
-    const label = entry.date.length > 4 ? formatter.format(new Date(entry.date)) : entry.date;
-    lines.push(indent + '  <li id="' + entry.id + '"><time class="when" datetime="' +
-      entry.date + '">' + label + '</time><p>' + entry.text[language] + '</p></li>');
+    const { headline, detail } = entry.text[language];
+    lines.push(
+      indent + '  <li id="' + entry.id + '">',
+      indent + '    <time class="when" datetime="' + entry.date + '">' + formatDate(entry.date) + '</time>',
+      indent + '    <div class="news-entry">',
+      indent + '      <p class="news-headline"><strong>' + headline + '</strong></p>',
+    );
+    if (detail) lines.push(indent + '      <p class="news-detail">' + detail + '</p>');
+    lines.push(indent + '    </div>', indent + '  </li>');
   }
   lines.push(indent + "</ul>");
   return lines.join("\n");
@@ -60,15 +70,18 @@ function replaceRegion(file, region, render) {
 
 for (const [language, labels] of Object.entries(locales)) {
   const directory = language === "en" ? root : join(root, language);
-  const formatter = new Intl.DateTimeFormat(language === "zh" ? "zh-Hans" : language, {
-    year: "numeric", month: "short", timeZone: "UTC",
-  });
+  const locale = language === "zh" ? "zh-Hans" : language;
+  const dateOptions = { year: "numeric", month: "short", timeZone: "UTC" };
+  const monthFormatter = new Intl.DateTimeFormat(locale, dateOptions);
+  const dayFormatter = new Intl.DateTimeFormat(locale, { ...dateOptions, day: "numeric" });
+  const shortDate = date => date.length === 4 ? date : monthFormatter.format(new Date(date));
+  const preciseDate = date => date.length === 10 ? dayFormatter.format(new Date(date)) : shortDate(date);
   replaceRegion(join(directory, "index.html"),
     /^([ \t]*)(<section\b(?=[^>]*\bid="news")[^>]*>)[\s\S]*?<\/section>/m,
     (indent, openTag) => [
       indent + openTag,
       indent + '  <h2 id="news-title">' + labels.title + '</h2>',
-      renderList(selected, language, formatter, indent + "  "),
+      renderList(selected, language, shortDate, indent + "  "),
       indent + '  <p class="news-archive-link"><a href="news.html">' + labels.link +
         ' <span aria-hidden="true">→</span></a></p>',
       indent + "</section>",
@@ -81,7 +94,7 @@ for (const [language, labels] of Object.entries(locales)) {
         sections.push(
           indent + '  <section aria-labelledby="news-' + year + '">',
           indent + '    <h2 id="news-' + year + '">' + year + '</h2>',
-          renderList(entries, language, formatter, indent + "    "),
+          renderList(entries, language, preciseDate, indent + "    "),
           indent + "  </section>",
         );
       }

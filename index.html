@@ -140,26 +140,97 @@
 <section id="news" class="wrap home-news" aria-labelledby="news-title">
   <h2 id="news-title">Selected News</h2>
   <ul class="dated" role="list">
-    <li id="kias-topology-data-2026"><time class="when" datetime="2026-12-05">Dec 2026</time><p>Gave an <a href="talks.html#talk-kias-2026">invited talk</a> on random Čech persistence at the KIAS workshop on Topology and Data.</p></li>
-    <li id="ppe-preprint"><time class="when" datetime="2026-10-13">Oct 2026</time><p>Released <a href="research.html#p-ppe">Persistence Positional Encoding (PPE)</a>, which gives standard Transformers a token-level interface to persistence diagrams.</p></li>
-    <li id="cech-preprint"><time class="when" datetime="2026-10-06">Oct 2026</time><p>Disproved Conjectures 2 and 3 of Bobrowski and Skraba in a preprint on <a href="research.html#p-cech">random Čech persistence</a>.</p></li>
-    <li id="kms-annual-2026"><time class="when" datetime="2026-10">Oct 2026</time><p>Spoke on Persistence Positional Encoding and chaired a special session at the KMS Annual Meeting, GIST.</p></li>
-    <li id="mvprobe-icml"><time class="when" datetime="2026-07-09">Jul 2026</time><p>Presented <a href="publications.html#pub-mvprobe">MVProbe</a>, a study of learned properties in model weights, at ICML 2026 in Seoul. The paper appeared in the ICML proceedings.</p></li>
-    <li id="ipiu-2026-award"><time class="when" datetime="2026-02-05">Feb 2026</time><p>Received an IPIU 2026 award for the first-author poster <a href="talks.html#talk-ipiu-2026">Topology-Based Model Classification in Weight Space</a>.</p></li>
-    <li id="phlp-publication"><time class="when" datetime="2025-11">Nov 2025</time><p><a href="publications.html#pub-phlp">PHLP</a> appeared online in Neurocomputing. It uses persistent homology for interpretable link prediction.</p></li>
-    <li id="tda-im-2025"><time class="when" datetime="2025-08-06">Aug 2025</time><p>Presented <a href="https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2026/01/Lecture_Note_Vol.102.pdf">total persistence difference</a>, a way to quantify graph topology, at TDA+IM 2025 in Fukuoka.</p></li>
-    <li id="innocore-appointment"><time class="when" datetime="2025-08">Aug 2025</time><p>Joined the UNIST Graduate School of AI as an <a href="about.html#honors">InnoCORE Postdoctoral Fellow</a>, funded by Korea’s Ministry of Science and ICT.</p></li>
-    <li id="postech-pnu-invited"><time class="when" datetime="2025-02-13">Feb 2025</time><p>Gave an invited talk on <a href="https://sites.google.com/view/postech-pnu-bkworkshop2025/programabstract">path-representable distances and persistent homology</a> at the POSTECH–PNU BK21 FOUR Workshop.</p></li>
-    <li id="featured-publication"><time class="when" datetime="2024-09-18">Sep 2024</time><p>Published <a href="publications.html#pub-featured">Persistent Homology of Featured Time Series Data and Its Applications</a> in AIMS Mathematics, with a stability bound for feature reweighting.</p></li>
-    <li id="excellent-ta"><time class="when" datetime="2024-09-06">Sep 2024</time><p>Excellent Teaching Assistant Award, Department of Mathematics, POSTECH</p></li>
-    <li id="alchemist-fellowship"><time class="when" datetime="2024-07">Jul 2024</time><p>Received the <a href="Eunwoo-Heo-CV.pdf">POSTECH Alchemist Fellowship</a> (BK21 FOUR, July–November 2024).</p></li>
-    <li id="kaist-togeda-seminar"><time class="when" datetime="2024-05-03">May 2024</time><p>Gave a KAIST ToGeDA seminar on <a href="publications.html#pub-phlp">PHLP</a> and interpretable feature extraction for link prediction.</p></li>
-    <li id="kms-poster-award-2024"><time class="when" datetime="2024-04-19">Apr 2024</time><p><strong>Co-author of the Excellent Poster Award–winning poster, 2024 KMS Spring Meeting.</strong> Junwon You received the award and presented “Topological Feature Extraction for Link Prediction Using Persistent Homology.” <a href="https://www.kms.or.kr/board/list.html?code=md_meet&amp;num=24220&amp;period=87&amp;period_url=2024_spring">Award record</a> · <a href="https://math.postech.ac.kr/bbs/board.php?bo_table=m08_03&amp;wr_id=70">POSTECH notice</a></p></li>
-    <li id="postech-minds-2024"><time class="when" datetime="2024-01-31">Jan 2024</time><p>Gave an invited talk on persistent homology of featured time series at the <a href="https://sites.google.com/view/2024-tda-ml/home">4th POSTECH MINDS Workshop on Topological Data Analysis and Machine Learning</a>.</p></li>
-    <li id="postechian-fellowships"><time class="when" datetime="2023-03">Mar 2023</time><p>Received two consecutive <a href="Eunwoo-Heo-CV.pdf">POSTECHIAN Fellowships</a> (BK21 FOUR Innovation Track, March 2023–February 2024).</p></li>
-    <li id="samsung-ai-challenge"><time class="when" datetime="2023">2023</time><p>Encouragement Award as team leader, Samsung AI Challenge: Camera-Invariant Domain Adaptation, Samsung Advanced Institute of Technology. <a href="https://github.com/HiddenBeginner/2023_Samsung_AI_Challenge_DA">Code</a></p></li>
-    <li id="ai-spark-award"><time class="when" datetime="2023">2023</time><p>Best Excellence Award, 2nd of 353 teams, 4th AI SPARK Challenge, Korea Innovation Foundation</p></li>
-    <li id="national-mathematics-competition"><time class="when" datetime="2016-11-19">Nov 2016</time><p>Silver Prize, 35th National Mathematics Competition for University Students, Korean Mathematical Society</p></li>
+    <li id="ppe-preprint">
+      <time class="when" datetime="2026-10-13">Oct 2026</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Turned persistence-diagram points into tokens for standard Transformers.</strong></p>
+        <p class="news-detail">Our <a href="research.html#p-ppe">PPE preprint</a> found that point encoding mattered more for graph classification accuracy than the downstream changes we tested.</p>
+      </div>
+    </li>
+    <li id="cech-preprint">
+      <time class="when" datetime="2026-10-06">Oct 2026</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Disproved Conjectures 2 and 3 on universality in <a href="research.html#p-cech">random Čech persistence</a>.</strong></p>
+        <p class="news-detail">I distinguished the square and cube limits with a centering-invariant quantity and presented the proof in an <a href="talks.html#talk-kias-2026">invited KIAS talk</a>.</p>
+      </div>
+    </li>
+    <li id="mvprobe-icml">
+      <time class="when" datetime="2026-07-09">Jul 2026</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Showed how linear probes can confuse distinct model weights.</strong></p>
+        <p class="news-detail">In our <a href="https://proceedings.mlr.press/v306/heo26a.html">ICML 2026 paper</a>, MVProbe uses complementary views to infer fine-tuning categories from the weights of a single layer.</p>
+      </div>
+    </li>
+    <li id="ipiu-2026-award">
+      <time class="when" datetime="2026-02-05">Feb 2026</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Received an IPIU 2026 award for topology-based model classification.</strong></p>
+        <p class="news-detail">I was first author of the <a href="talks.html#talk-ipiu-2026">poster on classifying models from their weights</a>.</p>
+      </div>
+    </li>
+    <li id="phlp-publication">
+      <time class="when" datetime="2025-11">Nov 2025</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Recovered a distinction lost by topological features for link prediction.</strong></p>
+        <p class="news-detail">In our <a href="research.html#p-phlp">Neurocomputing paper on PHLP</a>, we traced a feature collision to distance-based labels and resolved it by adding node degree.</p>
+      </div>
+    </li>
+    <li id="innocore-appointment">
+      <time class="when" datetime="2025-08">Aug 2025</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Joined UNIST as an <a href="about.html#honors">InnoCORE Postdoctoral Fellow</a>.</strong></p>
+        <p class="news-detail">After my mathematics Ph.D. at POSTECH, I began research in UNIST’s Graduate School of AI with fellowship support from Korea’s Ministry of Science and ICT.</p>
+      </div>
+    </li>
+    <li id="path-representable-preprint">
+      <time class="when" datetime="2025-01-07">Jan 2025</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Proved a degree-one persistence guarantee under changes in graph distance.</strong></p>
+        <p class="news-detail">Our <a href="research.html#p-path">preprint on path-representable distances</a> gives a distinct match for every bar from the smaller distance under a cost condition, with counterexamples in higher degrees.</p>
+      </div>
+    </li>
+    <li id="featured-publication">
+      <time class="when" datetime="2024-09-18">Sep 2024</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Proved stability when reweighting domain features in time-series analysis.</strong></p>
+        <p class="news-detail">Our <a href="publications.html#pub-featured">AIMS Mathematics paper</a> bounds how much persistence diagrams change when feature weights vary.</p>
+      </div>
+    </li>
+    <li id="alchemist-fellowship">
+      <time class="when" datetime="2024-07">Jul 2024</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Received the <a href="Eunwoo-Heo-CV.pdf">POSTECH Alchemist Fellowship</a>.</strong></p>
+        <p class="news-detail">The BK21 FOUR fellowship ran from July through November 2024.</p>
+      </div>
+    </li>
+    <li id="samsung-ai-challenge">
+      <time class="when" datetime="2023-11-07">Nov 2023</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Led a team that won a <a href="https://math.postech.ac.kr/en/bbs/board.php?bo_table=m08_03&amp;wr_id=1">Samsung AI Challenge Encouragement Award</a>.</strong></p>
+        <p class="news-detail">Our entry addressed semantic segmentation across different cameras, and the award was presented at the Samsung AI Forum.</p>
+      </div>
+    </li>
+    <li id="ai-spark-award">
+      <time class="when" datetime="2023-05-25">May 2023</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Our team won the Best Excellence Award at the <a href="https://www.innopolis.or.kr/board/view?boardStyle=&amp;categoryId=01&amp;continent=&amp;country=&amp;linkId=48710&amp;menuId=MENU00329&amp;no1=1168&amp;pageNum=18&amp;rowCnt=10&amp;schText=&amp;schType=0">fourth AI SPARK Challenge</a>.</strong></p>
+        <p class="news-detail">We built an unsupervised detector for industrial air-compressor faults and placed second among 353 teams.</p>
+      </div>
+    </li>
+    <li id="postechian-fellowships">
+      <time class="when" datetime="2023-03">Mar 2023</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Received two consecutive <a href="Eunwoo-Heo-CV.pdf">POSTECHIAN Fellowships</a>.</strong></p>
+        <p class="news-detail">The BK21 FOUR Innovation Track fellowships ran from March 2023 through February 2024.</p>
+      </div>
+    </li>
+    <li id="national-mathematics-competition">
+      <time class="when" datetime="2016-11-19">Nov 2016</time>
+      <div class="news-entry">
+        <p class="news-headline"><strong>Won silver in the <a href="about.html#honors">National Mathematics Competition for University Students</a>.</strong></p>
+        <p class="news-detail">The Korean Mathematical Society organized the 35th edition.</p>
+      </div>
+    </li>
   </ul>
   <p class="news-archive-link"><a href="news.html">View all news <span aria-hidden="true">→</span></a></p>
 </section>
