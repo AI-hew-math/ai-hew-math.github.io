@@ -115,15 +115,8 @@ main:focus-visible { outline-offset: -3px; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 clamp(1.3rem, 3vw, 2.7rem); min-block-size: 4.125rem; }
 .site-identity { display: flex; align-items: center; gap: 1.1rem; }
 .header-preferences { display: flex; align-items: center; gap: .55rem; }
-.name { display: inline-flex; align-items: baseline; gap: .58rem; padding-block: .53rem; color: var(--text); font-size: 1.22rem; font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
-.name span {
-  color: var(--muted);
-  font-size: .88rem;
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: 0;
-}
-.name span:lang(ko) { font-family: "Noto Sans KR Name", var(--sans-ko), sans-serif; }
+.name { display: inline-flex; align-items: center; gap: .58rem; padding-block: .53rem; color: var(--text); font-size: 1.22rem; font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
+.name img { flex: none; inline-size: 1.5rem; block-size: 1.5rem; }
 .language-switch, .theme-switch { position: relative; flex: none; font-size: .875rem; font-weight: 550; -webkit-tap-highlight-color: transparent; }
 :is(.language-switch, .theme-switch) summary {
   display: flex;
@@ -207,6 +200,9 @@ main:focus-visible { outline-offset: -3px; }
 .home-statement p { text-wrap: pretty; }
 .portrait img { inline-size: 100%; }
 .portrait figcaption { margin-block-start: .75rem; font-size: .9rem; line-height: 1.5; }
+.portrait-name { display: block; margin-block-end: .28rem; color: var(--text); font-size: 1.03rem; font-weight: 650; }
+.name-alternate { margin-inline-start: .18rem; color: var(--muted); font-size: .88rem; font-weight: 500; }
+.name-alternate:lang(ko) { font-family: "Noto Sans KR Name", var(--sans-ko), sans-serif; }
 .portrait strong { display: block; margin-block-end: .12rem; color: var(--text); }
 
 figcaption { color: var(--muted); font-size: .9rem; line-height: 1.48; text-wrap: pretty; }
