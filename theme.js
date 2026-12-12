@@ -22,12 +22,19 @@
     const preferences = document.querySelector('.header-preferences');
     const themeColor = document.querySelector('meta[name="theme-color"]');
     const picker = document.createElement('details');
-    const groupLabel = root.lang === 'ko' ? '색상 테마' : 'Color theme';
+    const groupLabel = {
+      ko: '색상 테마',
+      'zh-Hans': '配色主题',
+      ja: '配色テーマ',
+      es: 'Tema de color',
+      fr: 'Thème de couleur',
+    }[root.lang] ?? 'Color theme';
     const options = Object.entries(themes).map(([value, label]) =>
       `<button type="button" lang="en" data-theme-option="${value}" aria-pressed="false">${label}</button>`
     );
 
     picker.className = 'theme-switch';
+    picker.name = 'site-preference';
     picker.innerHTML = `<summary lang="en">Theme</summary>
       <div class="theme-options" role="group" aria-label="${groupLabel}">${options.join('')}</div>`;
     preferences.append(picker);

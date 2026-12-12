@@ -1,13 +1,29 @@
-const languageSwitch = document.querySelector('.language-switch a[rel="alternate"]');
+const languagePicker = document.querySelector('.language-switch');
 
-if (languageSwitch) {
-  const destination = new URL(languageSwitch.href);
+if (languagePicker) {
+  const links = languagePicker.querySelectorAll('a[hreflang]');
+  const summary = languagePicker.querySelector('summary');
 
   function syncSection() {
-    destination.hash = window.location.hash;
-    languageSwitch.href = destination.href;
+    for (const link of links) {
+      const destination = new URL(link.href);
+      destination.hash = window.location.hash;
+      link.href = destination.href;
+    }
   }
 
   syncSection();
   window.addEventListener('hashchange', syncSection);
+
+  languagePicker.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && languagePicker.open) {
+      event.preventDefault();
+      languagePicker.open = false;
+      summary.focus({ preventScroll: true });
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!languagePicker.contains(event.target)) languagePicker.open = false;
+  });
 }

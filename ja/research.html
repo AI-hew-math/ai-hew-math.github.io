@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta content="#F7F5EE" name="theme-color">
+    <link href="../favicon.png" rel="icon" sizes="128x128" type="image/png">
+    <title>
+      研究 · Eunwoo Heo
+    </title>
+    <meta content="Eunwoo Heo の数学に基づくAI、数学的基盤、独立した数学的発見に関する研究。" name="description">
+    <link as="font" crossorigin="" href="../fonts/plex-sans-latin.woff2" rel="preload" type="font/woff2">
+    <script src="../theme.js"></script>
+    <link href="../site.css" rel="stylesheet">
+    <meta content="noindex, follow" name="robots">
+    <link href="https://ai-hew-math.github.io/ja/research.html" rel="canonical">
+    <script defer="" src="../language.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <div class="site-identity">
+          <a class="name" href="index.html">Eunwoo Heo <span lang="ko">허은우</span></a>
+          <div class="header-preferences">
+            <details class="language-switch" name="site-preference">
+              <summary aria-label="言語を選択 (日本語)" lang="ja">日本語</summary>
+              <nav aria-label="言語を選択" class="language-options">
+                <a href="../research.html" hreflang="en" lang="en" rel="alternate">English</a>
+                <a href="../ko/research.html" hreflang="ko" lang="ko" rel="alternate">한국어</a>
+                <a href="../zh/research.html" hreflang="zh-Hans" lang="zh-Hans" rel="alternate">简体中文</a>
+                <span aria-current="true" lang="ja">日本語</span>
+                <a href="../es/research.html" hreflang="es" lang="es" rel="alternate">Español</a>
+                <a href="../fr/research.html" hreflang="fr" lang="fr" rel="alternate">Français</a>
+              </nav>
+            </details>
+          </div>
+        </div>
+        <nav aria-label="メインナビゲーション" class="site-nav">
+          <ul>
+            <li>
+              <a href="index.html">ホーム</a>
+            </li>
+            <li>
+              <a aria-current="page" href="research.html">研究</a>
+            </li>
+            <li>
+              <a href="publications.html">論文</a>
+            </li>
+            <li>
+              <a href="talks.html">講演</a>
+            </li>
+            <li>
+              <a href="about.html">プロフィール</a>
+            </li>
+            <li>
+              <a aria-label="履歴書（英語 PDF）" class="cv-link" href="../Eunwoo-Heo-CV.pdf">履歴書 <span aria-hidden="true">（英語 PDF）</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap research" id="main" tabindex="-1">
+      <div class="page-heading" id="capabilities-title">
+        <h1 id="research">数学に基づくAI</h1>
+        <p id="approach">数学を使って、知能システムの表現、推論、学習の根本的な限界を明らかにし、それを超えるシステムを設計します。</p>
+        <nav aria-label="研究の概要" class="research-map">
+          <ul>
+            <li>
+              <a href="#building-ai"><span aria-hidden="true" class="research-section-number">01 ·</span> 数学でAIの能力を高める</a>
+              <ul class="research-map-themes">
+                <li>
+                  <span class="research-map-theme">構造の表現と推論</span>
+                  <ul>
+                    <li>
+                      <strong>
+                        パーシステンス位置エンコーディング（PPE）
+                      </strong>
+                      <em class="research-map-status">
+                        · 査読中 · arXiv
+                      </em>
+                      <p>情報を忠実に保持するトークン単位のインターフェースを通じて、標準的な Transformer が位相構造を直接利用できるようにします。</p>
+                    </li>
+                    <li>
+                      <strong>
+                        PHLP
+                      </strong>
+                      <em class="research-map-status">
+                        · Neurocomputing
+                      </em>
+                      <p>明示的な位相計算によって、グラフ上で高い性能を保ちつつ、検査と修正が可能な構造推論を実現します。</p>
+                    </li>
+                    <li>
+                      <strong>
+                        構造化された関係の学習
+                      </strong>
+                      <em class="research-map-status">
+                        · 査読中
+                      </em>
+                      <p>類似性に加え、含める・除外するという条件や、重なりと包含などの構造的関係を表現し、推論する方法を学習します。</p>
+                    </li>
+                    <li>
+                      <strong>
+                        動画言語モデルの時間推論
+                      </strong>
+                      <em class="research-map-status">
+                        · 査読中
+                      </em>
+                      <p>時間構造が意味を決める場面で、事象の順序と状態変化の方向を理解する方法を学習します。</p>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <span class="research-map-theme">学習システムの理解と管理</span>
+                  <ul>
+                    <li>
+                      <strong>
+                        MVProbe
+                      </strong>
+                      <em class="research-map-status">
+                        · ICML 2026
+                      </em>
+                      <p>モデルの重みから学習済みの特性を直接読み取り、モデルの能力を機械で把握できるようにします。</p>
+                    </li>
+                    <li>
+                      <strong>
+                        連合学習における適応的最適化
+                      </strong>
+                      <em class="research-map-status">
+                        · 査読中
+                      </em>
+                      <p>オプティマイザの状態をどう維持し共有するかを適応的に決定する学習システムを構築します。</p>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="#mathematics"><span aria-hidden="true" class="research-section-number">02 ·</span> 数学的基盤</a>
+              <ul>
+                <li>
+                  <strong>
+                    経路表現可能距離
+                  </strong>
+                  <em class="research-map-status">
+                    · 査読中 · arXiv
+                  </em>
+                  <p>基となるグラフの幾何が変わるとき、どの位相情報が保存されるかを証明によって明らかにします。</p>
+                </li>
+                <li>
+                  <strong>
+                    領域特徴を組み込んだ時系列
+                  </strong>
+                  <em class="research-map-status">
+                    · AIMS Mathematics
+                  </em>
+                  <p>領域知識を位相表現に取り入れ、その影響を数学的に制御します。</p>
+                </li>
+                <li>
+                  <strong>
+                    音楽ネットワーク
+                  </strong>
+                  <em class="research-map-status">
+                    · Journal of Mathematics and Music
+                  </em>
+                  <p>順序関係のあるグラフの幾何と、実際の音楽データに現れる位相の系統的な変化を結び付けます。</p>
+                </li>
+                <li>
+                  <strong>
+                    Schwartz 双対性とスペクトル法
+                  </strong>
+                  <em class="research-map-status">
+                    · East Asian Journal on Applied Mathematics
+                  </em>
+                  <p>既存の数値定式化が破綻する条件を特定し、高次のスペクトル法を非線形・二次元の問題に拡張します。</p>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="#independent-discovery"><span aria-hidden="true" class="research-section-number">03 ·</span> 独立した数学的発見</a>
+              <ul>
+                <li>
+                  <strong>
+                    ランダム Čech 複体のパーシステンス
+                  </strong>
+                  <em class="research-map-status">
+                    · 査読中 · arXiv
+                  </em>
+                  <p>新しい不変量と局所幾何への帰着を導入し、ランダムなパーシステンスの普遍性に関する未解決予想を反証します。</p>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <section aria-labelledby="building-ai-title" class="program" id="building-ai">
+        <h2 id="building-ai-title"><span aria-hidden="true" class="research-section-number">01</span>数学でAIの能力を高める</h2>
+        <section aria-labelledby="math-objects-title" class="research-theme" id="math-objects">
+          <h3 id="math-objects-title">構造の表現と推論</h3>
+          <article aria-labelledby="ppe-title" class="research-project research-copy" data-paper="ppe" id="p-ppe">
+            <h4 id="ppe-title">パーシステンス位置エンコーディング（PPE） <span class="project-status">— 査読中</span></h4>
+            <div class="research-project-body" id="evidence">
+              <p id="diagram-modality"><em>標準的な Transformer はパーシステンス図の点から直接推論できるでしょうか。</em></p>
+              <p>PPEは図の各点の座標とホモロジーの次数を符号化し、標準的な Transformer に1点を1トークンとして渡します。条件をそろえたグラフ実験では、点の符号化が精度に与える影響は、検証した下流部分の変更より大きいものでした。</p>
+              <p><strong>意義 <span aria-hidden="true">→</span></strong> トポロジーなどの数学的構造を推論の入力として直接利用する汎用AIの基盤に向けた一歩です。</p>
+              <p class="research-links"><a href="https://arxiv.org/abs/2610.17848">arXiv</a></p>
+            </div>
+          </article>
+          <article aria-labelledby="phlp-title" class="research-project research-copy" data-paper="phlp" id="p-phlp">
+            <h4 id="phlp-title">PHLP <span class="project-status">— Neurocomputing</span></h4>
+            <div class="research-project-body">
+              <p><em>リンク予測のための位相特徴抽出で、グラフのどの違いが保たれるでしょうか。</em></p>
+              <p>明示的なパーシステントホモロジー特徴により、グラフのベンチマークで競争力のあるリンク予測を実現しました。異なる二つの近傍の特徴が一致する原因を距離に基づくラベルに突き止め、ノードの次数を加えて区別を取り戻しました。</p>
+              <p><strong>意義 <span aria-hidden="true">→</span></strong> 数学的アルゴリズムと学習を組み合わせることで、構造推論の過程を検査し、区別が失われる原因を診断して修正できます。</p>
+              <p class="research-links"><a href="https://doi.org/10.1016/j.neucom.2025.132147">論文</a> · <a href="https://arxiv.org/abs/2404.15225">arXiv</a> · <a href="https://github.com/AI-hew-math/MA-PHLP">コード</a></p>
+            </div>
+          </article>
+          <div id="ongoing">
+            <article aria-labelledby="relations-title" class="research-project research-copy" data-paper="box" id="p-box">
+              <h4 id="relations-title"><span id="relations">構造化された関係の学習</span> <span class="project-status">— 査読中</span></h4>
+              <div class="research-project-body">
+                <p id="diagram-relations"><em>モデルは、含める条件と除外する条件の未知の組み合わせについて推論できるでしょうか。</em></p>
+                <p>必要な属性と除外する属性を組み合わせたクエリへの対応を改善します。学習時に見ていない組み合わせも対象です。</p>
+                <p><strong>意義 <span aria-hidden="true">→</span></strong> 類似性を超えた推論には、含める条件と除外する条件を表現し、重なりと包含を区別して、それらを組み合わせて結論を導くことが必要です。</p>
+              </div>
+            </article>
+            <article aria-labelledby="temporal-title" class="research-project research-copy" data-paper="score" id="p-score">
+              <h4 id="temporal-title">動画言語モデルの時間推論 <span class="project-status">— 査読中</span></h4>
+              <div class="research-project-body">
+                <p><em>同じフレームの順序だけが異なるとき、モデルは反対の動作を区別できるでしょうか。</em></p>
+                <p>事象の順序が正しい記述を決める場合に、動画とテキストの対応づけを改善します。</p>
+                <p><strong>意義 <span aria-hidden="true">→</span></strong> 対象やフレームが同じでも、事象を理解するには状態変化の方向と順序を追う必要があります。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="learning-systems-title" class="research-theme" id="learning-systems">
+          <h3 id="learning-systems-title">学習システムの理解と管理</h3>
+          <article aria-labelledby="mvprobe-title" class="research-project research-copy" data-paper="mvprobe" id="p-mvprobe">
+            <h4 id="mvprobe-title">MVProbe <span class="project-status">— ICML 2026</span></h4>
+            <div class="research-project-body" id="diagram-machines">
+              <p><em>学習済みモデルの重みから、どの特性を直接読み取れるでしょうか。</em></p>
+              <p>少数の固定線形プローブでは、異なる重み行列を区別できない場合があることを証明しました。MVProbeは行・列・グラム行列の観点を組み合わせ、1層の重みからファインチューニングのカテゴリを推定します。</p>
+              <p><strong>意義 <span aria-hidden="true">→</span></strong> 学習された特性を重みから読み取れれば、エージェントはチェックポイント、LoRA、アダプターを大規模に絞り込み、選択や組み合わせの前に対象を絞った検証を行えます。</p>
+              <p class="research-links"><a href="https://proceedings.mlr.press/v306/heo26a.html">論文</a> · <a href="https://github.com/AI-hew-math/MVProbe">コード</a> · <a href="https://ai-hew-math.github.io/MVProbe/">プロジェクト</a></p>
+            </div>
+          </article>
+          <article aria-labelledby="optimizer-title" class="research-project research-copy" data-paper="optimizer" id="p-optimizer">
+            <h4 id="optimizer-title">連合学習における適応的最適化 <span class="project-status">— 査読中</span></h4>
+            <div class="research-project-body">
+              <p><em>オプティマイザの状態を共有することは、どのような場合に連合学習に役立つでしょうか。</em></p>
+              <p>連合学習の実験では、選択的な共有によってオプティマイザの状態交換を減らしつつ、同程度の精度を得ました。</p>
+              <p><strong>意義 <span aria-hidden="true">→</span></strong> 学習状態のどの部分を保持、共有、更新するかを決めることで、学び方自体を変えるシステムにつながります。</p>
+            </div>
+          </article>
+        </section>
+      </section>
+      <section aria-labelledby="mathematics-title" class="program" id="mathematics">
+        <h2 id="mathematics-title"><span aria-hidden="true" class="research-section-number">02</span>数学的基盤</h2>
+        <p class="research-copy">数学を使って、表現が何を保存するか、保証がどこで失われるか、限界に達したときに方法をどう定式化し直すかを明らかにします。</p>
+        <article aria-labelledby="path-title" class="research-project research-copy" data-paper="path" id="p-path">
+          <h3 id="path-title">経路表現可能距離 <span class="project-status">— 査読中</span></h3>
+          <div class="research-project-body">
+            <p><em>グラフの距離を変えても、どの位相的特徴が保たれるでしょうか。</em></p>
+            <p>同じグラフ上の順序付けられた二つの経路表現可能距離がコスト条件を満たすとき、小さい距離の1次バーはそれぞれ大きい距離の別々のバーに対応します。高次元の反例により、この保証の限界を示しました。</p>
+            <p><strong>意義 <span aria-hidden="true">→</span></strong> この定理は、幾何の変更で何が保存されるかを原理的に評価する方法を与えます。</p>
+            <p class="research-links"><a href="https://arxiv.org/abs/2501.03553">arXiv</a> · <a href="https://github.com/ByeongChan-Choi/tpd-path-representable-distances">コード</a></p>
+          </div>
+        </article>
+        <article aria-labelledby="featured-title" class="research-project research-copy" data-paper="featured" id="p-featured">
+          <h3 id="featured-title">領域特徴を組み込んだ時系列 <span class="project-status">— AIMS Mathematics</span></h3>
+          <div class="research-project-body">
+            <p><em>領域知識を使って、時系列から抽出される位相をどのように変えられるでしょうか。</em></p>
+            <p>領域の特徴に重みを付けることで、遷移回数では捉えられない急激な温度変化に対応するループを検出できます。安定性評価により、特徴の重みを変えたときのパーシステンス図の変化を抑えられます。</p>
+            <p><strong>意義 <span aria-hidden="true">→</span></strong> 重み付けの影響を数学的に制御しながら、領域知識を使って表現から見える構造を導くことができます。</p>
+            <p class="research-links"><a href="https://doi.org/10.3934/math.20241315">論文</a> · <a href="https://arxiv.org/abs/2405.04796">arXiv</a></p>
+          </div>
+        </article>
+        <article aria-labelledby="music-title" class="research-project research-copy" data-paper="music" id="p-music">
+          <h3 id="music-title">音楽ネットワーク <span class="project-status">— Journal of Mathematics and Music</span></h3>
+          <div class="research-project-body">
+            <p><em>グラフ距離の選び方は、音楽に見えるループをどう変えるでしょうか。</em></p>
+            <p>順序付けられた三つの距離の1次バーコード間に包含関係を確立し、実際の音楽データでループとその寿命がどう変わるかを調べました。</p>
+            <p><strong>意義 <span aria-hidden="true">→</span></strong> グラフ距離の順序関係から、幾何が実データで検出される位相構造にどう影響するかを説明できます。</p>
+            <p class="research-links"><a href="https://doi.org/10.1080/17459737.2025.2568844">論文</a> · <a href="https://github.com/AI-hew-math/PH3dist">コード</a> · <a href="https://ai-hew-math.github.io/PH3dist/">プロジェクト</a></p>
+          </div>
+        </article>
+        <article aria-labelledby="schwartz-title" class="research-project research-copy" data-paper="schwartz" id="p-schwartz">
+          <h3 id="schwartz-title">Schwartz 双対性とスペクトル法 <span class="project-status">— East Asian Journal on Applied Mathematics</span></h3>
+          <div class="research-project-body">
+            <p><em>スペクトル法で非線形方程式の特異なソース項をどう扱えるでしょうか。</em></p>
+            <p>直接射影が線形問題で抑えたギブス振動は、非線形問題で再び現れました。整合的な離散 Heaviside 導関数でソース項を再定式化し、非線形および二次元の例で高次スペクトル法を検証しました。</p>
+            <p><strong>意義 <span aria-hidden="true">→</span></strong> 離散定式化の破綻を診断することで、数値手法を新しい種類の方程式へ拡張できます。</p>
+            <p class="research-links"><a href="https://doi.org/10.4208/eajam.2025-089.130625">論文</a> · <a href="https://arxiv.org/abs/2502.12432">arXiv</a></p>
+          </div>
+        </article>
+      </section>
+      <section aria-labelledby="discovery-title" class="program" id="independent-discovery">
+        <h2 id="discovery-title"><span aria-hidden="true" class="research-section-number">03</span>独立した数学的発見</h2>
+        <article aria-labelledby="cech-title" class="research-project research-copy" data-paper="cech" id="p-cech">
+          <h3 id="cech-title">ランダム Čech 複体のパーシステンス <span class="project-status">— 査読中</span></h3>
+          <div class="research-project-body" id="diagram-discovery">
+            <p><em>ランダム Čech 複体のパーシステンス比は普遍的な極限分布を持つでしょうか。</em></p>
+            <p>この単著研究では、局所幾何と漸近解析によって中心化に不変な量を計算し、Bobrowski と Skraba の予想2および3を反証しました。この量で正方形と立方体の極限分布を区別でき、どちらの場合も提案された左に歪んだグンベル分布を排除できます。</p>
+            <p><strong>意義 <span aria-hidden="true">→</span></strong> 新しい不変量を用いることで、大域的な問いを局所幾何から扱えるようになりました。適切な量を見つけることが未解決予想の解決につながる例です。</p>
+            <p class="research-links"><a href="https://arxiv.org/abs/2610.08257">arXiv</a> · <a href="https://www.nature.com/articles/s41598-023-37842-2#FPar2">元の予想</a> · <a href="talks.html#talk-kias-2026">KIASでの講演</a></p>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p><strong>Eunwoo Heo</strong><span>UNIST 人工知能大学院</span></p>
+        <ul class="profiles">
+          <li>
+            <a href="about.html#contact">連絡先</a>
+          </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user=ToCmMl8AAAAJ">Google Scholar</a>
+          </li>
+          <li>
+            <a href="https://github.com/AI-hew-math">GitHub</a>
+          </li>
+          <li>
+            <a href="https://orcid.org/0009-0004-3886-1276">ORCID</a>
+          </li>
+          <li>
+            <a href="../Eunwoo-Heo-CV.pdf">履歴書（英語 PDF）</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

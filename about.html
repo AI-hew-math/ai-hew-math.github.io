@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="site.css">
 <link rel="canonical" href="https://ai-hew-math.github.io/about.html">
 <link rel="alternate" hreflang="en" href="https://ai-hew-math.github.io/about.html">
-<link rel="alternate" hreflang="ko" href="https://ai-hew-math.github.io/ko/about.html">
+<link rel="alternate" hreflang="x-default" href="https://ai-hew-math.github.io/about.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,10 +48,17 @@
     <div class="site-identity">
       <a class="name" href="index.html">Eunwoo Heo <span lang="ko">허은우</span></a>
       <div class="header-preferences">
-        <nav class="language-switch" aria-label="Language">
-          <a href="ko/about.html" lang="ko" hreflang="ko" rel="alternate">한국어</a>
-          <span lang="en" aria-current="true">English</span>
-        </nav>
+        <details class="language-switch" name="site-preference">
+          <summary lang="en" aria-label="Choose language (English)">English</summary>
+          <nav class="language-options" aria-label="Choose language">
+            <span lang="en" aria-current="true">English</span>
+            <a href="ko/about.html" lang="ko" hreflang="ko" rel="alternate">한국어</a>
+            <a href="zh/about.html" lang="zh-Hans" hreflang="zh-Hans" rel="alternate">简体中文</a>
+            <a href="ja/about.html" lang="ja" hreflang="ja" rel="alternate">日本語</a>
+            <a href="es/about.html" lang="es" hreflang="es" rel="alternate">Español</a>
+            <a href="fr/about.html" lang="fr" hreflang="fr" rel="alternate">Français</a>
+          </nav>
+        </details>
       </div>
     </div>
     <nav class="site-nav" aria-label="Main navigation">

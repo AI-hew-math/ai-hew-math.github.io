@@ -10,9 +10,8 @@
 <link rel="preload" href="../fonts/plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="../theme.js"></script>
 <link rel="stylesheet" href="../site.css">
+<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://ai-hew-math.github.io/ko/research.html">
-<link rel="alternate" hreflang="en" href="https://ai-hew-math.github.io/research.html">
-<link rel="alternate" hreflang="ko" href="https://ai-hew-math.github.io/ko/research.html">
 <script src="../language.js" defer></script>
 </head>
 <body>
@@ -22,10 +21,17 @@
     <div class="site-identity">
       <a class="name" href="index.html">허은우 <span lang="en">Eunwoo Heo</span></a>
       <div class="header-preferences">
-        <nav class="language-switch" aria-label="언어 선택">
-          <span lang="ko" aria-current="true">한국어</span>
-          <a href="../research.html" lang="en" hreflang="en" rel="alternate">English</a>
-        </nav>
+        <details class="language-switch" name="site-preference">
+          <summary lang="ko" aria-label="언어 선택 (한국어)">한국어</summary>
+          <nav class="language-options" aria-label="언어 선택">
+            <a href="../research.html" lang="en" hreflang="en" rel="alternate">English</a>
+            <span lang="ko" aria-current="true">한국어</span>
+            <a href="../zh/research.html" lang="zh-Hans" hreflang="zh-Hans" rel="alternate">简体中文</a>
+            <a href="../ja/research.html" lang="ja" hreflang="ja" rel="alternate">日本語</a>
+            <a href="../es/research.html" lang="es" hreflang="es" rel="alternate">Español</a>
+            <a href="../fr/research.html" lang="fr" hreflang="fr" rel="alternate">Français</a>
+          </nav>
+        </details>
       </div>
     </div>
     <nav class="site-nav" aria-label="주 메뉴">
