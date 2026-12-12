@@ -256,6 +256,7 @@ figcaption { color: var(--muted); font-size: .9rem; line-height: 1.48; text-wrap
 .record h2, .home-news h2 { margin-block-end: .75rem; font-size: clamp(1.55rem, 2.65vw, 2.18rem); }
 .home-news { padding-block: clamp(1.6rem, 3.4vw, 2.85rem) clamp(2.5rem, 5.3vw, 4.6rem); }
 .home-news .dated { max-inline-size: 57rem; }
+.news-archive-link { margin-block-start: .95rem; font-size: .94rem; font-weight: 540; }
 .note { margin-block: -.3rem .65rem; color: var(--muted); font-size: .92rem; }
 .pubs li { padding-block: .68rem; }
 .pubs li + li, .dated li + li { border-block-start: 1px solid var(--rule); }
