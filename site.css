@@ -116,7 +116,7 @@ main:focus-visible { outline-offset: -3px; }
 .site-identity { display: flex; align-items: center; gap: 1.1rem; }
 .header-preferences { display: flex; align-items: center; gap: .55rem; }
 .name { display: inline-flex; align-items: center; gap: .58rem; padding-block: .53rem; color: var(--text); font-size: 1.22rem; font-weight: 650; line-height: 1.2; letter-spacing: -.02em; text-decoration: none; }
-.name img { flex: none; inline-size: 4.5rem; block-size: auto; }
+.name img { flex: none; inline-size: 3.75rem; block-size: auto; }
 .language-switch, .theme-switch { position: relative; flex: none; font-size: .875rem; font-weight: 550; -webkit-tap-highlight-color: transparent; }
 :is(.language-switch, .theme-switch) summary {
   display: flex;
@@ -316,7 +316,7 @@ figcaption { color: var(--muted); font-size: .9rem; line-height: 1.48; text-wrap
 @media (max-width: 460px) {
   .site-identity { flex-wrap: nowrap; column-gap: .35rem; }
   .name { flex: none; }
-  .name img { inline-size: 4rem; }
+  .name img { inline-size: 3.25rem; }
   .header-preferences { flex-wrap: wrap; justify-content: flex-end; gap: .15rem .35rem; }
   :is(.language-switch, .theme-switch) summary { gap: .25rem; padding-inline: .2rem; border: 0; }
   .site-nav a { font-size: .845rem; }
