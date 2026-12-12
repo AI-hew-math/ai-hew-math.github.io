@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#F7F5EE">
 <link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
 <title>About · Eunwoo Heo</title>
-<meta name="description" content="Biography, news, teaching, honors, service, and contact for Eunwoo Heo, InnoCORE Postdoctoral Fellow at UNIST.">
+<meta name="description" content="Biography, teaching, honors, service, and contact for Eunwoo Heo, InnoCORE Postdoctoral Fellow at UNIST.">
 <link rel="preload" href="fonts/plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="theme.js"></script>
 <link rel="stylesheet" href="site.css">
@@ -71,10 +71,9 @@
   <div class="wrap record">
     <div class="page-heading about">
       <h1 id="about">About</h1>
-      <p>I am a postdoctoral researcher at the UNIST Graduate School of Artificial Intelligence, where I work with <a href="https://lait-unist.ai/#members/jaejun-yoo">Jaejun Yoo</a> as an InnoCORE Postdoctoral Fellow. I received my Ph.D. in Mathematics from POSTECH in 2025, advised by <a href="https://sites.google.com/view/jaehunjung/home">Jae-Hun Jung</a>, with a <a href="publications.html#pub-thesis">thesis on persistent homology of graph data</a>, and my B.S. in Mathematics Education from Pusan National&nbsp;University.</p>
+      <p>I am a postdoctoral researcher at the UNIST Graduate School of Artificial Intelligence, where I work with <a href="https://lait-unist.ai/#members/jaejun-yoo">Jaejun Yoo</a> as an InnoCORE Postdoctoral Fellow. I received my Ph.D. in Mathematics from POSTECH in 2025, advised by <a href="https://sites.google.com/view/jaehunjung/home">Jae-Hun Jung</a>, with a <a href="publications.html#pub-thesis">thesis on persistent homology of graph data</a>, and my B.S. in Mathematics Education from Pusan National University.</p>
       <nav class="section-links" aria-label="About sections">
         <ul>
-          <li><a href="#news">News</a></li>
           <li><a href="#teaching">Teaching</a></li>
           <li><a href="#honors">Honors</a></li>
           <li><a href="#service">Service</a></li>
@@ -82,19 +81,6 @@
         </ul>
       </nav>
     </div>
-
-    <section id="news">
-      <h2>News</h2>
-      <ul class="dated">
-        <li><span class="when">Jan 2027</span><p>Scheduled research talk at the <a href="https://sites.google.com/view/pnu-kyushu2027">PNU–Kyushu Joint Research Workshop on Mathematics and Applications</a>, Jan 13–15, Nishijin Plaza, Fukuoka.</p></li>
-        <li><time class="when" datetime="2026-12-05">Dec 2026</time><p>Gave an <a href="talks.html#talk-kias-2026">invited talk</a> on random Čech persistence at the KIAS workshop on Topology and Data.</p></li>
-        <li><span class="when">Oct 2026</span><p>Spoke on Persistence Positional Encoding and chaired a special session at the KMS Annual Meeting, GIST.</p></li>
-        <li><span class="when">Oct 2026</span><p>Released preprints on <a href="research.html#p-cech">random Čech persistence</a> and <a href="research.html#p-ppe">Persistence Positional Encoding</a>.</p></li>
-        <li><span class="when">Jul 2026</span><p>Presented <a href="research.html#p-mvprobe">MVProbe</a> at ICML 2026 in Seoul.</p></li>
-        <li><span class="when">Nov 2025</span><p>Three journal papers published online, in Neurocomputing, the Journal of Mathematics and Music, and the East Asian Journal on Applied Mathematics.</p></li>
-        <li><span class="when">Aug 2025</span><p>Joined the UNIST Graduate School of AI as an InnoCORE Postdoctoral Fellow.</p></li>
-      </ul>
-    </section>
 
     <section id="teaching">
       <h2>Teaching</h2>
@@ -187,5 +173,10 @@
     </ul>
   </div>
 </footer>
+<script>
+  if (window.location.hash === "#news") {
+    window.location.replace("index.html#news");
+  }
+</script>
 </body>
 </html>

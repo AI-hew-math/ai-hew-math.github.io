@@ -113,12 +113,26 @@
     </ul>
   </div>
 </footer>
+
+<section id="news" class="wrap home-news" aria-labelledby="news-title">
+  <h2 id="news-title">소식</h2>
+  <ul class="dated">
+    <li><span class="when">2027. 1.</span><p>1월 13~15일 일본 후쿠오카 니시진 플라자에서 열리는 <a href="https://sites.google.com/view/pnu-kyushu2027">부산대–규슈대 수학 및 응용 공동연구 워크숍</a>에서 발표할 예정입니다.</p></li>
+    <li><time class="when" datetime="2026-12-05">2026. 12.</time><p>고등과학원 위상수학과 데이터 워크숍에서 무작위 Čech 지속성 연구를 <a href="talks.html#talk-kias-2026">초청 발표</a>했습니다.</p></li>
+    <li><span class="when">2026. 10.</span><p>GIST에서 열린 대한수학회 정기학술대회에서 지속성 위치 인코딩을 발표하고 특별 세션의 좌장을 맡았습니다.</p></li>
+    <li><span class="when">2026. 10.</span><p><a href="research.html#p-cech">무작위 Čech 지속성</a>과 <a href="research.html#p-ppe">지속성 위치 인코딩</a>에 관한 프리프린트 두 편을 공개했습니다.</p></li>
+    <li><span class="when">2026. 7.</span><p>서울에서 열린 ICML 2026에서 <a href="research.html#p-mvprobe">MVProbe</a>를 발표했습니다.</p></li>
+    <li><span class="when">2025. 11.</span><p>Neurocomputing, Journal of Mathematics and Music, East Asian Journal on Applied Mathematics에 논문 세 편이 온라인 출판되었습니다.</p></li>
+    <li><span class="when">2025. 8.</span><p>UNIST 인공지능대학원 InnoCORE 박사후연구원으로 합류했습니다.</p></li>
+  </ul>
+</section>
+
 <script>
   const sections = {
     "research.html": ["research", "approach", "capabilities-title", "math-objects", "math-objects-title", "evidence", "p-ppe", "diagram-modality", "relations", "relations-title", "ongoing", "p-box", "p-score", "diagram-relations", "learning-systems", "learning-systems-title", "p-mvprobe", "p-optimizer", "diagram-machines", "next", "discovery-title", "p-cech", "diagram-discovery", "mathematics", "p-phlp"],
     "publications.html": ["publications", "pub-mvprobe", "pub-phlp", "pub-schwartz", "pub-music", "pub-featured", "pub-ppe", "pub-cech", "pub-path", "pub-thesis"],
     "talks.html": ["talks", "talk-kias-2026"],
-    "about.html": ["about", "news", "teaching", "honors", "honor-kms-poster-2024", "service", "contact"]
+    "about.html": ["about", "teaching", "honors", "honor-kms-poster-2024", "service", "contact"]
   };
   function redirectMovedSection() {
     const fragment = window.location.hash === "#distinctions" ? "#approach" : window.location.hash;
