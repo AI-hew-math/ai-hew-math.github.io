@@ -2,30 +2,31 @@
   {
     "id": "kias-topology-data-2026",
     "date": "2026-12-05",
+    "selected": true,
     "text": {
       "en": {
-        "headline": "Used local geometry to explain why strong universality fails.",
-        "detail": "In an <a href=\"talks.html#talk-kias-2026\">invited KIAS talk</a>, I presented my disproof of two conjectures on universality in random Čech persistence."
+        "headline": "Presented my disproof of two universality conjectures in an <a href=\"talks.html#talk-kias-2026\">invited KIAS talk</a>.",
+        "detail": "I used local geometry and a centering-invariant quantity to show why strong universality fails in random Čech persistence."
       },
       "ko": {
-        "headline": "국소 기하를 바탕으로 강한 보편성이 성립하지 않는 이유를 설명했습니다.",
-        "detail": "<a href=\"talks.html#talk-kias-2026\">고등과학원 초청 발표</a>에서 무작위 Čech 지속성의 보편성에 관한 두 추측을 반증한 제 결과를 소개했습니다."
+        "headline": "보편성에 관한 두 추측의 반증을 <a href=\"talks.html#talk-kias-2026\">고등과학원 초청 강연</a>에서 발표했습니다.",
+        "detail": "국소 기하와 중심화에 불변인 양을 사용해 무작위 Čech 지속성에서 강한 보편성이 성립하지 않는 이유를 보였습니다."
       },
       "zh": {
-        "headline": "用局部几何解释了强普适性失效的原因。",
-        "detail": "在<a href=\"talks.html#talk-kias-2026\">韩国高等科学研究院的邀请报告</a>中，我介绍了自己对随机 Čech 持久性普适性两项猜想的反证。"
+        "headline": "在<a href=\"talks.html#talk-kias-2026\">韩国高等科学研究院的邀请报告</a>中介绍了我对两项普适性猜想的反证。",
+        "detail": "我用局部几何和一个对中心化不变的量，说明了强普适性为什么在随机 Čech 持久性中失效。"
       },
       "ja": {
-        "headline": "局所幾何を用いて強い普遍性が成り立たない理由を解説しました。",
-        "detail": "<a href=\"talks.html#talk-kias-2026\">韓国高等科学研究院（KIAS）の招待講演</a>で、ランダム Čech パーシステンスの普遍性に関する二つの予想への反証を発表しました。"
+        "headline": "<a href=\"talks.html#talk-kias-2026\">韓国高等科学研究院（KIAS）の招待講演</a>で、普遍性に関する二つの予想への反証を発表しました。",
+        "detail": "局所幾何と中心化に対して不変な量を用いて、ランダム Čech パーシステンスで強い普遍性が成り立たない理由を示しました。"
       },
       "es": {
-        "headline": "Expliqué mediante geometría local por qué falla la universalidad fuerte.",
-        "detail": "En una <a href=\"talks.html#talk-kias-2026\">charla invitada en KIAS</a>, presenté mi refutación de dos conjeturas sobre la universalidad en la persistencia aleatoria de Čech."
+        "headline": "Presenté mi refutación de dos conjeturas de universalidad en una <a href=\"talks.html#talk-kias-2026\">charla invitada en KIAS</a>.",
+        "detail": "Utilicé geometría local y una cantidad invariante bajo centrado para mostrar por qué falla la universalidad fuerte en la persistencia aleatoria de Čech."
       },
       "fr": {
-        "headline": "J’ai utilisé la géométrie locale pour expliquer l’échec de l’universalité forte.",
-        "detail": "Lors d’un <a href=\"talks.html#talk-kias-2026\">exposé invité au KIAS</a>, j’ai présenté ma réfutation de deux conjectures sur l’universalité en persistance aléatoire de Čech."
+        "headline": "J’ai présenté ma réfutation de deux conjectures d’universalité lors d’un <a href=\"talks.html#talk-kias-2026\">exposé invité au KIAS</a>.",
+        "detail": "J’ai utilisé la géométrie locale et une quantité invariante par centrage pour montrer pourquoi l’universalité forte échoue en persistance aléatoire de Čech."
       }
     }
   },
@@ -65,28 +66,28 @@
     "selected": true,
     "text": {
       "en": {
-        "headline": "Turned persistence-diagram points into tokens for standard Transformers.",
-        "detail": "Our <a href=\"research.html#p-ppe\">PPE preprint</a> found that point encoding mattered more for graph classification accuracy than the downstream changes we tested."
+        "headline": "Enabled standard Transformers to work directly with persistence diagrams.",
+        "detail": "In our <a href=\"research.html#p-ppe\">Persistence Positional Encoding (PPE) preprint</a>, we represent each diagram point as a token, giving standard Transformers a direct interface to topological structure."
       },
       "ko": {
-        "headline": "지속성 다이어그램의 각 점을 표준 트랜스포머의 토큰으로 표현했습니다.",
-        "detail": "<a href=\"research.html#p-ppe\">PPE 프리프린트</a>에서 그래프 분류 정확도에 점의 표현 방식이 비교한 후단 모듈 변경보다 더 큰 영향을 주는 것을 확인했습니다."
+        "headline": "표준 트랜스포머가 지속성 다이어그램을 직접 다룰 수 있게 했습니다.",
+        "detail": "<a href=\"research.html#p-ppe\">지속성 위치 인코딩(PPE) 프리프린트</a>에서 다이어그램의 각 점을 하나의 토큰으로 표현해 위상 구조를 표준 트랜스포머에 직접 입력했습니다."
       },
       "zh": {
-        "headline": "将持久图中的点转换为标准 Transformer 的词元。",
-        "detail": "我们的 <a href=\"research.html#p-ppe\">PPE 预印本</a>发现，对图分类准确率而言，点的编码比所测试的下游改动影响更大。"
+        "headline": "让标准 Transformer 能够直接处理持久图。",
+        "detail": "在我们的<a href=\"research.html#p-ppe\">持续性位置编码（PPE）预印本</a>中，持久图的每个点被表示为一个词元，为标准 Transformer 提供了直接处理拓扑结构的接口。"
       },
       "ja": {
-        "headline": "パーシステンス図の点を標準の Transformer のトークンにしました。",
-        "detail": "私たちの <a href=\"research.html#p-ppe\">PPE プレプリント</a>では、グラフ分類の精度に対する点の符号化の影響が、比較した後段処理の変更より大きいことを確認しました。"
+        "headline": "標準の Transformer がパーシステンス図を直接扱えるようにしました。",
+        "detail": "私たちの<a href=\"research.html#p-ppe\">パーシステンス位置エンコーディング（PPE）のプレプリント</a>では、図の各点を一つのトークンで表し、位相構造を標準の Transformer に直接入力できるようにしました。"
       },
       "es": {
-        "headline": "Convertimos los puntos de diagramas de persistencia en tokens para Transformers estándar.",
-        "detail": "En nuestra <a href=\"research.html#p-ppe\">prepublicación sobre PPE</a>, mostramos que la codificación de los puntos influyó más en la precisión de la clasificación de grafos que los cambios posteriores que evaluamos."
+        "headline": "Hicimos posible que los Transformers estándar trabajen directamente con diagramas de persistencia.",
+        "detail": "En nuestra <a href=\"research.html#p-ppe\">prepublicación sobre codificación posicional de persistencia (PPE)</a>, representamos cada punto del diagrama como un token, lo que da a los Transformers estándar una interfaz directa para la estructura topológica."
       },
       "fr": {
-        "headline": "Nous avons transformé les points des diagrammes de persistance en tokens pour les Transformers standard.",
-        "detail": "Notre <a href=\"research.html#p-ppe\">prépublication sur PPE</a> montre que l’encodage des points a davantage influé sur la précision de la classification des graphes que les changements en aval que nous avons testés."
+        "headline": "Nous avons permis aux Transformers standard de traiter directement les diagrammes de persistance.",
+        "detail": "Dans notre <a href=\"research.html#p-ppe\">prépublication sur l’encodage positionnel de persistance (PPE)</a>, chaque point du diagramme est représenté par un token, ce qui donne aux Transformers standard un accès direct à la structure topologique."
       }
     }
   },
@@ -276,6 +277,7 @@
   {
     "id": "schwartz-publication",
     "date": "2025-11-14",
+    "selected": true,
     "text": {
       "en": {
         "headline": "Extended a spectral method for singular sources to nonlinear problems.",
@@ -306,6 +308,7 @@
   {
     "id": "music-networks-publication",
     "date": "2025-11-04",
+    "selected": true,
     "text": {
       "en": {
         "headline": "Traced how graph distances change the loops revealed in music.",
@@ -339,28 +342,28 @@
     "selected": true,
     "text": {
       "en": {
-        "headline": "Recovered a distinction lost by topological features for link prediction.",
-        "detail": "In our <a href=\"research.html#p-phlp\">Neurocomputing paper on PHLP</a>, we traced a feature collision to distance-based labels and resolved it by adding node degree."
+        "headline": "Built interpretable link prediction from explicit topological structure.",
+        "detail": "Our <a href=\"research.html#p-phlp\">Neurocomputing paper on PHLP</a> shows that persistent-homology features are competitive on graph benchmarks and that adding node degree can repair a feature collision caused by distance-based labels."
       },
       "ko": {
-        "headline": "링크 예측용 위상 특징에서 사라진 차이를 찾아 복원했습니다.",
-        "detail": "<a href=\"research.html#p-phlp\">Neurocomputing의 PHLP 논문</a>에서 거리 기반 라벨 때문에 서로 다른 이웃 구조가 같은 특징을 갖게 됨을 확인하고, 노드 차수를 더해 구별했습니다."
+        "headline": "명시적인 위상 구조를 활용해 해석 가능한 링크 예측 방법을 개발했습니다.",
+        "detail": "<a href=\"research.html#p-phlp\">Neurocomputing의 PHLP 논문</a>에서 지속적 호몰로지 특징의 경쟁력 있는 링크 예측 성능을 확인하고, 거리 기반 라벨 때문에 생긴 특징 충돌을 노드 차수를 더해 해결했습니다."
       },
       "zh": {
-        "headline": "诊断并修复了链接预测中拓扑特征丢失的区分。",
-        "detail": "在我们的 <a href=\"research.html#p-phlp\">Neurocomputing PHLP 论文</a>中，我们发现基于距离的标签会使不同邻域产生相同特征，并通过加入节点度数加以区分。"
+        "headline": "利用显式拓扑结构实现了可解释的链接预测。",
+        "detail": "我们的 <a href=\"research.html#p-phlp\">Neurocomputing PHLP 论文</a>表明，持久同调特征在图基准上具有竞争力，也可以通过加入节点度数来修复基于距离的标签造成的特征冲突。"
       },
       "ja": {
-        "headline": "リンク予測の位相特徴が失った区別を特定し、取り戻しました。",
-        "detail": "私たちの <a href=\"research.html#p-phlp\">Neurocomputing の PHLP 論文</a>では、距離に基づくラベルによって異なる近傍が同じ特徴を持つ原因を特定し、ノードの次数を加えて区別しました。"
+        "headline": "明示的な位相構造を用いた解釈可能なリンク予測法を開発しました。",
+        "detail": "私たちの<a href=\"research.html#p-phlp\">Neurocomputing の PHLP 論文</a>では、パーシステントホモロジー特徴を用いてグラフのベンチマークで競争力のある性能を示し、距離に基づくラベルによる特徴の衝突をノードの次数を加えて解消しました。"
       },
       "es": {
-        "headline": "Identificamos y recuperamos una distinción perdida por las características topológicas en la predicción de enlaces.",
-        "detail": "En nuestro <a href=\"research.html#p-phlp\">artículo sobre PHLP en Neurocomputing</a>, rastreamos la coincidencia de características hasta las etiquetas basadas en distancias y distinguimos las vecindades al incorporar el grado de los nodos."
+        "headline": "Desarrollamos un método interpretable de predicción de enlaces basado en estructura topológica explícita.",
+        "detail": "Nuestro <a href=\"research.html#p-phlp\">artículo sobre PHLP en Neurocomputing</a> muestra que las características de homología persistente son competitivas en benchmarks de grafos y que añadir el grado de los nodos puede resolver una colisión de características causada por etiquetas basadas en distancias."
       },
       "fr": {
-        "headline": "Nous avons identifié et rétabli une distinction perdue par les caractéristiques topologiques en prédiction de liens.",
-        "detail": "Dans notre <a href=\"research.html#p-phlp\">article sur PHLP dans Neurocomputing</a>, nous avons identifié les étiquettes fondées sur les distances comme cause de la collision et distingué les voisinages en ajoutant le degré des sommets."
+        "headline": "Nous avons développé une méthode interprétable de prédiction de liens fondée sur une structure topologique explicite.",
+        "detail": "Notre <a href=\"research.html#p-phlp\">article sur PHLP dans Neurocomputing</a> montre que les caractéristiques d’homologie persistante sont compétitives sur des jeux de référence de graphes et que l’ajout du degré des sommets peut résoudre une collision due aux étiquettes fondées sur les distances."
       }
     }
   },
