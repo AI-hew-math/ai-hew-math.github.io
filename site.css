@@ -115,8 +115,8 @@ main:focus-visible { outline-offset: -3px; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 clamp(1.3rem, 3vw, 2.7rem); min-block-size: 4.125rem; }
 .site-identity { display: flex; align-items: center; gap: 1.1rem; }
 .header-preferences { display: flex; align-items: center; gap: .55rem; }
-.name { display: inline-flex; align-items: center; gap: .58rem; padding-block: .53rem; color: var(--text); font-size: 1.22rem; font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
-.name img { flex: none; inline-size: 1.5rem; block-size: 1.5rem; }
+.name { display: inline-flex; align-items: center; gap: .58rem; padding-block: .53rem; color: var(--text); font-size: 1.22rem; font-weight: 650; line-height: 1.2; letter-spacing: -.02em; text-decoration: none; }
+.name img { flex: none; inline-size: 2.25rem; block-size: auto; }
 .language-switch, .theme-switch { position: relative; flex: none; font-size: .875rem; font-weight: 550; -webkit-tap-highlight-color: transparent; }
 :is(.language-switch, .theme-switch) summary {
   display: flex;
@@ -298,7 +298,7 @@ figcaption { color: var(--muted); font-size: .9rem; line-height: 1.48; text-wrap
   .header-inner { display: block; min-block-size: 0; }
   .site-identity { flex-wrap: wrap; justify-content: space-between; row-gap: .25rem; }
   .header-preferences { margin-inline-start: auto; }
-  .name { padding-block: .62rem .12rem; }
+  .name { padding-block: .37rem; }
 }
 
 @media (max-width: 720px) {
@@ -315,6 +315,7 @@ figcaption { color: var(--muted); font-size: .9rem; line-height: 1.48; text-wrap
 
 @media (max-width: 460px) {
   .site-identity { column-gap: .35rem; }
+  .name img { inline-size: 2rem; }
   .header-preferences { gap: .35rem; }
   :is(.language-switch, .theme-switch) summary { gap: .25rem; padding-inline: .2rem; border: 0; }
   .site-nav a { font-size: .845rem; }
@@ -322,6 +323,8 @@ figcaption { color: var(--muted); font-size: .9rem; line-height: 1.48; text-wrap
 }
 
 @media (max-width: 345px) {
+  .site-identity, .header-preferences { column-gap: .15rem; }
+  .name { gap: .35rem; }
   .site-nav ul { column-gap: .42rem; }
   .site-nav a { font-size: .8rem; }
   .site-nav .cv-link { padding-inline-start: .32rem; }
